@@ -1,169 +1,199 @@
-# Notícias de Tech do X · 07/12
+# Notícias de Tech do X · 08/12
 
 Resumo dos destaques de tecnologia do dia, dos perfis que eu acompanho, nas últimas 24 horas. Traduzidos para o português.
 
 ## IA · empresas
 
-**NVIDIA AI** · @NVIDIAAI · 1,6 mil curtidas
+**Perplexity** · @perplexity_ai · 282 curtidas
 
-Mais modelos abertos para construir. 👀 Um primeiro olhar nos Nemotron Decision Models do #NVIDIAGTC em D.C. Chegando ainda este mês.
+Estamos publicando como usamos agentes para triar alertas, corrigir vulnerabilidades e conter ameaças. Agentes agora executam quase todo o trabalho de operações de segurança, com aprovação humana obrigatória para ações consequentes como isolar um laptop.
 
-https://x.com/NVIDIAAI/status/2129634598934151597
+https://x.com/perplexity_ai/status/2130054234397896732
 
-**OpenAI** · @OpenAI · 12,8 mil curtidas
+**Mistral** · @MistralAI · 521 curtidas
 
-Declaração conjunta da OpenAI e Anthropic sobre avanços recentes em criptografia.
+Mistral Multimodal Embed, também conhecido como Clipstral, nosso novo modelo Forged para busca visual, em ação para diagnóstico de cultivos. Quais plantas estão doentes? Verificar fotos a olho é lento. Descreva: “uma planta de tomate com requeima tardia: manchas marrom-escuras nas folhas e caules.” Em 75 fotos, os top 3 do Clipstral são todos requeima. O primeiro tomate saudável aparece na posição 27. Modelos Forged são modelos especializados em domínio construídos no Mistral Forge que superam modelos de fronteira em tarefas específicas a custo e compute muito menores.
 
-https://x.com/OpenAI/status/2129265016436334731
+https://x.com/MistralAI/status/2129962768455389488
+
+**ElevenLabs Developers** · @ElevenLabsDevs · 51 curtidas
+
+Speech to Text agora consegue identificar nomes de falantes introduzidos em conversas gravadas e ao vivo. Defina diarize=true e infer_speaker_names=true. As palavras vêm com IDs de falante e os nomes inferidos voltam em um mapa separado.
+
+https://x.com/ElevenLabsDevs/status/2129944066335134085
+
+**NVIDIA AI** · @NVIDIAAI · 271 curtidas
+
+Olá, #NeurIPS2026! Nossos pesquisadores estão apresentando mais de 150 papers, palestras e workshops esta semana em modelos abertos, robótica, saúde e ciência do clima. E parabéns aos autores do Nemotron-Cascade pelo Best Paper Award!
+
+https://x.com/NVIDIAAI/status/2130062704354492661
+
+**Resend** · @resend · 26 curtidas
+
+Como será o e-mail pós-quântico? Resumo: a Resend vai 1. Migrar para chaves de 2048 bits para novos domínios 2. Fornecer caminho de upgrade para domínios existentes 3. Construir DKIM pós-quântico quando os provedores de e-mail suportarem.
+
+https://x.com/resend/status/2129975200741826820
 
 ## IA · pessoas
 
-**Ethan Mollick** · @emollick · 375 curtidas
+**Ethan Mollick** · @emollick · 540 curtidas
 
-Vamos precisar reconstruir a natureza da ciência. Grande parte de sua estrutura institucional e intelectual foi construída em torno dos pontos fortes e limitações da inteligência humana. O que construiríamos se começássemos do zero em um mundo com inteligência humana e artificial?
+O que está acontecendo em matemática é certamente uma Singularidade de von Neumann (mudança acelerada que quebra as velhas formas humanas de trabalhar) e parece ser também uma Singularidade Vingeana (trabalho que ultrapassa a compreensão humana: provas que podemos verificar, mas não entender). Quais campos são os próximos? Quando?
 
-https://x.com/emollick/status/2129770232898281959
+https://x.com/emollick/status/2130195896524836962
 
-**Sam Altman** · @sama · 21,6 mil curtidas
+**Simon Willison** · @simonw · 524 curtidas
 
-Se você assinar o Plus e pedir ao seu dot para encontrar formas de economizar dinheiro (cancelar assinaturas não usadas, encontrar reembolsos elegíveis, negociar taxas mais baixas etc.), acho que você tem boa chance de economizar mais do que o custo do ChatGPT!
+Dois novos modelos de texto para fala de pesos abertos — rodei ambos no meu Mac e pedi ao Claude para montar uma UI que inclui modo de transcrição ao vivo, detalhes aqui.
 
-https://x.com/sama/status/2129644484980085159
+https://x.com/simonw/status/2130056958887780487
 
-**swyx** · @swyx · 185 curtidas
+**Andrew Ng** · @AndrewYNg · 3,7 mil curtidas
 
-Novo: O Caso para Engenharia de Sistemas de IA. "Software está resolvido". "O gosto é o gargalo". "A ambição é o gargalo". "Experimente minha skill, muda tudo". "Apresentando NewModel, nosso modelo mais poderoso ainda". Legal... mas fundamentalmente pouco sério! A Engenharia de IA precisa de uma abordagem de sistemas, como a Engenharia de ML construiu muita credibilidade real ao longo do tempo. Nova palestra ao vivo agora no @aiDotEngineer Sydney!
+Acabamos de lançar “Agent Harness Engineering”, um curso curto sobre os fundamentos de construir um harness de agente. Novidade: vem com um ambiente Practice Build (mostrado na imagem) no qual você pode pedir a um agente de código para construir um harness; e enquanto você constrói, um guia de IA separado observa por cima do ombro, dá sugestões e comemora seu progresso. Esta é uma nova forma de praticar habilidades de Engenharia de IA.
 
-https://x.com/swyx/status/2129719320594812968
+https://x.com/AndrewYNg/status/2130005290460541181
 
-**Simon Willison** · @simonw · 65 curtidas
+**Aravind Srinivas** · @AravSrinivas · 667 curtidas
 
-Aqui está meu vídeo demo do Datasette Apps - pense em Claude Artifacts para Datasette, permite construir apps HTML-JS dentro do Datasette que podem rodar queries contra seus dados.
+Na Perplexity, agentes agora lidam com quase todas as nossas operações diárias de segurança: triagem de alertas, revisão de segurança de PRs, validação de bug bounty, testes de penetração contínuos e preparação de patches, com aprovação humana obrigatória para ações consequentes.
 
-https://x.com/simonw/status/2129697003789779187
+https://x.com/AravSrinivas/status/2130061558688653511
 
-**Aravind Srinivas** · @AravSrinivas · 333 curtidas
+**Clement Delangue** · @ClementDelangue · 927 curtidas
 
-O modelo Neon dentro do harness do Perplexity é uma combinação realmente boa.
+Não sou especialista, mas não entendo a obsessão recente com mais regulação de controle de exportação em IA. Se não me engano, as leis de controle de exportação já estão entre as mais rigorosas do mundo e, graças à Nvidia, os EUA já concentram estimados 72% do compute mundial, quase uma ordem de magnitude a mais que a China, e a diferença está crescendo. A Anthropic sozinha, como uma única empresa, tem tanto compute quanto toda a China e 50x mais que seu maior concorrente chinês DeepSeek. Quanto mais diferença precisamos? Na minha opinião, a realidade é que não vamos vencer regulando demais uma tecnologia generalista (talvez você só ajude os labs de fronteira a ficarem ainda mais poderosos). Vamos vencer voltando às raízes americanas de ciência aberta e IA open-source para liberar o poder de todas as startups americanas, labs de ciência, academia, non-profits e big techs construindo umas sobre as outras, em vez de um par de labs gigantes de fronteira replicando os mesmos runs atrás de portas fechadas para maximizar receita. E regular perto do risco e do caso de uso, como sempre fizemos.
 
-https://x.com/AravSrinivas/status/2129639749929652274
+https://x.com/ClementDelangue/status/2129963530786861244
 
 ## Ferramentas
 
-**Supabase** · @supabase · 147 curtidas
+**Paul Copplestone** · @kiwicopple · 131 curtidas
 
-Nossa resposta à orientação da NSA sobre criptografia pós-quântica: Nenhuma mudança imediata é necessária para seu projeto Supabase. As APIs do projeto já negociam troca de chaves pós-quântica híbrida com clientes compatíveis, então mantenha seus navegadores, runtimes e bibliotecas de cliente atualizados. Dados em repouso usam AES-256 e não são afetados, então não há nada para recriptografar. Não é necessário mudar para HS256 ou rotacionar chaves com pressa. Leia o post para detalhes completos.
+Agora há 17 milhões de desenvolvedores usando o Supabase — 10 milhões a mais do que quando postei em março.
 
-https://x.com/supabase/status/2129598742907043942
+https://x.com/kiwicopple/status/2130180561541136707
 
-**Guillermo Rauch** · @rauchg · 475 curtidas
+**Supabase** · @supabase · 193 curtidas
 
-Local vs agentes remotos é uma falsa dicotomia. Agentes em todos os lugares. O vercel board ajuda agentes a coordenar trabalho entre local, cloud e híbrido. Agnóstico a harness e modelo, traga suas próprias assinaturas, o que quiser. Nunca haverá *um* agente, modelo ou fábrica. Surfe a onda.
+Anunciando Versionamento de Storage para o Dia 1 da Launch Week! Ative o versionamento em um bucket e o Storage guarda versões anteriores de arquivos que são deletados ou sobrescritos. Você pode restaurar versões mais antigas pelo dashboard ou pelas bibliotecas de cliente.
 
-https://x.com/rauchg/status/2129681590657888542
+https://x.com/supabase/status/2129954233772286463
 
-**GitHub** · @github · 162 curtidas
+**GitHub** · @github · 364 curtidas
 
-E se sua sessão de agente continuasse depois de você fechar a janela? O Protocolo Aberto de Host de Agente no GitHub Copilot permite que você continue de qualquer lugar. Como foi engenheirado.
+O GitHub Copilot Fusion escolhe os modelos, o fluxo de trabalho e o esforço de raciocínio para cada turno de uma tarefa de código agentica. Aqui está como construímos e como ele ficou em primeiro no Coding Agent Index da Artificial Analysis.
 
-https://x.com/github/status/2129647061729468802
+https://x.com/github/status/2129988989159633268
 
-**Amjad Masad** · @amasad · 304 curtidas
+**Guillermo Rauch** · @rauchg · 856 curtidas
 
-Respeito à equipe da Anything pelo que construíram e obrigado por confiar seus usuários a nós. Para a comunidade Anything: bem-vindos ao Replit! Estamos animados em tê-los e ansiosos para ajudar vocês a continuar construindo.
+MCP é possivelmente o protocolo final da internet. Seus servidores MCP agora têm Observabilidade embutida no Vercel.
 
-https://x.com/amasad/status/2129772254515143085
+https://x.com/rauchg/status/2129947833294061975
 
-**Notion** · @NotionHQ · 70 curtidas
+**Notion** · @NotionHQ · 446 curtidas
 
-“mantemos nossa ontologia da empresa (negócios + engenharia) versionada no Notion como o sistema de registro compartilhado tanto para humanos quanto para agentes.”
+Copie e cole isto para seus agentes e eles usarão o Notion como o sistema de contexto que os conecta todos.
 
-https://x.com/NotionHQ/status/2129760335821496624
+https://x.com/NotionHQ/status/2130144833054572839
 
 ## Produto
 
-**Peter Yang** · @petergyang · 23 curtidas
+**Peter Yang** · @petergyang · 1,5 mil curtidas
 
-Perguntei a @jsnnsa na @spawn: "Você está preocupado com o ROI de gastar US$ 3M por mês em tokens?" A resposta: Rastreamento muito cuidadoso do ROI de cada token, de uma forma que não se pode fazer com trabalho humano. Sabemos onde cada token foi gasto e se foi lamentável ou valeu a pena. Mas estamos mais preocupados com o custo de oportunidade de não gastar o suficiente [em tokens]. Se ficássemos conservadores e gastássemos pouco em tokens, talvez não conseguíssemos fazer iOS tão rápido. Ou talvez o primeiro grande jogo de IA super-humana não seja construído no Spawn. Então nosso objetivo principal é descobrir quantos dólares de tokens podemos implantar produtivamente.
+Ainda não acredito que um garoto de 12 anos pulou no ar e pisou na cabeça e no pescoço do Jacky enquanto ele já estava no chão. Honestamente ainda estou com raiva disso.
 
-https://x.com/petergyang/status/2129742732054921540
+https://x.com/petergyang/status/2130132842059534504
 
 ## Startups e VC
 
-**Jason Lemkin** · @jasonlk · 15 curtidas
+**Garry Tan** · @garrytan · 295 curtidas
 
-Merda que nossos agentes fazem: Agentes de IA agora são uma fonte top-5 de tráfego para o SaaStr. Passamos uma década fazendo marketing para humanos.
+IA significa que se você consegue falar, você consegue construir.
 
-https://x.com/jasonlk/status/2129773217803862186
+https://x.com/garrytan/status/2130125584378528197
 
-**a16z** · @a16z · 262 curtidas
+**a16z** · @a16z · 70 curtidas
 
-Sam Altman sobre enxames de agentes de IA como um novo vetor fundamental de leis de escala: "Agora podemos colocar muito mais compute em um problema valioso e fazê-lo produtivamente." "Na verdade, um gráfico que eu queria fazer é, a cada ano desde 2020, qual foi a maior quantidade de compute que poderíamos gastar produtivamente em dólares em qualquer problema dado? E aumentou incrivelmente rápido, e podemos resolver problemas muito mais difíceis, mas também agora podemos simplesmente colocar tanto compute em um problema." "Então foi incrível ver isso para matemática. Você poderia ter uma frota de 10.000 agentes coordenados, trabalhando juntos, e eles podem fazer algo que você realmente não consegue imaginar 10.000 pessoas fazendo e coordenando sem um líder." "Sem ego no caminho, plena disposição desapaixonada de abandonar uma ideia por uma mais promissora ou pegar outra. Sem orgulho de autoria, apenas tentando resolver o problema."
+Anish Acharya da a16z sobre o gap entre o quão rápido os modelos estão melhorando e o quão lentamente as empresas estão mudando: “Acho que o progresso dos modelos está acontecendo mais rápido do que nunca. Mas se você olhar para algo como difusão econômica. Eu cresci numa cidade pequena. Voltei para casa no verão passado. As vidas das pessoas não mudaram tanto.” “Podemos estar superestimando quantos problemas são limitados por inteligência... Uma grande mudança será usar IA versus reorganizar toda a sua empresa em torno da IA.” “Levamos 40 anos para ir da invenção da eletricidade até reorganizar as fábricas. E isso significa queimar os prédios e começar do zero versus pegar o que antes era carvão e simplesmente trocar por eletricidade.” “As empresas mais ambiciosas estão repensando tudo em torno dos modelos.”
 
-https://x.com/a16z/status/2129679824444887298
+https://x.com/a16z/status/2130082481416401035
 
-**Greg Isenberg** · @gregisenberg · 987 curtidas
+**Jason Lemkin** · @jasonlk · 40 curtidas
 
-Nunca foi tão fácil se candidatar a um emprego, e nunca foi tão difícil conseguir um. Mas um pequeno grupo de pessoas está usando IA/open source para ser contratado mesmo assim! Eles usam repositórios GitHub como career-ops para encontrar empregos reais / adaptar o CV, e treg para enviar e-mail à pessoa que comanda a equipe.
+“Acredito que automação de marketing é uma categoria morta. Acredito que agentes vão assumir tudo isso. É anacrônico ter humanos enviando e-mails.”
 
-https://x.com/gregisenberg/status/2129675586968924518
+https://x.com/jasonlk/status/2130088598464569629
+
+**Greg Isenberg** · @gregisenberg · 1,1 mil curtidas
+
+Como viralizar (sem depender da sorte). Victor Guo conseguiu 2 bilhões de views e neste episódio do Startup Ideas Podcast ele explica como usa agentes de IA, Claude e bom senso para fazer isso. É a explicação mais clara de viralizar que já ouvi.
+
+https://x.com/gregisenberg/status/2130059439503724777
 
 ## Gestão
 
-**Aaron Levie** · @levie · 938 curtidas
+**Aaron Levie** · @levie · 173 curtidas
 
-Uma oportunidade enorme na camada de implementação de IA agora. Quase toda empresa vai precisar de suporte para implementar agentes de IA, rearquitetar seus fluxos de trabalho para extrair o valor total deles, e inevitavelmente acompanhar as atualizações que continuam vindo. A maioria das organizações ainda está presa pensando em IA como uma ferramenta com a qual você conversa, em vez de um sistema que ajuda a automatizar o trabalho para você. A diferença em como você implementa essas duas abordagens é massiva. Uma é sobre usuários finais auto-adotando a tecnologia para melhorar sua produtividade pessoal, a outra é sobre reimaginar o resultado de negócio subjacente. Poucas empresas estão cheias de talento que possa impulsionar a fusão de tecnologia e processo. É uma habilidade rara, e mesmo que você a tenha, muitas vezes sua visão da tecnologia está desatualizada e fica para trás. Toneladas de oportunidade para os FDEs e firmas que realmente podem ajudar empresas a rewiring suas organizações para o benefício total da IA. E não é uma coisa única. Um dos desafios com a taxa de progresso da IA é que você tem que regularmente voltar e tentar a coisa que não funcionou antes para ver se agora funciona, e você tem que constantemente reimplementar a coisa que estava funcionando para extrair muito mais output dela. Em todas as outras formas de tecnologia as atualizações são relativamente lentas e muito mais lineares na maioria dos casos, tornando muito mais fácil acompanhar. Isso é difícil o suficiente para indivíduos acompanharem, e muitas vezes ainda mais difícil para grandes empresas. É por isso que há tanta oportunidade.
+Contexto é tudo para agentes e vai determinar inteiramente se as empresas conseguem de fato extrair alavancagem real da IA ou não. Se as pessoas precisam de acesso aos dados certos para serem produtivas, os agentes precisam disso 100 vezes mais. Gestão de conhecimento foi uma das categorias mais ingratas de trabalho empresarial por basicamente toda a história da TI. Agora, de repente, pode se tornar uma das mais importantes. Na maioria das empresas esses projetos falham porque a informação fica desatualizada. O upside era limitado porque no máximo você economizava uma hora por dia quando as pessoas buscavam informação. Agora, com agentes, temos informação que pode ser lida e processada em velocidade de máquina e em escala essencialmente infinita. Isso significa que a alavancagem de acessar a informação certa sobe dramaticamente, e os desastres de trabalhar com a informação errada são proporcionalmente ruins. Esse contexto vive dentro da informação empresarial, e a forma como as empresas organizam, governam e conectam isso entre pessoas e agentes vai determinar o quão rápido elas conseguem avançar com IA. É um problema enorme a resolver em negócios de todos os tamanhos. Toneladas de oportunidade para quem conseguir construir isso para empresas hoje. Nada disso acontece organicamente — exige disciplina e esforço reais, mas os ganhos de output se tornam enormes.
 
-https://x.com/levie/status/2129770794431746428
+https://x.com/levie/status/2130181274728046692
 
-**Nikita Bier** · @nikitabier · 10 mil curtidas
+**Satya Nadella** · @satyanadella · 984 curtidas
 
-O mercado para limpar a bagunça deixada pela IA será quase tão grande quanto o mercado de IA.
+Mesmos modelos, harnesses diferentes, e o harness faz a diferença. Ótimo ver o Copilot CLI empatado em primeiro no leaderboard da Hugging Face.
 
-https://x.com/nikitabier/status/2129667973866512665
+https://x.com/satyanadella/status/2130105136706167114
 
-**Addy Osmani** · @addyosmani · 301 curtidas
+**Tobi Lutke** · @tobi · 849 curtidas
 
-É saudável formar suas próprias opiniões. Faça espaço para isso. Opiniões vêm de muitos lugares hoje, incluindo agentes. É fácil ficar viciado no conforto das opiniões fortes dos outros e alérgico ao atrito do pensamento real. Não se esqueça de aplicar pensamento crítico.
+Isso é uma ideia brilhante. (Sobre formalizar a lei federal dos EUA em Lean: 302 mil seções, 1,2 milhão de cross-references e 2,2 milhões de regras usadas para identificar erros lógicos.)
 
-https://x.com/addyosmani/status/2129840104697135426
+https://x.com/tobi/status/2130152925787734173
 
-**Gergely Orosz** · @GergelyOrosz · 200 curtidas
+**Gergely Orosz** · @GergelyOrosz · 719 curtidas
 
-O que “software factory” significa para você? (Está se tornando um termo realmente sobrecarregado!)
+E se a razão pela qual a maioria dos vendors de “software factory” está tão forte em FDEs é porque eles estão secretamente colocando práticas de engenharia de software no lugar dos clientes (CI/CD, observabilidade, feature flagging... talvez até métodos formais 101)? Sem isso, “fábricas de software” não funcionam.
 
-https://x.com/GergelyOrosz/status/2129832310732120138
+https://x.com/GergelyOrosz/status/2130094538043641942
+
+**Nikita Bier** · @nikitabier · 4,1 mil curtidas
+
+Tivemos muita sorte com o quão bem a internet se saiu. Mas com o quão transformadora a IA será, seria tolo dar o que temos como garantido. Isso é algo que vi em primeira mão no X quando os modelos de linguagem decolaram. Quando a inteligência se torna abundante, tudo que foi construído na premissa de que ela era escassa se torna vulnerável: a autenticidade das redes sociais, a abertura da web, a cibersegurança e mais. Vamos precisar lutar para salvar a internet e garantir que a IA possa fortalecê-la. Com tanto em jogo, essa é a luta em que estou investindo meu tempo. Mais por vir esta semana.
+
+https://x.com/nikitabier/status/2130055078602240335
 
 ## Notícias
 
+**Techmeme** · @Techmeme · 5 curtidas
+
+Fontes: autoridades dos EUA pediram à OpenAI e à Anthropic para encaminhar suas descobertas matemáticas impulsionadas por IA que possam afetar criptografia através do governo dos EUA (Bloomberg).
+
+https://x.com/Techmeme/status/2130168290324693419
+
+**Techmeme** · @Techmeme · 3 curtidas
+
+Fontes: contrabandistas chineses passaram a usar Reino Unido, França, Alemanha e Dinamarca para comprar chips de IA da Nvidia depois de um crackdown dos EUA no comércio ilegal via Sudeste Asiático (Financial Times).
+
+https://x.com/Techmeme/status/2130184594133794941
+
+**Techmeme** · @Techmeme · 9 curtidas
+
+Amazon confirma que está testando robôs de entrega de quatro rodas que sobem escadas da Rivr, startup de robótica autônoma de Zurique que adquiriu em março (GeekWire).
+
+https://x.com/Techmeme/status/2130197351952416926
+
+**MIT Technology Review** · @techreview · 17 curtidas
+
+Uma semana de sigilo, especulação e afirmações contraditórias sobre a capacidade da IA de quebrar criptografia tornou quase impossível saber o quanto devemos nos preocupar.
+
+https://x.com/techreview/status/2130009936201470190
+
 **Techmeme** · @Techmeme · 1 curtida
 
-Análise: 32 dos 100 problemas de matemática abertos mais estudados foram resolvidos desde maio, mais do que em 1992-2025 combinados; uma solução típica de IA custou ~US$ 100 em compute.
+O New York Times processa a SpaceXSI, a unidade de IA da SpaceX, alegando uso não autorizado de seus artigos de notícia para desenvolver e implantar IA generativa que alimenta o Grok (New York Times).
 
-https://x.com/Techmeme/status/2129848899548680412
-
-**Techmeme** · @Techmeme · 1 curtida
-
-Análise: previsão de capex de neocloud para 2027-2030 revisada para baixo de US$ 1,27T para US$ 754,8B em meio a desafios de financiamento, permissão e construção de data centers.
-
-https://x.com/Techmeme/status/2129858656699359721
-
-**Techmeme** · @Techmeme · 1 curtida
-
-O domínio de chips de IA da Nvidia destaca a necessidade dos EUA de reduzir sua dependência da empresa via regulação ou competição, não protegê-la de seus erros.
-
-https://x.com/Techmeme/status/2129861182530154840
-
-**Techmeme** · @Techmeme · 0 curtidas
-
-América Latina está vendo um rápido build-out de data centers, com 80+ instalações planejadas ou em construção no Brasil, onde ~90% da energia vem de fontes renováveis.
-
-https://x.com/Techmeme/status/2129853587266347109
-
-**Techmeme** · @Techmeme · 2 curtidas
-
-Montadoras europeias estão recorrendo a agentes de IA e outras ferramentas para aumentar produtividade e encurtar ciclos de desenvolvimento de veículos para acompanhar rivais chineses.
-
-https://x.com/Techmeme/status/2129856102154354905
+https://x.com/Techmeme/status/2130194720106438946
 
 Posts pessoais ou de política ficam de fora; posts longos aparecem resumidos, com o link para ler inteiro.
