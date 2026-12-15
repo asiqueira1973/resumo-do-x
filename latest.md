@@ -1,193 +1,199 @@
-# Notícias de Tech do X · 14/12
+# Notícias de Tech do X · 15/12
 
 Resumo dos destaques de tecnologia do dia, dos perfis que eu acompanho, nas últimas 24 horas. Traduzidos para o português.
 
 ## IA · empresas
 
-**ClaudeDevs** · @ClaudeDevs · 2,7 mil curtidas
+**ClaudeDevs** · @ClaudeDevs · 6,2 mil curtidas
 
-Estamos implementando uma nova forma de compartilhar os dados na página de status do Claude. Agora é baseada na parcela de requisições que têm sucesso, em vez dos incidentes que publicamos. Você pode ver em status.claude.com
+Estamos facilitando a criação das suas próprias avaliações de revisão de código. O /eval-builder no Claude Code transforma seus pull requests passados em uma avaliação. Ele roda /code-review em PRs com bugs conhecidos e mostra quais bugs ele pegou e quais perdeu.
 
-https://x.com/ClaudeDevs/status/2131425756920304017
+https://x.com/ClaudeDevs/status/2132635379463537078
 
-**OpenAI** · @OpenAI · 91,3 mil curtidas
+**OpenAI** · @OpenAI · 95 mil curtidas
 
-GPT-6.3 Astra pode construir coisas de ponta a ponta que nenhum modelo conseguia antes. Incluindo este vídeo. Ele define a fronteira em coding, design visual e trabalho profissional — e é um colaborador melhor ao longo do caminho. Disponível hoje, com 3x mais uso para Plus, Pro e Business vs GPT-6.2 Astra no mesmo plano.
+Você fala. O Skydive faz. Apresentando o Skydive no ChatGPT: uma maneira totalmente nova de usar seu computador. Basta dizer o que você quer, falando ou digitando, e veja acontecer na velocidade da luz. Lançando hoje no app desktop do ChatGPT para macOS para usuários Pro fora da EEA, UK e Suíça, e usuários Business Premium em todos os lugares.
 
-https://x.com/OpenAI/status/2131466959531442389
+https://x.com/OpenAI/status/2132557293476823050
 
-**Perplexity** · @perplexity_ai · 383 curtidas
+**Claude** · @claudeai · 76,6 mil curtidas
 
-GPT-6.3 Astra está disponível no Perplexity e Computer. No nosso benchmark WANDR, ele pontuou 84,6% a $3,13 por tarefa, subindo 6,7 pontos em relação ao GPT-6.2 Astra a menos da metade do custo. Disponível agora para assinantes Max e Enterprise Max na web, mobile e desktop.
+Faça seus próprios widgets de Tela Inicial com o Claude. Descreva o que você quer ver, como notas para sua próxima reunião ou um placar de pickleball, e o Claude constrói. Widgets podem puxar de um app que você conecta e ficam atualizados. Agora em beta no iOS e Android.
 
-https://x.com/perplexity_ai/status/2131846009944994275
+https://x.com/claudeai/status/2132534213522149429
 
-**ClaudeDevs** · @ClaudeDevs · 1,1 mil curtidas
+**NVIDIA AI** · @NVIDIAAI · 1,2 mil curtidas
 
-Tivemos perguntas sobre como configurar o Claude Approvals (em beta nos planos Team e Enterprise). Você pode começar com um arquivo de política que define quais PRs o Claude pode aprovar e quem assina. Execute em modo observe para ver o que ele decidiria em PRs reais antes de aplicar.
+200 milhões de downloads! Obrigado, comunidade Nemotron. Os modelos e datasets abertos NVIDIA Nemotron ultrapassaram 200M de downloads no HuggingFace. Para cada desenvolvedor, pesquisador e contribuidor que nos ajudou a alcançar este marco: mal podemos esperar para ver o que vocês construirão a seguir.
 
-https://x.com/ClaudeDevs/status/2131114528100237504
+https://x.com/NVIDIAAI/status/2132576367548191164
 
-**ElevenLabs Developers** · @ElevenLabsDevs · 213 curtidas
+**Perplexity** · @perplexity_ai · 456 curtidas
 
-Apresentando o ElevenCreative MCP. Faça voiceovers, efeitos sonoros, imagens e vídeo sem sair do Claude, ChatGPT ou Cursor.
+Nossa pesquisa mais recente mostra que colaboração multi-agente pode superar roteamento de modelos em tarefas agenticas. Quando um modelo forte delega subtarefas mais simples para um mais barato, o par supera roteadores usando os mesmos dois modelos em cerca de 12 pontos a menos da metade do custo.
 
-https://x.com/ElevenLabsDevs/status/2131782456189637007
+https://x.com/perplexity_ai/status/2132549608811421988
 
-**NVIDIA AI** · @NVIDIAAI · 392 curtidas
+**ElevenLabs Developers** · @ElevenLabsDevs · 618 curtidas
 
-O primeiro modelo da Perplexity no NVIDIA NIM está aqui! Execute o pplx-decider, o modelo de decisão da Perplexity AI, de duas formas: experimente o endpoint hospedado gratuito ou baixe o NIM para rodar na sua própria infraestrutura.
+Nós escrevemos muitos docs de desenvolvedor sobre prompting. Nenhum deles inclui este.
 
-https://x.com/NVIDIAAI/status/2131531993108344877
+https://x.com/ElevenLabsDevs/status/2132582280145019248
 
 ## IA · pessoas
 
-**Ethan Mollick** · @emollick · 193 curtidas
+**Ethan Mollick** · @emollick · 664 curtidas
 
-É meio legal que estamos no Maximum Fun Workflows agora. Uma boa forma de usar IA é divagar com uma ideia interessante, ir e voltar enquanto ela faz protótipos e você escolhe o que quer (ou manda fazer todos) e depois pede para melhorar um monte.
+Preocupações com IA que antes eram um grande problema e que diminuíram em importância com os modelos e harnesses mais recentes: gerenciar a janela de contexto, RAG, gerenciar memórias, alucinações, knowledge cutoffs, structured outputs... Muito da expertise em IA era nós compensando modelos mais fracos.
 
-https://x.com/emollick/status/2132332515264434557
+https://x.com/emollick/status/2132612411911979127
 
-**Simon Willison** · @simonw · 189 curtidas
+**Demis Hassabis** · @demishassabis · 4,3 mil curtidas
 
-O vídeo de hoje cobre "shot-scraper video" - minha ferramenta CLI para criar demos de vídeo de aplicações web baseadas em um arquivo storyboard.yml, um formato projetado para ser fácil para agentes escreverem para que possam criar demos do seu trabalho.
+Este é um experimento fascinante do @miu21590! Muito orgulhoso das respostas do Neon aqui. Estou cada vez mais da opinião de que a personalidade do modelo vai ter um grande impacto na segurança, especialmente no mundo multi-lineage multi-agentico que provavelmente estamos entrando...
 
-https://x.com/simonw/status/2132277146353860683
+https://x.com/demishassabis/status/2132667128998174833
 
-**Aravind Srinivas** · @AravSrinivas · 680 curtidas
+**Aravind Srinivas** · @AravSrinivas · 572 curtidas
 
-Cruzou 200B agora. 2,5x a taxa do Opus 5.5 em termos de escolhas manuais no seletor de modelo.
+A pílula da bitter lesson da configuração de colaboração multi-agente da Perplexity (sobre roteamento tradicional de modelos) é que os modelos vão descobrir como alocar compute efetivamente entre si em vez de você hard-codar as coisas. Construa um bom harness multi-agente, sente-se e relaxe.
 
-https://x.com/AravSrinivas/status/2132239372766646735
+https://x.com/AravSrinivas/status/2132570020790296922
 
-**Logan Kilpatrick** · @OfficialLoganK · 11,2 mil curtidas
+**Sam Altman** · @sama · 17,8 mil curtidas
 
-Uma das maiores armadilhas ao usar IA é que você acaba enviando mais lixo em vez de multiplicar por 10 a qualidade + craft do seu trabalho. Todo produto em 2027 deveria ser top tier craft + design + thoughtful.
+O Skydive é muito rápido e quando funciona bem você se sente como um super-herói. É um pequeno lembrete de quanto melhor a tecnologia pode ficar.
 
-https://x.com/OfficialLoganK/status/2132190247186489765
+https://x.com/sama/status/2132570430586376613
 
-**Nicolas Bustamante** · @nicbstme · 186 curtidas
+**Nicolas Bustamante** · @nicbstme · 2,1 mil curtidas
 
-A IA deveria nos deixar desempregados, mas em vez disso fomos de trabalhar 9-5 para 996 para 777 lol. Agentes são tão rápidos que agora nós somos o gargalo. Apenas proxies de carne entre agentes e seus objetivos, clicando em approve, ajustando instruções, decidindo o que sucesso parece. Somos forçados a operar em velocidade de máquina, não velocidade humana mais e é por isso que estamos todos exaustos. E só vai acelerar até que os modelos possam fazer a coordenação e definição de objetivos sozinhos.
+Meu Deus, pedi ao Skydive da OpenAI para clonar o Apple Notes usando Claude Code e fui fazer o jantar. 50 min depois eu tinha uma réplica exata. Zero supervisão humana. Ele abriu o Apple Notes, clicou por aí, explorou todas as features, escreveu uma spec ridiculamente detalhada, fez o Claude Code construir, testou e ficou indo e voltando com o Claude até você literalmente não conseguir distinguir qual era o original. Se alguma coisa, o novo parece mais rápido porque é construído em uma stack mais moderna... Onde isso nos deixa como engenheiros de software? Você nem precisa mais de um harness sofisticado. Apenas uma IA que pode ver sua tela, clicar por aí e dizer a outras IAs o que fazer. Eu sabia que isso estava vindo, mas cara, ainda estou processando o que acabei de testemunhar. A grande reescrita de todo o software já escrito por humanos está prestes a acontecer e estou começando a me perguntar se sequer precisaremos de engenheiros de software para isso. (continua no post)
 
-https://x.com/nicbstme/status/2132295742828286234
+https://x.com/nicbstme/status/2132679570008760400
 
 ## Ferramentas
 
-**Guillermo Rauch** · @rauchg · 1,8 mil curtidas
+**PostHog** · @posthog · 1,6 mil curtidas
 
-Já estamos vendo pessoas que nunca tocaram em código construir coisas impressionantes, e veremos muitas mais ao longo do tempo. Isso vai deixar alguns "especialistas" extremamente irritados. Muitos desses outspoken nunca "entenderam" de qualquer forma. Steve Jobs construiu o iPhone focando na experiência do usuário final e trabalhando de trás para frente na engenharia. Como paralelo, engenheiros sempre debateram que tipo de "testing" era mais efetivo. Você tinha os engenheiros que focavam em "o sistema end to end funciona e entrega o que o cliente quer" e isso informava sua metodologia de testing, e então você tinha as pessoas escrevendo um teste que add(2, 2) ainda é 4. Floresta ou árvores. Engenharia sempre foi sobre entregar deleite aos clientes em escala. Eu chamei a era que estamos passando agora de o verdadeiro nascimento da engenharia de software. Se você não sabe absolutamente nada sobre o que aconteceu nos últimos 50 anos, não se sinta tímido ou diminuído. Foque em shipar.
+Acabamos de atingir $100M ARR. De $1M a $50M levamos 3 anos e 10 meses. De $50M a $100M levou apenas 7 meses. Para os mais de 15.000 de vocês que nos pagam, obrigado. Para os mais de 500.000 times que usam o PostHog de graça, obrigado por fazerem parte da nossa jornada também. Aqui está o que estamos construindo para vocês a seguir:
 
-https://x.com/rauchg/status/2132198167341109454
+https://x.com/posthog/status/2132523176131498013
 
-**Amjad Masad** · @amasad · 218 curtidas
+**Linear** · @linear · 86 curtidas
 
-Muita da infraestrutura crítica do mundo roda em software envelhecido porque modernizá-lo era economicamente inviável. A IA está mudando a economia de software, finalmente inclinando o balanço de poder em direção aos defensores cibernéticos. Eu escrevi sobre a era do software "self-healing" no Semafor:
+Duas palavras: “build it.” Em 7 minutos, @artman usa o Linear Code no Workbench para shipar um PR com screenshots e um live preview.
 
-https://x.com/amasad/status/2132195021084610570
+https://x.com/linear/status/2132523670660640977
 
-**Notion** · @NotionHQ · 231 curtidas
+**Notion** · @NotionHQ · 167 curtidas
 
-Todo time precisa de um escritório. Até os agentes.
+Estamos tornando o gasto com IA mais fácil de gerenciar no Notion. Apresentando o AI Command Center: um único lugar onde admins de workspace podem rastrear uso de IA, ver para onde os créditos de IA estão indo e escolher quais modelos estão disponíveis para o time.
 
-https://x.com/NotionHQ/status/2132344948918018505
+https://x.com/NotionHQ/status/2132613424874234252
 
-**GitHub** · @github · 148 curtidas
+**Cloudflare** · @Cloudflare · 845 curtidas
 
-Antes de escolher um novo framework, descubra o que ainda funciona. Aqui está uma forma evidence-first de escolher seu próximo passo seguro de modernização, e como codificá-lo em uma skill de agente GitHub Copilot.
+Cloudflare anuncia acordo de mais de $8,6 bilhões com empresa líder de IA dos EUA para entregar infraestrutura de compute CPU em parceria inovadora.
 
-https://x.com/github/status/2132185039572029905
+https://x.com/Cloudflare/status/2132587293529489645
+
+**Databricks** · @databricks · 65 curtidas
+
+Seu terminal acabou de ficar muito mais poderoso. O Genie Code CLI está agora geralmente disponível: um agente de coding local purpose-built para data e AI. Vá de arquivos locais para tabelas Unity Catalog e dashboards em um único prompt.
+
+https://x.com/databricks/status/2132556239955480982
 
 ## Produto
 
-**Peter Yang** · @petergyang · 145 curtidas
+**Aakash Gupta** · @aakashgupta · 0 curtidas
 
-Este garoto de 16 anos fez um discurso melhor sobre Jacky e o que está acontecendo do que qualquer político. Ele é incrível.
+O novo agente de IA da OpenAI faz o trabalho típico por $4. O melhor da Anthropic cobra $10,99. Antes de decidir que é um blowout, pense em como você trataria um encanador que acabou de contratar. Você daria a ele a torneira pingando primeiro. O porão inundado vai para o cara que já mostrou que não vai piorar as coisas. Modelos de IA são tratados exatamente da mesma forma, e você pode ver isso acontecer nos números. (continua no post)
 
-https://x.com/petergyang/status/2132331120750735799
+https://x.com/aakashgupta/status/2132755542028562690
+
+**Peter Yang** · @petergyang · 6 curtidas
+
+Acabei de jogar mais algumas partidas de Starcraft 2 e o Skydive consegue bater Easy e talvez Medium computer, mas morre no Hard. É bom em macro, mas ruim em microar unidades. Talvez eu precise do plano 500 para ter o Skydive fast mode.
+
+https://x.com/petergyang/status/2132709803478905193
 
 ## Startups e VC
 
-**Jason Lemkin** · @jasonlk · 15 curtidas
+**Paul Graham** · @paulg · 1,9 mil curtidas
 
-Merda que nossos agentes fazem: Nosso maior usuário de Clay, ZoomInfo e Artisan não é uma pessoa. É nosso AI VP Revenue.
+O progresso intelectual frequentemente consiste em perceber que não é tudo sobre nós. Copérnico mostrou que não estamos no centro do universo; Darwin mostrou que não fomos criados à imagem de Deus; a IA provavelmente está prestes a mostrar que não somos a última palavra em inteligência.
 
-https://x.com/jasonlk/status/2132310109627830358
+https://x.com/paulg/status/2132592532089700808
 
-**Jason Lemkin** · @jasonlk · 65 curtidas
+**Pieter Levels** · @levelsio · 6 curtidas
 
-Eu desafiaria todo vendor em 2027 a se mover para pricing mensal. Nada sobre HubSpot ou Attio aqui, eu só acho que é hora. Evita drama de renovação. Hora de morrer. Mantém você honesto. Ganhe, não crie prisioneiros. Torna MUITO mais fácil para agentes te escolherem. Agentes vão chutar vendors que são fáceis e frictionless de onboard. MCP é parte disso. Assim como poder tentar e qualificar em minutos. Confie em mim no ponto final. Contratos anuais vão levar a muita resistência de agentes. Não importa o quanto de AEO e GEO você reivindique fazer.
+Tudo o que faço agora é colocar todo o meu dinheiro em ações da Google, SpaceX, Anthropic, Microsoft (como proxy da OpenAI) e Amazon. Eles vão comer (quase) tudo. Não que eu goste, mas é a tese de investimento mais lógica para mim, totalmente compartilhada pela maioria dos meus amigos ricos de alto QI. Isso e talvez fornecedores de robótica.
 
-https://x.com/jasonlk/status/2132254009431855608
+https://x.com/levelsio/status/2132762498046779520
 
-**a16z** · @a16z · 171 curtidas
+**Tomasz Tunguz** · @ttunguz · 59 curtidas
 
-Ben Horowitz sobre o curso de faculdade que o levou para a tech, e o convenceu que computadores substituiriam tudo que ele possuía: "Eu não sabia nada sobre computadores quando cheguei na faculdade. Era uma era diferente no início dos anos 80. Mas eu fiz uma das aulas introdutórias de ciência da computação, e fiquei tipo, 'Whoa.'" "A coisa que me pegou foi, havia uma prova que um cara chamado Alan Turing fez onde ele provou que se você construísse um computador que fosse o que ele referia como Turing complete, então você nunca poderia construir uma máquina que fosse mais computacionalmente poderosa." "Você poderia construir uma máquina mais rápida. Mas nenhuma máquina poderia fazer o que aquela máquina não pudesse." "E então eu soube então que todas aquelas coisas que eu tinha, como clock radio, calculadora, word processor, todas aquelas coisas iam embora, porque ia haver uma máquina que governava todas." "Assim que eu realizei isso, fiquei tipo, 'Eu tenho que estar neste campo.' E então eu continuei em ciência da computação, e então eu construí uma empresa."
+Até o final de 2027, modelos classe Fable vão rodar no seu telefone. Stanford encontra que a inteligência por watt de modelos pequenos dobra a cada ano. Um laptop já roda um modelo tão bom quanto a fronteira era há nove meses.
 
-https://x.com/a16z/status/2132236441073983505
+https://x.com/ttunguz/status/2132597541178912924
 
-**Pieter Levels** · @levelsio · 268 curtidas
+**Greg Isenberg** · @gregisenberg · 419 curtidas
 
-A Tailândia tem uma oportunidade realmente grande em tornar a incorporação fácil e rodar um negócio fácil. Eles podem pegar muito do mercado de Singapura se fizerem isso bem. A maioria das pessoas registra empresas em Singapura não por causa de baixo imposto, o imposto corporativo é na verdade moderado a alto (17%) mas a contabilidade é fácil e tribunais e governo são pro-business. A Tailândia poderia fazer isso porque já tem estrangeiros se mudando aqui por décadas, mas eles não estão capturando a atividade de negócio dos estrangeiros, apenas seus gastos pessoais (e talvez imposto de renda pessoal mas não realmente porque geralmente é renda estrangeira isenta). Portugal cometeu o erro fatal de receber centenas de milhares de estrangeiros de alta renda alto QI alta tech a partir de 2020 e tornar muito difícil mover sua empresa lá, perdendo muito da renda de imposto corporativo. Se eu fosse rodar um país, eu copiaria o modelo de empresa de Singapura (Pte Ltd), e apenas copiaria sua legislação de empresa, e atrairia os melhores estrangeiros junto com suas empresas internacionais.
+Aqui está uma coisinha divertida que você pode fazer agora que o Grok Bot pode deployar apps. Busque no X por "I wish there was an app that", escolha uma, e faça o Grok Bot construir com hosting e logins. Depois responda à pessoa com o link. Você costumava construir algo e depois procurar um cliente, e agora você pode achar o cliente primeiro e construir para eles no mesmo dia!! (continua no post)
 
-https://x.com/levelsio/status/2132379876841984090
+https://x.com/gregisenberg/status/2132637898381869494
 
 ## Gestão
 
-**Aaron Levie** · @levie · 153 curtidas
+**Aaron Levie** · @levie · 267 curtidas
 
-Gaming, animação, filme, arquitetura, design de produto físico, marketing e muitas outras indústrias criativas estão prestes a passar por transformação massiva por causa do que agentes podem fazer agora. Agora temos a capacidade de obter o conteúdo de mais alta qualidade, produzido a uma fração do custo, e em uma fração do tempo. Enquanto algumas dessas categorias não têm os mesmos aspectos non-zero sum de software (pessoas só podem consumir tanto media ou produtos por dia), há muitas lições de software que provavelmente emergirão nessas categorias também: O processo criativo será mudado para sempre. Cada ideia será prototipada instantaneamente, e centenas de variantes serão iteradas para produzir o melhor conteúdo possível. O processo de storyboarding em qualquer coisa será 10X mais rápido e 10X mais rico em qualidade. Os níveis de qualidade vão subir dramaticamente. Toda decisão sobre produtos é um trade-off em tempo e recursos. Todo shot em um filme. Toda cena em um jogo. E assim por diante. Qualidade agora pode ir 10X trivialmente. Tempo fantástico para ser um produtor indie (assumindo que você possa conseguir distribuição). Geralmente você tem poucas vantagens quando é pequeno em qualquer uma dessas indústrias porque qualquer projeto pode levar dezenas ou centenas de pessoas. Mas agora pode levar apenas um casal, e ser pequeno significa que você pode alavancar as ferramentas mais rápido e queimar quaisquer processos passados muito mais facilmente. Muitos novos gêneros de media e conteúdo e produtos serão produzidos. Muitas ideias de nicho que não poderiam ter sido exploradas antes agora são possíveis. Alguns permanecerão nichos, mas outros se tornarão mainstream onde isso teria sido impossível antes. Experts com taste sempre ainda vão à frente mais. Haverá toneladas de lixo, mas a maioria disso irá embora uma vez que a novidade subside. Pessoas que fazem isso sua profissão ainda farão a maior parte da produção, apenas muito mais dela agora. A grande coisa é que as pessoas com ideias incríveis e habilidades técnicas podem fazer a maior parte do stack, o que significa que elas têm muito mais leverage do que antes. Muitas implicações de baixar dramaticamente o custo da produção de conteúdo criativo com IA, e claramente haverá mudanças maiores de indústria como resultado.
+Este post captura uma grande parte de como os moats vão parecer no futuro. Você tem que assumir que a quantidade de tempo e esforço que leva para processar ou produzir qualquer coisa digital é acelerada por pelo menos 100X. Software, pesquisa, insights, decisões de cyber, entretenimento, designs de manufatura e assim por diante. Tudo isso vai sair ordens de magnitude mais rápido do que antes, o que significa que seu moat não pode ser precisamente apenas o output digital da sua organização como frequentemente podia ser em algumas áreas no passado. (continua no post)
 
-https://x.com/levie/status/2132346105824502059
+https://x.com/levie/status/2132709049334734938
 
-**Gergely Orosz** · @GergelyOrosz · 800 curtidas
+**Gergely Orosz** · @GergelyOrosz · 226 curtidas
 
-É selvagem como alguém com zero background técnico construiu este app totalmente custom em ~3 meses, para encaixar perfeitamente o que eles queriam para seu pequeno negócio. Construído com Claude por um trainer na minha academia, com o plano de $20/mês, deployed no Cloudflare e usando Resend para emails. Pessoas que não sabem nada sobre coding estão realmente construindo e deployando software de produção, selvagem. O pool de “software developers” está se expandindo com essas ferramentas de IA (Eu uso este app também, e é… fine? Funciona como você esperaria)
+Depois de quase 6 dias de uma brecha de segurança na IBM HashiCorp e outage total do Terraform Cloud, a IBM decide que a melhor estratégia de comunicação é fingir que nada aconteceu. Nenhum detalhe sobre quais dados os atacantes podem ter acessado. Nenhum detalhe por que levou mais de 5 dias para restaurar o serviço. Nem mesmo um pedido de desculpas. (continua no post)
 
-https://x.com/GergelyOrosz/status/2132123020244262913
+https://x.com/GergelyOrosz/status/2132750806046658808
 
-**Addy Osmani** · @addyosmani · 3,7 mil curtidas
+**Sundar Pichai** · @sundarpichai · 4,2 mil curtidas
 
-Aprenda, desaprenda, reaprenda. Para reinventar a si mesmo, você tem que estar disposto a ser um iniciante novamente e deixar seu ego de lado.
+Realmente gosto de usar o novo agente Gemini em uma thread contínua, estamos lançando a partir de hoje e vamos expandir para muitos países em breve!
 
-https://x.com/addyosmani/status/2131875184990986437
+https://x.com/sundarpichai/status/2132549554658504884
 
-**The Pragmatic Engineer** · @Pragmatic_Eng · 20 curtidas
+**Tobi Lutke** · @tobi · 416 curtidas
 
-O backend por trás da Claude API. De Katelyn Lesse, Head of Platform na Anthropic: "A camada mais baixa é apenas modelos rodando em chips, na camada de acelerador. Esse é o time de inference que fica logo abaixo de nós. Logo acima dessa camada é a plataforma. É tanto nosso suite de API facing externamente – pessoas construindo em cima de nossas APIs – e roda todo o caminho até logo acima da camada de inference. Também poweramos todos os nossos serviços fundacionais e infraestrutura de produto para todos os nossos apps. Todo token que Claude serve roda através da Messages API. Uma requisição de API entra e a primeira coisa que fazemos é hit nossos serviços de auth. Então você entra no core API service. É apenas um cluster de CPU. Roda multi-region, multi-cloud. Lá é onde fazemos tokenization, handle billing, e run safety checks antes que esses tokens façam seu caminho para os GPUs reais, então voltem através do mesmo serviço e sejam servidos de volta. Quando eu primeiro juntei, uma das coisas que era diferente sobre servir esta API versus APIs na Stripe é que você poderia manter requisições abertas por até uma hora. Ao longo do tempo começamos a fazer um bit mais de inovação em como menos dados têm que ir over the wire back and forth, porque inerentemente esses são chats stateless, então você está passando o estado inteiro da conversa back and forth o tempo todo que você tem um model turn, o que é muito."
+Olha todas essas replies!
 
-https://x.com/Pragmatic_Eng/status/2132143515190939688
+https://x.com/tobi/status/2132691646261133534
 
 ## Notícias
 
-**Techmeme** · @Techmeme · 0 curtidas
+**Casey Newton** · @CaseyNewton · 310 curtidas
 
-Dentro de uma semana de upheaval em matemática: Anthropic settle o invariant subspace problem, uma prova Lean anônima de 4.5M linhas resolve singularities, e mais (kkakaes / Quanta Magazine)
+Não sou um grande fã de "falar com meu computador", mas o novo Skydive da OpenAI é extremamente legal. Parece controlar seu laptop na velocidade do pensamento.
 
-https://x.com/Techmeme/status/2132397595532439564
+https://x.com/CaseyNewton/status/2132633892431728747
 
-**Techmeme** · @Techmeme · 3 curtidas
+**Joanna Stern** · @JoannaStern · 240 curtidas
 
-As restrições de exportação de terras raras da China enviaram preços disparando no exterior, com alguns elementos custando 100x mais que na China, ameaçando supplies para o boom de IA (keithbradsher / New York Times)
+A Apple está atrasando o lançamento público do Siri Recap e Live Rewind. Declaração abaixo. Estive trabalhando em um vídeo sobre gadgets de IA que escutam sempre, vinculado ao lançamento do iOS 27.3. Planejo ainda publicar esta semana.
 
-https://x.com/Techmeme/status/2132365192889868785
+https://x.com/JoannaStern/status/2132541022580117945
 
-**Techmeme** · @Techmeme · 2 curtidas
+**MIT Technology Review** · @techreview · 0 curtidas
 
-Co-fundador da SMIC Xie Zhifeng diz que os chipmakers da China, uma vez um ano atrás da TSMC, agora estão cinco ou seis anos atrás, e o gap está se alargando em meio a restrições dos EUA (Shane Downing / Tom's Hardware)
+Uma onda de startups de IA está apostando que nossas visões e preferências podem ser replicadas com notavelmente pouca informação. E se eles estiverem certos?
 
-https://x.com/Techmeme/status/2132365192319390073
+https://x.com/techreview/status/2132546196061250004
 
-**Techmeme** · @Techmeme · 3 curtidas
+**Techmeme** · @Techmeme · 5 curtidas
 
-Zurich-based LatentWorlds, cuja plataforma ajuda empresas de physical AI a coletar, anotar, armazenar e query dados de treinamento, levantou um seed de $31M liderado por Northzone (johnkoetsier / Forbes)
+Fontes: Nvidia diz a clientes chineses que está parando envios de L20, RTX Pro 5000, RTX Pro 5500 e RTX Pro 6000D, quatro chips em conformidade com regras de exportação dos EUA (Reuters)
 
-https://x.com/Techmeme/status/2132355455179698283
-
-**Techmeme** · @Techmeme · 8 curtidas
-
-Downdetector: milhares de usuários dos EUA reportam que Instagram, Facebook, Muse e WhatsApp estão down desde cerca de 11:36pm ET (Bipasha Dey / Reuters)
-
-https://x.com/Techmeme/status/2132348798668243252
+https://x.com/Techmeme/status/2132721257217142997
 
 Posts pessoais ou de política ficam de fora; posts longos aparecem resumidos, com o link para ler inteiro.
