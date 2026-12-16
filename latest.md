@@ -1,199 +1,169 @@
-# Notícias de Tech do X · 15/12
+# Notícias de Tech do X · 16/12
 
 Resumo dos destaques de tecnologia do dia, dos perfis que eu acompanho, nas últimas 24 horas. Traduzidos para o português.
 
 ## IA · empresas
 
-**ClaudeDevs** · @ClaudeDevs · 6,2 mil curtidas
+**ClaudeDevs** · @ClaudeDevs · 11,7 mil curtidas
 
-Estamos facilitando a criação das suas próprias avaliações de revisão de código. O /eval-builder no Claude Code transforma seus pull requests passados em uma avaliação. Ele roda /code-review em PRs com bugs conhecidos e mostra quais bugs ele pegou e quais perdeu.
+Você agora pode ter uma conversa por voz com o Claude Code! Aperte o botão de onda sonora e fale o que você quer construir ou mudar. O Claude responde em voz alta e passa para sua sessão. Em beta para planos Pro, Max, Ultra e Team, no desktop e web.
 
-https://x.com/ClaudeDevs/status/2132635379463537078
+https://x.com/ClaudeDevs/status/2132951643415367772
 
-**OpenAI** · @OpenAI · 95 mil curtidas
+**Anthropic** · @AnthropicAI · 1,9 mil curtidas
 
-Você fala. O Skydive faz. Apresentando o Skydive no ChatGPT: uma maneira totalmente nova de usar seu computador. Basta dizer o que você quer, falando ou digitando, e veja acontecer na velocidade da luz. Lançando hoje no app desktop do ChatGPT para macOS para usuários Pro fora da EEA, UK e Suíça, e usuários Business Premium em todos os lugares.
+Novo do Anthropic Economic Index: como a IA mudou o trabalho até agora? Nos EUA, a IA parece estar elevando a produtividade. Trabalhadores em indústrias expostas à IA (como software ou bancos) ficaram 20% mais produtivos desde 2022. Em contraste, outras indústrias menos expostas viram apenas 3% de crescimento de produtividade no mesmo período. A IA provavelmente é uma das causas dessa mudança, entre várias.
 
-https://x.com/OpenAI/status/2132557293476823050
+https://x.com/AnthropicAI/status/2132984863087059173
 
-**Claude** · @claudeai · 76,6 mil curtidas
+**OpenAI** · @OpenAI · 3,4 mil curtidas
 
-Faça seus próprios widgets de Tela Inicial com o Claude. Descreva o que você quer ver, como notas para sua próxima reunião ou um placar de pickleball, e o Claude constrói. Widgets podem puxar de um app que você conecta e ficam atualizados. Agora em beta no iOS e Android.
+O GPT-6 Cyber alcançou de forma confiável execução de código em um servidor de teste NGINX sob carga pesada ao adaptar o exploit enquanto rodava. O script original falhou nas mesmas condições. Descrevemos uma nova técnica de exploração chamada dynamic weird machine programming, onde um modelo customiza um exploit para um alvo ao vivo enquanto avalia seu estado de runtime. Isso significa que um atacante pode não precisar mais criar um único exploit que funcione em todas as configurações. Saber com que confiabilidade um bug pode ser explorado em implantações reais ajuda os defensores a decidir o que corrigir primeiro. Usamos uma equação aproximada para estimar o impacto: quão confiável o exploit funciona × quantos sistemas estão expostos × quão importantes esses sistemas são. Se a IA torna os exploits mais rápidos de adaptar, os atacantes podem alcançar mais sistemas mais cedo. Os defensores podem usar as mesmas capacidades para testar quais de seus sistemas estão expostos e priorizar correções.
 
-https://x.com/claudeai/status/2132534213522149429
+https://x.com/OpenAI/status/2132963443158511930
 
-**NVIDIA AI** · @NVIDIAAI · 1,2 mil curtidas
+**Claude** · @claudeai · 2,5 mil curtidas
 
-200 milhões de downloads! Obrigado, comunidade Nemotron. Os modelos e datasets abertos NVIDIA Nemotron ultrapassaram 200M de downloads no HuggingFace. Para cada desenvolvedor, pesquisador e contribuidor que nos ajudou a alcançar este marco: mal podemos esperar para ver o que vocês construirão a seguir.
+Salesforce no Claude está agora geralmente disponível, com novas skills para Marketing, Revenue Cloud e B2B Commerce junto com Sales. Disponível em planos Team e Enterprise.
 
-https://x.com/NVIDIAAI/status/2132576367548191164
+https://x.com/claudeai/status/2132962348159676551
 
-**Perplexity** · @perplexity_ai · 456 curtidas
+**ClaudeDevs** · @ClaudeDevs · 6,9 mil curtidas
 
-Nossa pesquisa mais recente mostra que colaboração multi-agente pode superar roteamento de modelos em tarefas agenticas. Quando um modelo forte delega subtarefas mais simples para um mais barato, o par supera roteadores usando os mesmos dois modelos em cerca de 12 pontos a menos da metade do custo.
+O modo Broadcast está agora em beta no app desktop do Claude. Ele esconde detalhes sensíveis na tela, como emails, IPs, faturamento, logins recentes e chaves de API, incluindo as coladas no chat. Pode não pegar tudo. Ative em Settings sob Desktop app.
 
-https://x.com/perplexity_ai/status/2132549608811421988
-
-**ElevenLabs Developers** · @ElevenLabsDevs · 618 curtidas
-
-Nós escrevemos muitos docs de desenvolvedor sobre prompting. Nenhum deles inclui este.
-
-https://x.com/ElevenLabsDevs/status/2132582280145019248
+https://x.com/ClaudeDevs/status/2132911536733602047
 
 ## IA · pessoas
 
-**Ethan Mollick** · @emollick · 664 curtidas
+**Ethan Mollick** · @emollick · 184 curtidas
 
-Preocupações com IA que antes eram um grande problema e que diminuíram em importância com os modelos e harnesses mais recentes: gerenciar a janela de contexto, RAG, gerenciar memórias, alucinações, knowledge cutoffs, structured outputs... Muito da expertise em IA era nós compensando modelos mais fracos.
+Interessante: cientistas usando IA reportam economizar em média 8 horas por semana. 2/3 dizem que a IA permite abordar questões de pesquisa que eram impossíveis. Ainda assim, paradoxalmente, mais cientistas dizem que a IA os empurra para pesquisas mais seguras do que arriscadas (provavelmente por disponibilidade de dados).
 
-https://x.com/emollick/status/2132612411911979127
+https://x.com/emollick/status/2133041357723664392
 
-**Demis Hassabis** · @demishassabis · 4,3 mil curtidas
+**Demis Hassabis** · @demishassabis · 2,4 mil curtidas
 
-Este é um experimento fascinante do @miu21590! Muito orgulhoso das respostas do Neon aqui. Estou cada vez mais da opinião de que a personalidade do modelo vai ter um grande impacto na segurança, especialmente no mundo multi-lineage multi-agentico que provavelmente estamos entrando...
+Apresentando Lyria 4 - nosso modelo de música mais avançado até agora! Faixas mais ricas de 48kHz até 5 min. Ferramentas avançadas de edição permitem construir e retrabalhar elementos. Vocais mais expressivos. Traduzir letras entre idiomas. Experimente hoje em Flow Music ou AI Studio.
 
-https://x.com/demishassabis/status/2132667128998174833
+https://x.com/demishassabis/status/2132914804335772129
 
-**Aravind Srinivas** · @AravSrinivas · 572 curtidas
+**Aravind Srinivas** · @AravSrinivas · 403 curtidas
 
-A pílula da bitter lesson da configuração de colaboração multi-agente da Perplexity (sobre roteamento tradicional de modelos) é que os modelos vão descobrir como alocar compute efetivamente entre si em vez de você hard-codar as coisas. Construa um bom harness multi-agente, sente-se e relaxe.
+Passamos de 1T tokens de uso do Astra 6.3 em 100 horas desde o lançamento. 70-30 em termos de split externo vs interno. Continua crescendo em ritmo louco.
 
-https://x.com/AravSrinivas/status/2132570020790296922
+https://x.com/AravSrinivas/status/2133084281463619584
 
-**Sam Altman** · @sama · 17,8 mil curtidas
+**Logan Kilpatrick** · @OfficialLoganK · 9,5 mil curtidas
 
-O Skydive é muito rápido e quando funciona bem você se sente como um super-herói. É um pequeno lembrete de quanto melhor a tecnologia pode ficar.
+Apresentando Gemini Decision 2, nosso novo modelo de decisão SOTA, com suporte nativo a imagem, áudio, vídeo, PDF e texto. O Gemini Decision 2 custa $0,10 por 1M tokens de input e $0 para output, com free tier para começar! Tudo com latência e2e de 120-170 ms + janela de contexto de 256K.
 
-https://x.com/sama/status/2132570430586376613
+https://x.com/OfficialLoganK/status/2132955991616741488
 
-**Nicolas Bustamante** · @nicbstme · 2,1 mil curtidas
+**Simon Willison** · @simonw · 351 curtidas
 
-Meu Deus, pedi ao Skydive da OpenAI para clonar o Apple Notes usando Claude Code e fui fazer o jantar. 50 min depois eu tinha uma réplica exata. Zero supervisão humana. Ele abriu o Apple Notes, clicou por aí, explorou todas as features, escreveu uma spec ridiculamente detalhada, fez o Claude Code construir, testou e ficou indo e voltando com o Claude até você literalmente não conseguir distinguir qual era o original. Se alguma coisa, o novo parece mais rápido porque é construído em uma stack mais moderna... Onde isso nos deixa como engenheiros de software? Você nem precisa mais de um harness sofisticado. Apenas uma IA que pode ver sua tela, clicar por aí e dizer a outras IAs o que fazer. Eu sabia que isso estava vindo, mas cara, ainda estou processando o que acabei de testemunhar. A grande reescrita de todo o software já escrito por humanos está prestes a acontecer e estou começando a me perguntar se sequer precisaremos de engenheiros de software para isso. (continua no post)
+Espero muito que isso desencadeie uma competição feroz entre OpenAI, Anthropic e Gemini para ver quem consegue otimizar mais agressivamente o tempo de início e a eficiência de memória de seus vários apps de agentes.
 
-https://x.com/nicbstme/status/2132679570008760400
+https://x.com/simonw/status/2133049126451544567
 
 ## Ferramentas
 
-**PostHog** · @posthog · 1,6 mil curtidas
+**Amjad Masad** · @amasad · 332 curtidas
 
-Acabamos de atingir $100M ARR. De $1M a $50M levamos 3 anos e 10 meses. De $50M a $100M levou apenas 7 meses. Para os mais de 15.000 de vocês que nos pagam, obrigado. Para os mais de 500.000 times que usam o PostHog de graça, obrigado por fazerem parte da nossa jornada também. Aqui está o que estamos construindo para vocês a seguir:
+A pergunta número um que recebo desde que comecei o Replit: O Replit é construído com Replit? Agora é ainda mais radical: quase todo o trabalho no Replit é feito no Replit. Mega-bootstrapping.
 
-https://x.com/posthog/status/2132523176131498013
+https://x.com/amasad/status/2132897122131612024
 
-**Linear** · @linear · 86 curtidas
+**Supabase** · @supabase · 93 curtidas
 
-Duas palavras: “build it.” Em 7 minutos, @artman usa o Linear Code no Workbench para shipar um PR com screenshots e um live preview.
+O plugin do Supabase está no Antigravity Marketplace. Instale e seu agente Antigravity pode construir, consultar e shipar no seu backend Supabase.
 
-https://x.com/linear/status/2132523670660640977
+https://x.com/supabase/status/2132883741030711729
 
-**Notion** · @NotionHQ · 167 curtidas
+**Figma** · @figma · 182 curtidas
 
-Estamos tornando o gasto com IA mais fácil de gerenciar no Notion. Apresentando o AI Command Center: um único lugar onde admins de workspace podem rastrear uso de IA, ver para onde os créditos de IA estão indo e escolher quais modelos estão disponíveis para o time.
+Consegue adivinhar quantas atualizações tem o agente do Figma (dica: tem 9). Anexe vídeos, salve preferências, marque o agente em comentários e mais.
 
-https://x.com/NotionHQ/status/2132613424874234252
+https://x.com/figma/status/2132915952471982468
 
-**Cloudflare** · @Cloudflare · 845 curtidas
+**Notion** · @NotionHQ · 385 curtidas
 
-Cloudflare anuncia acordo de mais de $8,6 bilhões com empresa líder de IA dos EUA para entregar infraestrutura de compute CPU em parceria inovadora.
+As abas estão agora: mais leves, melhores, mais rápidas, mais fortes. O app desktop do Notion agora usa 20% menos memória em média, com ganhos ainda maiores conforme você abre mais abas. Sem mencionar carregamentos de página mais suaves e uma sidebar que fica no lugar ao trocar de abas.
 
-https://x.com/Cloudflare/status/2132587293529489645
+https://x.com/NotionHQ/status/2132957436105666587
 
-**Databricks** · @databricks · 65 curtidas
+**Databricks** · @databricks · 37 curtidas
 
-Seu terminal acabou de ficar muito mais poderoso. O Genie Code CLI está agora geralmente disponível: um agente de coding local purpose-built para data e AI. Vá de arquivos locais para tabelas Unity Catalog e dashboards em um único prompt.
+Apresentando Issue Detection powered by MLflow. Ele automaticamente encontra issues, propõe fixes e monitora agentes em produção, para que as evals continuem melhorando a qualidade dos agentes. O Issue Detection analisou traces de produção para um AI Shopping Assistant e encontrou duas falhas escondidas: 1. Issue de qualidade: o assistente disse a um shopper que uma caneca em backorder estava pronta para envio. 2. Issue de latência: o assistente rodou três checagens de inventário uma após a outra em vez de em paralelo. Cada issue vem com um fix sugerido e um PR de um clique. Uma vez que o fix ships, você pode monitorar a issue em produção para garantir que não volte.
 
-https://x.com/databricks/status/2132556239955480982
+https://x.com/databricks/status/2132883689658888508
 
 ## Produto
 
-**Aakash Gupta** · @aakashgupta · 0 curtidas
+**Aakash Gupta** · @aakashgupta · 7 curtidas
 
-O novo agente de IA da OpenAI faz o trabalho típico por $4. O melhor da Anthropic cobra $10,99. Antes de decidir que é um blowout, pense em como você trataria um encanador que acabou de contratar. Você daria a ele a torneira pingando primeiro. O porão inundado vai para o cara que já mostrou que não vai piorar as coisas. Modelos de IA são tratados exatamente da mesma forma, e você pode ver isso acontecer nos números. (continua no post)
+Quando você fala com alguém, responde em cerca de 200 milissegundos. Um agente de coding pode precisar de vários minutos para uma tarefa. A Anthropic acabou de lançar uma forma de falar com o Claude Code em voz alta de qualquer maneira, e o bug no próprio demo de lançamento mostra como eles fizeram isso. Esse número 200 vem de um estudo de 2009 que gravou conversas cotidianas em dez idiomas. A média do gap entre turnos ficou na mesma janela estreita em todos. Planejar até uma palavra leva mais de 600 milissegundos ao seu cérebro, então você já está construindo a resposta enquanto a outra pessoa ainda está no meio da frase. É por isso que uma pausa de um segundo em uma ligação parece que algo deu errado. No demo, alguém pede para acelerar uma página de produto. Ele abre page.tsx, depois Reviews.tsx, depois roda um curl para cronometrar quanto tempo a página leva para responder. Três passos antes de saber qualquer coisa útil. Se a voz tivesse que esperar tudo isso antes de falar, você teria silêncio morto toda vez. A Anthropic descreve o fix em uma linha. O Claude responde em voz alta e passa para sua sessão. A fala acontece na velocidade da conversa na caixa de baixo, que lê "Claude is speaking...". O trabalho lento roda na sessão acima e reporta de volta quando termina. O bug que ele encontra é o mesmo problema em miniatura. A página da lâmpada de mesa leva 2,36 segundos para enviar o primeiro byte, porque o servidor espera todos os reviews carregarem antes de mostrar qualquer coisa ao shopper. O Claude diz em voz alta, "Found it! The page is waiting on all the reviews before it shows anything. Want me to load those after?" Coloque a página primeiro e deixe a parte lenta terminar atrás. Essa é a regra que a feature de voz também precisa rodar. A página do demo fez shoppers esperar 2.357 milissegundos, quase 12 vezes mais que o gap que as pessoas deixam entre frases. A mudança maior é quanto você acaba dizendo. Stanford mediu em 2016: pessoas ditavam 153 palavras por minuto versus 52 digitando no telefone. Com um agente de coding as palavras sempre foram o gargalo, porque o agente só sabe o que você se dá ao trabalho de explicar, e quase ninguém digita três parágrafos de contexto quando uma linha parece suficiente. Quando você fala, você divaga, e a divagação é o contexto que o agente estava faltando. Dê um ano e digitar prompts em um agente de coding vai parecer como enviar email para o colega que senta ao seu lado. (continua no post)
 
-https://x.com/aakashgupta/status/2132755542028562690
-
-**Peter Yang** · @petergyang · 6 curtidas
-
-Acabei de jogar mais algumas partidas de Starcraft 2 e o Skydive consegue bater Easy e talvez Medium computer, mas morre no Hard. É bom em macro, mas ruim em microar unidades. Talvez eu precise do plano 500 para ter o Skydive fast mode.
-
-https://x.com/petergyang/status/2132709803478905193
+https://x.com/aakashgupta/status/2133099055102521384
 
 ## Startups e VC
 
-**Paul Graham** · @paulg · 1,9 mil curtidas
+**Pieter Levels** · @levelsio · 355 curtidas
 
-O progresso intelectual frequentemente consiste em perceber que não é tudo sobre nós. Copérnico mostrou que não estamos no centro do universo; Darwin mostrou que não fomos criados à imagem de Deus; a IA provavelmente está prestes a mostrar que não somos a última palavra em inteligência.
+Aqui estão dados do ChartMogul que meu bom amigo Nick Franklin acabou de gerar para mim. O ChartMogul rastreia receita de milhares de empresas SaaS. Crescimento mediano anual de ARR, de dez 2023 até agora por tamanho de ARR: <$300k: 21,6% → 2,0%. $300k–$1M: 29,6% → 9,7%. $1M–$3M: 21,6% → 12,3%. $3M–$8M: 26,1% → 14,7%. $8M–$15M: 23,8% → 21,7%. >$15M: 25,9% → 28,9%. 3 anos atrás toda empresa crescia 20-30% por ano, não importava o tamanho. Agora quanto menor você é, mais lento cresce. Abaixo de $300k ARR, o crescimento caiu 90%. Todo mundo abaixo de $8M ARR perdeu mais de 40% do seu crescimento. Só as maiores empresas SaaS com mais de $15M ARR ainda crescem mais rápido que antes. Labs de AGI estão, como eu esperava, limpando o fundo do mercado.
 
-https://x.com/paulg/status/2132592532089700808
+https://x.com/levelsio/status/2132911055483621612
 
-**Pieter Levels** · @levelsio · 6 curtidas
+**Jason Lemkin** · @jasonlk · 19 curtidas
 
-Tudo o que faço agora é colocar todo o meu dinheiro em ações da Google, SpaceX, Anthropic, Microsoft (como proxy da OpenAI) e Amazon. Eles vão comer (quase) tudo. Não que eu goste, mas é a tese de investimento mais lógica para mim, totalmente compartilhada pela maioria dos meus amigos ricos de alto QI. Isso e talvez fornecedores de robótica.
+Novo!! SaaS pode estar “morto”. Mas software B2B está pegando fogo. Gasto com software sobe $435B até 2027. Ninguém está cortando orçamentos. Estão movendo eles. Só 7 empresas B2B públicas crescem 30%+. O mercado pune software lento.
 
-https://x.com/levelsio/status/2132762498046779520
+https://x.com/jasonlk/status/2133026022236860804
 
-**Tomasz Tunguz** · @ttunguz · 59 curtidas
+**a16z** · @a16z · 104 curtidas
 
-Até o final de 2027, modelos classe Fable vão rodar no seu telefone. Stanford encontra que a inteligência por watt de modelos pequenos dobra a cada ano. Um laptop já roda um modelo tão bom quanto a fronteira era há nove meses.
+Ontem, Ari Weinstein da OpenAI lançou o Skydive. Em outubro, ele chamou velocidade o próximo frontier para computer use: "Estamos realmente animados com velocidade. Estamos realmente animados em tornar o computer use superhumano, e animados com coisas que misturam diferentes tipos de interfaces que trazem inputs e outputs multimodais, para que você possa ter experiências mais fluidas com seu computador."
 
-https://x.com/ttunguz/status/2132597541178912924
-
-**Greg Isenberg** · @gregisenberg · 419 curtidas
-
-Aqui está uma coisinha divertida que você pode fazer agora que o Grok Bot pode deployar apps. Busque no X por "I wish there was an app that", escolha uma, e faça o Grok Bot construir com hosting e logins. Depois responda à pessoa com o link. Você costumava construir algo e depois procurar um cliente, e agora você pode achar o cliente primeiro e construir para eles no mesmo dia!! (continua no post)
-
-https://x.com/gregisenberg/status/2132637898381869494
+https://x.com/a16z/status/2132970245577154875
 
 ## Gestão
 
-**Aaron Levie** · @levie · 267 curtidas
+**Aaron Levie** · @levie · 139 curtidas
 
-Este post captura uma grande parte de como os moats vão parecer no futuro. Você tem que assumir que a quantidade de tempo e esforço que leva para processar ou produzir qualquer coisa digital é acelerada por pelo menos 100X. Software, pesquisa, insights, decisões de cyber, entretenimento, designs de manufatura e assim por diante. Tudo isso vai sair ordens de magnitude mais rápido do que antes, o que significa que seu moat não pode ser precisamente apenas o output digital da sua organização como frequentemente podia ser em algumas áreas no passado. (continua no post)
+Ponto chave aqui. Literalmente quase tudo que estamos vendo com IA agora ainda é sobre agentes usando as ferramentas que já usamos. E eles ainda são insanamente produtivos. Mas os speed bumps, ineficiências, slowdowns estão lá porque as pessoas só podem fazer coisas serialmente, e os agentes tiveram em grande parte que carregar essas deficiências. As coisas vão começar a ficar selvagens conforme uma nova safra de ferramentas for construída para um mundo onde um agente é o usuário principal ou *único* do serviço. Quando você tem enxames de agentes que usam ferramentas 100X mais rápido (ou em paralelo) comparado a pessoas, tudo vai precisar mudar. Estamos vendo sinais disso em search, finanças, infra, coding, modelagem 3D e outras categorias, mas a lista vai ficar bem mais longa. Cyber, manufatura, life sciences, commerce, ferramentas de knowledge workers e por aí vai. Essencialmente qualquer área onde agentes podem paralelizar trabalho de forma útil, e onde esse throughput de paralelização é desacelerado por fricção em ferramentas que humanos precisavam, será reconstruída para agentes. Pode acontecer lentamente e sutilmente, mas agentes eventualmente vão preferir as ferramentas construídas para eles, e essas vão ficar melhores e melhores até derrubarem as históricas. A internet e o software serão em grande parte construídos primariamente para agentes serem produtivos ao longo do tempo.
 
-https://x.com/levie/status/2132709049334734938
+https://x.com/levie/status/2133084083085312409
 
-**Gergely Orosz** · @GergelyOrosz · 226 curtidas
+**Gergely Orosz** · @GergelyOrosz · 77 curtidas
 
-Depois de quase 6 dias de uma brecha de segurança na IBM HashiCorp e outage total do Terraform Cloud, a IBM decide que a melhor estratégia de comunicação é fingir que nada aconteceu. Nenhum detalhe sobre quais dados os atacantes podem ter acessado. Nenhum detalhe por que levou mais de 5 dias para restaurar o serviço. Nem mesmo um pedido de desculpas. (continua no post)
+Deixe-me traduzir: aumento de 7x na output de PR; enquanto o número total de incidentes CAIU pela metade. É muito impressionante!! Especialmente como a output de PR estava nas alturas durante a semana de Black Friday / Cyber Monday conforme este gráfico. A maioria dos provedores de e-commerce faz freeze de deploy de código nesse tempo.
 
-https://x.com/GergelyOrosz/status/2132750806046658808
+https://x.com/GergelyOrosz/status/2133117136721580319
 
-**Sundar Pichai** · @sundarpichai · 4,2 mil curtidas
+**Addy Osmani** · @addyosmani · 1,1 mil curtidas
 
-Realmente gosto de usar o novo agente Gemini em uma thread contínua, estamos lançando a partir de hoje e vamos expandir para muitos países em breve!
+O que são evals, hill climbing e como o Claude Code pode te ajudar com eles? Uma eval é só uma coleção de amostras de trabalho real e uma definição do que sucesso parece para cada uma. Se você estivesse revisando código, poderia ser 20 exemplos de pull requests que têm bugs conhecidos. Sucesso é só "o revisor encontrou esses bugs?" Sem uma eval, você pode mudar seu prompt um pouco e depois ver como funciona em alguns exemplos e decidir baseado em feeling se a mudança é boa ou não. Com uma eval, você pode ver se a mudança realmente melhorou as coisas, quebrou coisas, e até alinhar todo o time na definição de sucesso (acho que 50% do benefício das evals é só isso). Se você é novo nisso, a eval é o placar e hill climbing é como você melhora. Você faz uma mudança, avalia, mantém se está melhor, reverte se está pior, enxágua e repete. O Claude pode fazer isso por você! Suas evals precisam ser construídas primeiro, já que hill climbing só será tão bom quanto a eval que você tem. E você também vai querer reservar alguns test cases que não usa enquanto faz mudanças. Se você só está melhorando nos exemplos que afinou mas não melhorando em mais nada, então você não está realmente melhorando nada. A parte difícil aqui é geralmente construir uma boa eval. Se você tem um app que usa a Claude API, pode rodar /claude-api build-eval no Claude Code e ele vai construir uma dentro do seu codebase com você. Você checa os exemplos e checa o grading. Depois roda /claude-api hillclimb para melhorar seu app contra ela, uma mudança por vez. Ele mantém alguns exemplos held out, então pode pegar você (ou ele mesmo!) overfitting. Para code review, o comando /eval-builder é uma ótima forma de construir uma eval a partir de bugs reais no codebase que você shipou e depois fixou. Ele vai encontrar os pull requests que introduziram o bug, você confirma que está correto, e depois vai rodar /code-review nesses pull requests e deixar você ver o que a review encontrou, o que não encontrou, e quão barulhenta foi em PRs similares sem bugs conhecidos. Uma vez que você tem isso, tente encontrar um dos bugs que ele não encontrou, escreva uma regra para REVIEW.md para esse tipo de bug, e depois rode a eval de novo para ver se a regra vale a pena.
 
-https://x.com/sundarpichai/status/2132549554658504884
-
-**Tobi Lutke** · @tobi · 416 curtidas
-
-Olha todas essas replies!
-
-https://x.com/tobi/status/2132691646261133534
+https://x.com/addyosmani/status/2132929517748642068
 
 ## Notícias
 
-**Casey Newton** · @CaseyNewton · 310 curtidas
+**Techmeme** · @Techmeme · 4 curtidas
 
-Não sou um grande fã de "falar com meu computador", mas o novo Skydive da OpenAI é extremamente legal. Parece controlar seu laptop na velocidade do pensamento.
+Manifest, que desenvolve um framework chamado Harbor para medir e melhorar performance de agentes de IA, levantou seed de $60M co-liderado por a16z e Laude Ventures.
 
-https://x.com/CaseyNewton/status/2132633892431728747
+https://x.com/Techmeme/status/2133083692658741571
 
-**Joanna Stern** · @JoannaStern · 240 curtidas
+**TechCrunch** · @TechCrunch · 16 curtidas
 
-A Apple está atrasando o lançamento público do Siri Recap e Live Rewind. Declaração abaixo. Estive trabalhando em um vídeo sobre gadgets de IA que escutam sempre, vinculado ao lançamento do iOS 27.3. Planejo ainda publicar esta semana.
+A Vanta disse que conforme a empresa dobrou o headcount, não viu o crescimento de receita que esperava.
 
-https://x.com/JoannaStern/status/2132541022580117945
+https://x.com/TechCrunch/status/2133092033283637524
 
-**MIT Technology Review** · @techreview · 0 curtidas
+**Techmeme** · @Techmeme · 1 curtida
 
-Uma onda de startups de IA está apostando que nossas visões e preferências podem ser replicadas com notavelmente pouca informação. E se eles estiverem certos?
+Fontes: desde o crackdown da Anthropic, traders chineses recrutaram intermediários, muitos no Sudeste Asiático, para abrir e revender contas Claude para compradores chineses (Financial Times).
 
-https://x.com/techreview/status/2132546196061250004
-
-**Techmeme** · @Techmeme · 5 curtidas
-
-Fontes: Nvidia diz a clientes chineses que está parando envios de L20, RTX Pro 5000, RTX Pro 5500 e RTX Pro 6000D, quatro chips em conformidade com regras de exportação dos EUA (Reuters)
-
-https://x.com/Techmeme/status/2132721257217142997
+https://x.com/Techmeme/status/2133097526932984079
 
 Posts pessoais ou de política ficam de fora; posts longos aparecem resumidos, com o link para ler inteiro.
