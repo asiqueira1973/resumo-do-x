@@ -1,0 +1,48 @@
+name: Edição para o Kindle
+
+# Roda sempre que a automação atualiza o latest.md (de segunda a sexta),
+# e pode ser disparado à mão pela aba Actions.
+on:
+  push:
+    branches: [main]
+    paths: [latest.md]
+  workflow_dispatch:
+
+jobs:
+  kindle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Só de segunda a sexta (horário de Brasília)
+        id: dia
+        run: echo "util=$( [ $(TZ=America/Sao_Paulo date +%u) -le 5 ] && echo sim || echo nao )" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/setup-python@v5
+        if: steps.dia.outputs.util == 'sim' || github.event_name == 'workflow_dispatch'
+        with:
+          python-version: "3.12"
+
+      - name: Gera o jornal em PDF
+        if: steps.dia.outputs.util == 'sim' || github.event_name == 'workflow_dispatch'
+        id: pdf
+        run: |
+          sudo apt-get install -y -qq libpango-1.0-0 libpangoft2-1.0-0 > /dev/null
+          pip install -q -r kindle/requirements.txt
+          echo "arquivo=$(python kindle/jornal.py latest.md)" >> "$GITHUB_OUTPUT"
+
+      - name: Envia para o Kindle
+        if: steps.pdf.outputs.arquivo != ''
+        env:
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          KINDLE_EMAIL: ${{ secrets.KINDLE_EMAIL }}
+        run: python kindle/enviar.py "${{ steps.pdf.outputs.arquivo }}"
+
+      - name: Guarda o PDF da edição
+        if: steps.pdf.outputs.arquivo != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: jornal-kindle
+          path: kindle/out/*.pdf
+          retention-days: 30

@@ -1,0 +1,92 @@
+/* Página no tamanho da tela de um Kindle de 6" (proporção 3:4) */
+@font-face { font-family: "Fraktur"; src: url("fonts/UnifrakturCook-Bold.ttf"); }
+@font-face { font-family: "Jornal"; src: url("fonts/OldStandard-Regular.ttf"); font-weight: 400; }
+@font-face { font-family: "Jornal"; src: url("fonts/OldStandard-Bold.ttf"); font-weight: 700; }
+@font-face { font-family: "Jornal"; src: url("fonts/OldStandard-Italic.ttf"); font-style: italic; }
+
+@page {
+  size: 90mm 120mm;
+  margin: 4.5mm 4.5mm 6mm 4.5mm;
+  @bottom-right {
+    content: counter(page) " / " counter(pages);
+    font: 5.5pt "Jornal"; letter-spacing: .04em;
+  }
+  @bottom-left {
+    content: "Notícias Tech do X";
+    font: italic 5.5pt "Jornal";
+  }
+}
+@page :first { @bottom-left { content: none; } @bottom-right { content: none; } }
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { font-family: "Jornal", serif; font-size: 7.4pt; line-height: 1.28; color: #000;
+       hyphens: auto; }
+a { color: #000; text-decoration: none; }
+
+/* ---------- capa ---------- */
+.capa { page-break-after: always; }
+.cabeca { text-align: center; border-bottom: 1.6pt double #000; padding-bottom: 1mm; }
+.cabeca .topo, .cabeca .data {
+  display: flex; justify-content: space-between;
+  font-size: 5.4pt; text-transform: uppercase; letter-spacing: .08em;
+}
+.cabeca .topo { border-bottom: .4pt solid #000; padding-bottom: .6mm; }
+.cabeca h1 {
+  font-family: "Fraktur"; font-weight: 700; font-size: 21pt; line-height: 1.05;
+  margin: 1.2mm 0 .6mm; letter-spacing: -.01em;
+}
+.cabeca .data { border-top: .4pt solid #000; padding-top: .6mm; text-transform: none;
+  font-style: italic; letter-spacing: .02em; font-size: 6pt; }
+
+.manchete { border-bottom: .5pt solid #000; padding: 1.6mm 0 1.6mm; text-align: center; }
+.manchete.longa h2 { font-size: 10pt; }
+.chapeu { font-size: 5.4pt; text-transform: uppercase; letter-spacing: .14em; font-weight: 700; }
+.manchete h2 { font-size: 11.5pt; line-height: 1.08; font-weight: 700; margin-top: .8mm; }
+
+.capa-grade { display: flex; gap: 2.6mm; margin-top: 1.8mm; }
+.principal { flex: 1.65; text-align: justify; }
+.lateral { flex: 1; border-left: .4pt solid #000; padding-left: 2.2mm; }
+
+.assina { font-size: 5.6pt; font-style: italic; margin: .4mm 0 .8mm; text-align: left; }
+.corpo { text-align: justify; }
+.cap { display: block; float: left;
+  float: left; font-size: 23pt; line-height: .82; font-weight: 700; padding: .5mm 1mm 0 0;
+}
+.link { display: block; font-size: 5.4pt; letter-spacing: .03em; margin-top: .7mm;
+ }
+.intro { font-style: italic; font-size: 6pt; text-align: left; line-height: 1.25;
+  margin-bottom: 2.4mm; }
+.vice { margin-top: 2mm; padding-top: 1.4mm; border-top: .4pt solid #000; }
+.vice h3 { font-size: 8.6pt; line-height: 1.1; margin: .5mm 0 0; text-align: left; }
+.vice .corpo { font-size: 7pt; }
+
+.lateral h4 { font-size: 5.6pt; text-transform: uppercase; letter-spacing: .12em;
+  border-bottom: .4pt solid #000; padding-bottom: .5mm; margin-bottom: .8mm; }
+.lateral h4 + * { margin-bottom: 2.4mm; }
+.rank { list-style: none; counter-reset: r; }
+.rank li, .indice li {
+  display: flex; justify-content: space-between; gap: 1mm;
+  font-size: 6pt; border-bottom: .3pt dotted #000; padding: .3mm 0;
+}
+.rank li::before { counter-increment: r; content: counter(r); font-weight: 700; width: 2.4mm; }
+.rank li b { flex: 1; font-weight: 400; }
+.rank li span, .indice li span { font-style: italic; }
+.indice { list-style: none; }
+
+.continua { text-align: right; margin-top: 2mm; font-size: 5.6pt; font-style: italic; }
+
+
+/* ---------- miolo ---------- */
+.miolo { column-count: 2; column-gap: 3mm; column-rule: .4pt solid #000; column-fill: auto; }
+.secao { text-align: center; font-size: 6.4pt; font-weight: 700;
+  text-transform: uppercase; letter-spacing: .18em;
+  border-top: 1.4pt double #000; border-bottom: .4pt solid #000;
+  padding: .6mm 0; margin: 0 0 1.4mm; break-after: avoid; }
+.post { padding-bottom: 1.3mm; margin-bottom: 1.6mm; border-bottom: .3pt solid #000;
+  orphans: 2; widows: 2; }
+.post h3 { font-size: 8.2pt; line-height: 1.12; font-weight: 700; text-align: left;
+  hyphens: manual; break-after: avoid; }
+.post .assina { break-after: avoid; }
+.post .corpo { font-size: 7.2pt; }
+.fim { text-align: center; font-size: 6pt; margin-top: 1mm; }
+.nota { font-size: 5.6pt; font-style: italic; text-align: left; margin-top: 1mm; }

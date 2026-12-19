@@ -7,3 +7,10 @@ Contingência do resumo diário de tecnologia do X (Notícias de Tech do X).
 
 URL pública fixa para o Claude:
 https://raw.githubusercontent.com/asiqueira1973/resumo-do-x/main/latest.md
+
+## Edição para o Kindle
+
+`kindle/jornal.py` transforma a edição em um jornal em PDF no tamanho da tela do Kindle,
+e `.github/workflows/kindle.yml` envia o PDF para o e-mail do Kindle sempre que o
+`latest.md` é atualizado (de segunda a sexta). Secrets necessários: `GMAIL_USER`,
+`GMAIL_APP_PASSWORD` e `KINDLE_EMAIL`. Para testar à mão: aba Actions → "Edição para o Kindle" → Run workflow.
