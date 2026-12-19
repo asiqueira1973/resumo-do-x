@@ -16,6 +16,9 @@ from pathlib import Path
 
 from weasyprint import HTML
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import editor  # noqa: E402
+
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent
 NOME = "Notícias Tech do X"
@@ -52,6 +55,7 @@ def ler_edicao(texto: str):
         nonlocal post
         if post and atual is not None:
             post["texto"] = " ".join(post["texto"]).strip()
+            post["secao"] = atual["nome"]
             atual["posts"].append(post)
         post = None
 
@@ -85,6 +89,19 @@ def ler_edicao(texto: str):
             rodape = ult["texto"]
             secoes[-1]["posts"].pop()
     return titulo, " ".join(intro), secoes, rodape
+
+
+_CACHE: dict = {}
+
+
+def carregar(arquivo: Path):
+    """Lê a edição e passa pelo editor (Claude) uma vez só por arquivo."""
+    chave = str(arquivo)
+    if chave not in _CACHE:
+        dados = ler_edicao(arquivo.read_text(encoding="utf-8"))
+        editor.editar([p for s in dados[2] for p in s["posts"]])
+        _CACHE[chave] = dados
+    return _CACHE[chave]
 
 
 def data_da_edicao(titulo: str, arquivo: Path) -> date:
@@ -137,6 +154,13 @@ def manchete_e_corpo(texto: str, limite=150):
     return corte + "…", "…" + texto[len(corte):].strip()
 
 
+def titulo_corpo(p: dict, limite=150):
+    """Manchete do editor (Claude) se houver; senão, a primeira frase do post."""
+    if p.get("manchete"):
+        return p["manchete"], limpa(p["texto"])
+    return manchete_e_corpo(p["texto"], limite)
+
+
 def e(t: str) -> str:
     return html.escape(t, quote=True)
 
@@ -148,7 +172,7 @@ def capitular(t: str) -> str:
 def chamada_vice(sec, p) -> str:
     if not p:
         return ""
-    tit, _ = manchete_e_corpo(p["texto"], limite=110)
+    tit, _ = titulo_corpo(p, limite=110)
     if len(tit) > 120:
         tit = tit[:115].rsplit(" ", 1)[0] + "…"
     return f"""
@@ -164,7 +188,7 @@ def link_curto(url: str) -> str:
 
 
 def bloco_post(p, classe="post"):
-    tit, corpo = manchete_e_corpo(p["texto"])
+    tit, corpo = titulo_corpo(p)
     corpo_html = f'<p class="corpo">{e(corpo)}</p>' if corpo else ""
     link = (f'<a class="link" href="{e(p["link"])}">{e(link_curto(p["link"]))} ›</a>'
             if p["link"] else "")
@@ -183,7 +207,7 @@ NIVEIS = [(360, 2), (360, 1), (220, 1), (220, 0), (120, 0)]
 
 
 def montar_html(arquivo: Path, nivel: int = 0, so_capa: bool = False) -> tuple[str, date]:
-    titulo, intro, secoes, rodape = ler_edicao(arquivo.read_text(encoding="utf-8"))
+    titulo, intro, secoes, rodape = carregar(arquivo)
     d = data_da_edicao(titulo, arquivo)
     num = numero_da_edicao(d)
     data_ext = f"{DIAS[d.weekday()]}, {d.day} de {MESES[d.month - 1]} de {d.year}"
@@ -192,7 +216,7 @@ def montar_html(arquivo: Path, nivel: int = 0, so_capa: bool = False) -> tuple[s
     if not todos:
         raise SystemExit("Nenhum post encontrado na edição.")
     sec_lider, lider = max(todos, key=lambda x: x[1]["peso"])
-    tit_lider, corpo_lider = manchete_e_corpo(lider["texto"], limite=170)
+    tit_lider, corpo_lider = titulo_corpo(lider, limite=170)
     lider_inteiro = True
     longa = len(tit_lider) > 100
     teto, n_cham = NIVEIS[nivel]
@@ -245,6 +269,7 @@ def montar_html(arquivo: Path, nivel: int = 0, so_capa: bool = False) -> tuple[s
   <div class="manchete{' longa' if longa else ''}">
     <p class="chapeu">{e(sec_lider)}</p>
     <h2>{e(tit_lider)}</h2>
+    {f'<p class="linha-fina">{e(lider["linha_fina"])}</p>' if lider.get("linha_fina") else ""}
   </div>
 
   <div class="capa-grade">

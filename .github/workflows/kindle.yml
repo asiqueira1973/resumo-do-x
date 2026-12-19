@@ -26,6 +26,8 @@ jobs:
       - name: Gera o jornal em PDF
         if: steps.dia.outputs.util == 'sim' || github.event_name == 'workflow_dispatch'
         id: pdf
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: |
           sudo apt-get install -y -qq libpango-1.0-0 libpangoft2-1.0-0 > /dev/null
           pip install -q -r kindle/requirements.txt
