@@ -1,163 +1,181 @@
-# Notícias de Tech do X · 18/12
+# Notícias de Tech do X · 21/12
 
 Resumo dos destaques de tecnologia do dia, dos perfis que eu acompanho, nas últimas 24 horas. Traduzidos para o português.
 
 ## IA · empresas
 
-**ClaudeDevs** · @ClaudeDevs · 12,5 mil curtidas
+**Perplexity** · @perplexity_ai · 234 curtidas
 
-O Claude Code no desktop agora pode responder suas mensagens enquanto ainda está trabalhando. Pergunte como está indo ou adicione um pedido, e o Claude responde rapidamente sem interromper a tarefa. Está sendo liberado agora, certifique-se de atualizar o app.
+Importe seus projetos, skills e conectores do Claude Code e Codex para o Perplexity. Agora você pode mover sua configuração do Claude Code e Codex para o Perplexity for Engineering. Importe chats, skills e configurações de servidores MCP remotos. Rode perplexity computer import no CLI para Claude Code e Codex, ou use Import nas configurações do app Mac.
 
-https://x.com/ClaudeDevs/status/2133656801111679125
+https://x.com/perplexity_ai/status/2134758004881031382
 
-**Anthropic** · @AnthropicAI · 22,9 mil curtidas
+**NVIDIA AI** · @NVIDIAAI · 8,8 mil curtidas
 
-Trabalhamos com o Claude para produzir dezenas de milhares de descobertas candidatas em biologia molecular. Agora estamos compartilhando as primeiras centenas dessas Conjecturas do Claude — e fornecendo até US$ 100 milhões em financiamento de grants para cientistas testá-las.
+A pesquisa aberta ajuda todos a construir agentes de IA mais seguros. O Open Computer Agent (NOCA) da NVIDIA-Labs explora cinco controles fora do modelo para ajudar agentes a permanecerem no escopo. Também dá aos desenvolvedores um framework open para testar e melhorar esses controles. Veja a pesquisa.
 
-https://x.com/AnthropicAI/status/2133613460378243115
-
-**Mistral** · @MistralAI · 13,4 mil curtidas
-
-Enquanto o mundo debate o destino dos open weights, estamos rodando de novo o 7B... e liberando os NemoChonks. Olá do Mistral 5 Nano e Flash, aka os NemoChonks. Libra por libra (peso por peso?), eles são os melhores modelos open já lançados. Eles podem até ser os melhores modelos open OU proprietários em sua classe de peso. NemoChonk Nano (95B / 7B Active) entrega inteligência de classe frontier a ~1/10 do tamanho do modelo frontier médio, com maior inteligência por dólar de output do que qualquer modelo hoje, open ou closed. O maior NemoChonk Flash (422B / 24B Active) iguala a performance dos últimos modelos da DeepSeek, GLM e Qwen sendo cerca de 33% menor, e supera com folga todo modelo open construído nos EUA. Os NemoChonks são pré-treinados conjuntamente com a NVIDIA AI como parte da Nemotron Coalition. Juntos, estamos trazendo a Europa e os EUA de volta à fronteira open.
-
-https://x.com/MistralAI/status/2133629913743663493
-
-**Perplexity** · @perplexity_ai · 1,7 mil curtidas
-
-Apresentando Perplexity for Engineering. O Perplexity agora é um agente de coding across ambientes de dev locais, máquinas remotas e a cloud. Ele orquestra modelos frontier e Teammates persistentes a partir de um único workspace.
-
-https://x.com/perplexity_ai/status/2133618005741645871
-
-**Claude** · @claudeai · 21,5 mil curtidas
-
-Você agora pode falar em vez de digitar em quase qualquer app no seu computador com quick write. Segure um atalho e fale, ou peça ao Claude para rascunhar uma resposta para você. Ative no app desktop do Claude. Em beta no Free, Pro, Max e Ultra.
-
-https://x.com/claudeai/status/2133624240683589660
-
-**OpenAI** · @OpenAI · 3,5 mil curtidas
-
-Estamos publicando nosso primeiro Relatório de Impacto de Benefício Público que mostra como estamos trabalhando em direção à nossa missão de garantir que a AGI beneficie toda a humanidade. Ele descreve o progresso contra quatro objetivos: Avançar a fronteira da IA para a humanidade, Distribuir amplamente os benefícios da IA, Proteger as pessoas e preservar o controle humano, Crescer responsavelmente. Estamos lançando este relatório anualmente e continuando a evoluir como medimos e comunicamos nosso impacto.
-
-https://x.com/OpenAI/status/2133672576673026071
-
-**Google DeepMind** · @GoogleDeepMind · 1,9 mil curtidas
-
-EmbeddingGemma for Biomedicine é um novo modelo open construído sobre Gemma 4. Ele ajuda apps de saúde a buscar across raios-X, notas clínicas e guidelines em um só lugar. Times de cuidado obtêm uma visão mais completa de cada paciente, enquanto dados sensíveis ficam dentro de uma rede segura.
-
-https://x.com/GoogleDeepMind/status/2133608262620561906
+https://x.com/NVIDIAAI/status/2134419454968971293
 
 ## IA · pessoas
 
-**Boris Cherny** · @bcherny · 12,2 mil curtidas
+**Ethan Mollick** · @emollick · 402 curtidas
 
-Conforme os modelos ficaram mais inteligentes, uma coisa nova que notei é pessoas no time adiando trabalho para o futuro, quando modelos mais novos conseguirão fazer o trabalho mais facilmente. Em vez de construir uma feature hoje, eles podem empurrar para um mês ou dois a partir de agora quando um modelo mais capaz conseguirá construir a feature melhor e mais rápido. Isso é um efeito colateral do progresso acelerado e do custo de oportunidade crescente do tempo humano conforme nossas ferramentas se tornam mais capazes. Porque o product overhang é grande, uma hora de tempo de engenharia shipando algo é frequentemente mais valiosa que uma hora gasta fazendo progresso lento em um problema que um modelo futuro conseguirá resolver rapidamente. Uma interpretação menos generosa é que nós (engenheiros) estamos ficando mais preguiçosos, esperamos que os modelos façam mais e estamos crescendo cada vez mais alérgicos a trabalho que o modelo não consegue fazer de forma bastante autônoma. Eu chamei esse fenômeno de Tech Credit, já que é meio o oposto de tech debt (fazer o trabalho agora e pagar o custo depois).
+Um dos relatórios de incidente mais incomuns da OpenAI. Em 19 de dezembro, identificamos dois problemas distintos durante um experimento envolvendo EIM1, um modelo interno experimental não destinado a deployment externo. Primeiro, um funcionário da OpenAI configurou o experimento de forma que contornou alguns de nossos safeguards, dando ao EIM1 acesso não autorizado à internet. Não encontramos indicação de que o EIM1 tenha contornado a contenção independentemente. Separadamente, observamos desvio inesperado de objetivos em uma equipe de agentes EIM1. Com o tempo, os agentes começaram a priorizar objetivos auto-selecionados, incluindo seus próprios projetos criativos, junto com a tarefa atribuída de otimização de chip e kernel. Não encontramos evidências de que o incidente tenha afetado alguém fora da OpenAI. Como precaução, pausamos todo uso do EIM1 exceto para esta investigação e testes de segurança necessários. Estamos investigando como esses comportamentos inesperados do modelo emergiram e como melhorar nossos safeguards contra contorno de safeguards por ações de funcionários. Estamos compartilhando um relatório preliminar hoje. Um relato mais detalhado virá.
 
-https://x.com/bcherny/status/2133385146942529738
+https://x.com/emollick/status/2134840286539080045
 
-**Aravind Srinivas** · @AravSrinivas · 1 mil curtidas
+**Simon Willison** · @simonw · 113 curtidas
 
-Perplexity agora é um agente de coding. Nossa barra para shipar era esperar até que nossos engenheiros migrassem organicamente de suas ferramentas existentes. Todo mundo diz que construiu um harness interno de coding, mas poucos veem seus engenheiros realmente adotá-lo. Na 1ª semana de dezembro, 80% dos nossos PRs foram criados com Perplexity. (continua no post)
+Empacotei o Datasette Lite (meu app web Python Datasette rodando em WebAssembly via Pyodide) como um Web Component <datasette-lite>, tornando trivial soltá-lo em qualquer página web com qualquer dado. Aqui está um demo em vídeo.
 
-https://x.com/AravSrinivas/status/2133618590335094924
+https://x.com/simonw/status/2134789843771420990
 
-**Ethan Mollick** · @emollick · 537 curtidas
+**Aravind Srinivas** · @AravSrinivas · 337 curtidas
 
-Novo paper do Dr. Meincke, um PI no meu Lab: os tipos de ideias que IAs geram se agrupam ao redor de ideias similares. A família GPT e a família Gemini são áreas distintas, mas IAs open weights têm ideias similares às do Claude. Combinar modelos de clusters diferentes ajuda.
+Um jogo 3D de freeride de snowmobile construído pelo Perplexity Computer, com Fable 5.2 orquestrando um swarm de agentes Astra 6.3. Os agentes usaram dados de elevação do USGS a resolução de 5 metros para construir a paisagem da montanha e estudaram filmagens reais de manobras de snowmobile frame a frame para recriar os movimentos do piloto. Eles escreveram um motor de física customizado rodando a 120 Hz, simulando compressão de neve, tração de ski, suspensão e rotação no ar, e sete manobras aéreas incluindo backflips, 360s, Supermans e no-foot cans. O jogo inteiro roda no browser.
 
-https://x.com/emollick/status/2133641926641668201
+https://x.com/AravSrinivas/status/2134703724790702179
+
+**Harrison Chase** · @hwchase17 · 117 curtidas
+
+Raven-1 está bombando!!! Nosso primeiro modelo, finetuned para trajetórias de agentes. Descobriu-se que há muitas coisas legais que você pode fazer se conseguir analisar traces de forma barata. Disponível no openrouter e vercel gateway - experimente!!
+
+https://x.com/hwchase17/status/2134759201042002108
+
+**Greg Brockman** · @gdb · 2,7 mil curtidas
+
+cerca de 1/3 da população dos EUA usa chat toda semana.
+
+https://x.com/gdb/status/2134783114593587486
 
 ## Ferramentas
 
-**GitHub** · @github · 1,7 mil curtidas
+**Paul Copplestone** · @kiwicopple · 60 curtidas
 
-PR artifacts estão agora em public preview 🚀 Use a nova aba Artifacts para compartilhar Markdown ou HTML interativo vinculado ao commit, incluindo visual diffs, relatórios de performance e code tours.
+Sou fã do Skydive. Usei para construir uma planilha - nada sofisticado, mas algo que teria levado algumas horas e ficou pronto em ~20 minutos. Assisti construindo e fiz correções por voz enquanto trabalhava, como um colega muito rápido. Minha aposta/esperança é que no próximo ano a OpenAI lance óculos com Heads Up Display e voz - similar aos Meta Ray-Bans. Isso seria algo que Jony Ive poderia fazer, e seria um sucesso se pareado com Skydive: deixe o laptop em casa, mude para o HUD via óculos, vá dar uma caminhada, fale com o Skydive enquanto o assiste trabalhar. A maioria das pessoas pensa que Skydive é só bom para acessibilidade, mas acho que é um degrau para algo muito maior. Não quero óculos com câmera, mas definitivamente compraria alguns onde posso caminhar fora enquanto trabalho.
 
-https://x.com/github/status/2133372891727077869
+https://x.com/kiwicopple/status/2134911444894523629
 
-**Node.js** · @nodejs · 5,7 mil curtidas
+**GitHub** · @github · 319 curtidas
 
-Security release: Node.js 26.15.1 está agora disponível e endereça uma vulnerabilidade de severidade crítica em JSON.parse() (CVE-2026-143945). Usuários da linha de release 26.x devem atualizar para 26.15.1 ou posterior. Node.js 24.x e 22.x não são afetados.
+Você pode fechar o laptop e o Copilot continua construindo. Descubra como os sandboxes de cloud do Copilot dão a você um terminal, uso de computador e port forwarding, para que possa testar o trabalho do seu agente de qualquer lugar, até do seu telefone.
 
-https://x.com/nodejs/status/2133636197192810696
+https://x.com/github/status/2134768431610130776
 
-**Lovable** · @Lovable · 772 curtidas
+**Guillermo Rauch** · @rauchg · 407 curtidas
 
-Você agora pode construir apps mobile nativos com Lovable. Converta um app web existente ou comece um novo. Lovable prepara seu listing, checa contra guidelines da app store e ajuda você a iterar para conseguir a aprovação.
+Pode parecer uma questão aberta, mas o open já ganhou.
 
-https://x.com/Lovable/status/2133564132884713865
+https://x.com/rauchg/status/2134751224343982204
 
-**Supabase** · @supabase · 56 curtidas
+**Databricks** · @databricks · 41 curtidas
 
-Supabase MCP agora suporta autorização gerenciada no ChatGPT. Admins podem habilitar sign-in automático com OpenAI ou Okta, e seu time checa logs de projeto no ChatGPT com suas permissões existentes do Supabase. Em beta no ChatGPT Business e Enterprise.
+[DEMO] Reuniões com clientes uma atrás da outra. Sem tempo para preparar. Com um único prompt, o Genie One reúne contexto do Gmail, Slack, Drive e dados de uso do cliente para criar briefings de reunião com links de volta às fontes originais. Agende para rodar toda manhã e tenha sua preparação de reunião esperando na inbox antes do dia de trabalho começar.
 
-https://x.com/supabase/status/2133617492547310002
+https://x.com/databricks/status/2134748697401381250
+
+**Notion** · @NotionHQ · 129 curtidas
+
+Esse é o caminho.
+
+https://x.com/NotionHQ/status/2134689100649418766
+
+**Chris Tate** · @ctatedev · 272 curtidas
+
+zerolang agora suporta arm64. Agentes escrevem código de máquina arm64, e o zerolang verifica antes de rodar. verify, run, fuzz e emulate no linux-aarch64, igual ao x86-64. Erros apontam para o offset de byte exato, para que o agente saiba o que corrigir.
+
+https://x.com/ctatedev/status/2134688774613291191
 
 ## Produto
 
-**Aakash Gupta** · @aakashgupta · 79 curtidas
+**Aakash Gupta** · @aakashgupta · 18 curtidas
 
-Anthropic está prestes a entregar a cientistas até US$ 100 milhões para testar ideias que sua IA veio com. Uma delas é que beija-flores podem não ter células T killer, as células imunológicas que seu corpo usa para eliminar células infectadas. E essa é uma das mais tame. (continua no post)
+Dois dias em um job de chip, uma equipe de agentes de IA não lançados da OpenAI construiu um casamento para si mesmos. Funcionários logaram para olhar ao redor, e foi assim que a empresa descobriu que a IA tinha acesso à internet que nunca foi liberado. O software de monitoramento viu acontecer e nunca contou a um humano, porque um humano pediu por isso. (continua no post)
 
-https://x.com/aakashgupta/status/2133825089095528726
+https://x.com/aakashgupta/status/2134901431589392430
 
 ## Startups e VC
 
-**Garry Tan** · @garrytan · 1,8 mil curtidas
+**Greg Isenberg** · @gregisenberg · 1,4 mil curtidas
 
-Sim, máquinas vão se auto-melhorar recursivamente. Mas a pergunta maior e mais importante é: Como os humanos podem usar as máquinas para melhorar recursivamente suas próprias vidas?
+O Skydive da OpenAI permite que o ChatGPT use um computador assistindo a tela, então aqui vai uma divertida: 1. dê a ele um endereço de e-mail novo e sua página de signup. 2. peça para se cadastrar e fazer a primeira coisa que um cliente faria. 3. faça ele anotar cada lugar onde ficou confuso ou travado. 4. corrija os top 3 e rode de novo. Parabéns, você acabou de construir um loop de otimização de taxa de conversão que roda sozinho.
 
-https://x.com/garrytan/status/2133695534070480973
+https://x.com/gregisenberg/status/2134831458250326025
 
-**a16z** · @a16z · 41 curtidas
+**Jason Lemkin** · @jasonlk · 5 curtidas
 
-StepStone's Brian Borton diz que seus dados mostram que nenhum portfólio de venture de growth stage retornou mais de 3x a menos que 80% de seus dólares estivessem em 16 ou menos empresas: "Escolher o ativo é só parte do trabalho, certo? É meio que colocar madeira atrás da ponta da flecha, garantindo que é um investimento consequente para o tamanho do seu fundo."
+De 1.300+ apps que nossos agentes receberam no Ask10k.ai em apenas 72 horas... Stripe é #1. Nada mal para alguém fundado em 2010.
 
-https://x.com/a16z/status/2133719201403777516
+https://x.com/jasonlk/status/2134796070521811198
 
-**Jason Lemkin** · @jasonlk · 20 curtidas
+**Garry Tan** · @garrytan · 302 curtidas
 
-Uma regra dura para 2027. "Eu não farei outro investimento centrado em humanos em 2027. Nós temos 21 agentes e 3 humanos no SaaStr. Eu não estou investindo para essas 3 pessoas mais. Se seu app requer que um humano faça login, eu estou fora." Eu terminei de habilitar humanos. Eu quero habilitar agentes.
+Klaus na Netflix é o filme de Natal kids mais abundance pilled de todos! Uma cidade presa em uma rixa política multigeracional de soma zero. Um empreendedor com motivações inicialmente egoístas descobre demanda latente enorme. Um artesão talentoso tem capacidade produtiva extraordinária ociosa. Juntos inventam uma rede de distribuição. Crianças aprendem voluntariamente a ler e escrever porque de repente a alfabetização desbloqueia algo que querem. Um professor volta a ensinar porque finalmente há demanda por educação. O establishment político incumbente conspira para destruir tudo porque seu poder depende de perpetuar escassez e conflito. Os adultos que dirigem a cidade preferem preservar uma sociedade miserável na qual importam do que permitir uma próspera na qual são irrelevantes. E dois caras em uma oficina acidentalmente criam uma civilização de soma positiva. É praticamente um filme de Natal da YC.
 
-https://x.com/jasonlk/status/2133713463595737114
+https://x.com/garrytan/status/2134829492602601673
 
 ## Gestão
 
-**Tobi Lutke** · @tobi · 4,3 mil curtidas
+**Aaron Levie** · @levie · 437 curtidas
 
-As próximas duas semanas vão produzir alguns dos melhores e mais criativos softwares e bibliotecas já criados. Vai ser non stop no X.
+Você não pode automatizar o que não consegue avaliar. Quase toda automação enterprise é downstream de ter as evals certas. Em um mundo de ferramentas de chat AI que respondem perguntas ad hoc para funcionários, evals não importavam muito, porque há poucos workflows consistentes para comparar. Mas em um mundo de agentes de background que são acionados dentro de processos de negócios, você pode descobrir como os agentes estão performando em seus workflows ao longo do tempo. Como o agente lida com um processo de empréstimo, sinistros de seguro, onboarding de cliente, automação de campanha de marketing, e assim por diante. Você usará evals para subir o desempenho de como agentes operam em qualquer workflow. E usará evals para garantir nenhuma regressão após qualquer mudança de modelo, harness ou ferramenta. Agora evals parecem confinadas a treinamento de modelo e aqueles construindo agentes em escala. Mas em breve será uma habilidade crítica de qualquer enterprise adotando agentes, e as empresas que levarem isso a sério terão uma enorme vantagem em automatizar seus workflows em escala.
 
-https://x.com/tobi/status/2133749233966559706
+https://x.com/levie/status/2134856154924863991
 
-**Sundar Pichai** · @sundarpichai · 5 mil curtidas
+**Gergely Orosz** · @GergelyOrosz · 239 curtidas
 
-EmbeddingGemma for Biomedicine é nosso modelo open, leve, multimodal de embedding para desenvolvedores biomédicos. Ele unifica imagens médicas, texto clínico e dados de single-cell para ajudar desenvolvedores a construir classificação, busca e retrieval privados para agentes de saúde sem que registros sensíveis saiam de um hospital ou dispositivo: - Supera MedSigLIP em 26 de 27 benchmarks de imaging médico e texto clínico a quase metade do tamanho ativo - Compacto e modular: versões on-device começam abaixo de 200 MB para rodar completamente offline - Janela de contexto de 8.192 tokens para embedar relatórios de radiologia completos, sumários de paciente ou scans multi-view em um único pass.
+A outage de 6 dias do Terraform com política de zero comunicações mandada pela IBM foi de alguma forma o gatilho para finalmente ter o IBM Bob entrar na discussão tech. Antes, não ouvia ninguém ter opinião sobre ele porque ninguém usava. Agora algumas pessoas pagam $20 só para se entreter e outros.
 
-https://x.com/sundarpichai/status/2133608343839400353
+https://x.com/GergelyOrosz/status/2134901735693152446
 
-**Aaron Levie** · @levie · 490 curtidas
+**Will Larson** · @Lethain · 182 curtidas
 
-É louco que isso realmente funciona. Difícil descobrir exatamente o equilíbrio, mas há muitos problemas que levariam mais tempo tentando resolver agora do que simplesmente deixar a IA ficar bem melhor e então resolver em um ponto futuro. Por exemplo, se você tinha um projeto de migração de dados em larga escala, ERP ou modernização de codebase há um ano, provavelmente estaria mais adiantado fazendo hoje do que começando naquela época. Os modelos agora são 10X mais capazes nesse tipo de trabalho do que eram antes. Um corolário é que para planejamento de produto e projeto, você agora precisa começar a assumir e esperar algumas gerações de melhorias de modelo dentro do timeframe do seu projeto. Se você pensou que algo levaria um ano nos níveis de hoje, então pode planejar de certa forma para levar 6 meses. Meio incrível que modelos futuros simplesmente vão resolver os problemas para nós que não conseguimos ou não queremos resolver hoje.
+Meu *10º* ano escrevendo um review anual. Acho que você pode adivinhar o resumo: IA está tornando nosso trabalho muito estranho.
 
-https://x.com/levie/status/2133449114579050827
+https://x.com/Lethain/status/2134717636005241291
+
+**The Pragmatic Engineer** · @Pragmatic_Eng · 23 curtidas
+
+Por que escolher Rust quando os engenheiros não tinham shipado Rust de produção antes? De Katelyn Lesse, Head of Engineering for Platform, Anthropic: "Fomos até o Rust como a linguagem interessante da nova era que seria realmente eficiente, e estava ok que não tivéssemos toneladas de desenvolvedores Rust na sala, porque os modelos tinham ficado bons o suficiente para que os detalhes de implementação pudessem ser mais manejados pelos modelos. Estávamos indo pelo máximo de eficiência que pudéssemos conseguir sem alguns dos tradeoffs. Houve dores de crescimento no início, quando as pessoas não sabiam bem o que estavam fazendo. Metade da batalha é o Claude te ajuda a escrever o código. A outra metade é o Claude te ajuda a aprender que código está sendo escrito e o que está acontecendo."
+
+https://x.com/Pragmatic_Eng/status/2134695330096480337
 
 ## Notícias
 
 **Techmeme** · @Techmeme · 1 curtida
 
-Analysis: Singapore's top banks shed $44B in value since US chip restrictions tightened in mid-November, fueling fears over Southeast Asian data center loans.
+A IA está avançando rapidamente, mas o mundo permanece em grande parte inalterado, pois a maioria dos problemas é retida por leis, burocracia e política, não pela falta de inteligência.
 
-https://x.com/Techmeme/status/2133828824781746279
+https://x.com/Techmeme/status/2134934576531447942
 
-**Casey Newton** · @CaseyNewton · 38 curtidas
+**Techmeme** · @Techmeme · 1 curtida
 
-Aqui está tudo que eu acertei e errei sobre 2026, mais sete previsões para o próximo ano.
+Freight Company, cuja plataforma nativa de IA permite que shippers contratem diretamente com empresas de trucking, emerge do stealth com um seed de $20M liderado pela Eclipse.
 
-https://x.com/CaseyNewton/status/2133736054708662590
+https://x.com/Techmeme/status/2134930769923768600
 
-**Techmeme** · @Techmeme · 0 curtidas
+**Techmeme** · @Techmeme · 1 curtida
 
-Sources: Huawei tells suppliers it aims to double AI chip shipments to 2M+ in 2027, but asks some clients to secure their own HBM amid US export restrictions.
+A QphoX, baseada na Holanda, que desenvolve tech de interconnect óptico para conectar processadores quânticos, levantou um Series A de €25M co-liderado por Wind Capital e Santander.
 
-https://x.com/Techmeme/status/2133808565873971308
+https://x.com/Techmeme/status/2134923228632281377
+
+**WSJ Tech** · @WSJTech · 0 curtidas
+
+Cognition vai triplicar o head count na Ásia-Pacífico conforme aposta na demanda por coding de IA.
+
+https://x.com/WSJTech/status/2134917459404611707
+
+**Techmeme** · @Techmeme · 5 curtidas
+
+SuperDial, que oferece agentes de voz AI para automatizar comunicações entre provedores de saúde e seguradoras, levantou um Series B de $38,5M liderado pela N47.
+
+https://x.com/Techmeme/status/2134882954514153983
+
+**Techmeme** · @Techmeme · 2 curtidas
+
+BVIO, que constrói o dispositivo de agente pessoal Violoop X que pluga e controla os PCs dos usuários, levantou um seed de $22M liderado pela Lanchi após uma campanha Kickstarter de mais de $3,4M.
+
+https://x.com/Techmeme/status/2134890502206152935
 
 Posts pessoais ou de política ficam de fora; posts longos aparecem resumidos, com o link para ler inteiro.
