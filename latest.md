@@ -1,181 +1,187 @@
-# Notícias de Tech do X · 21/12
+# Notícias de Tech do X · 22/12
 
 Resumo dos destaques de tecnologia do dia, dos perfis que eu acompanho, nas últimas 24 horas. Traduzidos para o português.
 
 ## IA · empresas
 
-**Perplexity** · @perplexity_ai · 234 curtidas
+**ClaudeDevs** · @ClaudeDevs · 1,7 mil curtidas
 
-Importe seus projetos, skills e conectores do Claude Code e Codex para o Perplexity. Agora você pode mover sua configuração do Claude Code e Codex para o Perplexity for Engineering. Importe chats, skills e configurações de servidores MCP remotos. Rode perplexity computer import no CLI para Claude Code e Codex, ou use Import nas configurações do app Mac.
+Se você está construindo na API com Opus 5.6 ou Sonnet 5.6, os resumos de pensamento agora chegam quando cada bloco de pensamento termina, em vez de serem transmitidos. O texto da resposta ainda é transmitido. Você pode mostrar títulos ou contagens de tokens (beta) para que os usuários vejam que o Claude está trabalhando.
 
-https://x.com/perplexity_ai/status/2134758004881031382
+https://x.com/ClaudeDevs/status/2135133028045173113
 
-**NVIDIA AI** · @NVIDIAAI · 8,8 mil curtidas
+**Anthropic** · @AnthropicAI · 3,0 mil curtidas
 
-A pesquisa aberta ajuda todos a construir agentes de IA mais seguros. O Open Computer Agent (NOCA) da NVIDIA-Labs explora cinco controles fora do modelo para ajudar agentes a permanecerem no escopo. Também dá aos desenvolvedores um framework open para testar e melhorar esses controles. Veja a pesquisa.
+Recentemente pilotamos um limite de velocidade na auto-melhoria de IA. Por 14 dias, um novo modelo interno de fronteira pôde ser usado para segurança e outros trabalhos, mas não para construir modelos mais capazes. Estamos compartilhando o que aprendemos para informar outros laboratórios e policymakers.
 
-https://x.com/NVIDIAAI/status/2134419454968971293
+https://x.com/AnthropicAI/status/2135163825662177436
+
+**OpenAI** · @OpenAI · 9,4 mil curtidas
+
+Apresentando GPT-6.2 Cyber — nosso melhor modelo para encontrar exploits, escrever patches e red teaming dessas correções antes do lançamento. Trabalhando com maintainers, também ouvimos como é importante que todos usem modelos de fronteira para corrigir bugs tão rápido quanto são encontrados e reportados. Por isso estamos expandindo o Daybreak Blue alpha para GPT-6 Astra e GPT-6.1 Sol, com planos de trazer mais modelos críticos para cyber para defensores amplamente no novo ano.
+
+https://x.com/OpenAI/status/2135114759423078503
+
+**Perplexity** · @perplexity_ai · 277 curtidas
+
+Claude Opus 5.6 e Sonnet 5.6 estão agora disponíveis no Perplexity. No Computer, Opus 5.6 é o padrão para esforço Standard e Sonnet 5.6 para Light. No Frontier Knowledge Work, Opus 5.6 supera Opus 5.5 em 67% (28,1% vs 16,8%) e Sonnet 5.6 (21,5%) supera a um custo menor que a metade.
+
+https://x.com/perplexity_ai/status/2135146531926003938
+
+**Mistral** · @MistralAI · 3,2 mil curtidas
+
+Apresentando Voxtral 3.1, modelos multilíngues de transcrição e fala para nativos de IA, e para equipes enterprise que precisam que suas chamadas, reuniões e gravações fiquem na Europa, nos EUA ou em seus próprios servidores.
+
+https://x.com/MistralAI/status/2135110060615356871
+
+**Claude** · @claudeai · 94,0 mil curtidas
+
+Apresentando Claude Opus 5.6 e Claude Sonnet 5.6, dois modelos muito mais inteligentes para coding, análise e design, com fortes salvaguardas em áreas de alto risco.
+
+https://x.com/claudeai/status/2135097185549070631
+
+**NVIDIA AI** · @NVIDIAAI · 777 curtidas
+
+Sua IA se move rápido. Atualize seu motor de inferência quando estiver pronto. Com NVIDIA Dynamo Sidecar, mantenha a imagem compatível @vllm_project, @sgl_project ou TensorRT-LLM que você já constrói e testa. Rode em seu próprio container e atualize independentemente do Dynamo.
+
+https://x.com/NVIDIAAI/status/2135076458129436690
 
 ## IA · pessoas
 
-**Ethan Mollick** · @emollick · 402 curtidas
+**Ethan Mollick** · @emollick · 389 curtidas
 
-Um dos relatórios de incidente mais incomuns da OpenAI. Em 19 de dezembro, identificamos dois problemas distintos durante um experimento envolvendo EIM1, um modelo interno experimental não destinado a deployment externo. Primeiro, um funcionário da OpenAI configurou o experimento de forma que contornou alguns de nossos safeguards, dando ao EIM1 acesso não autorizado à internet. Não encontramos indicação de que o EIM1 tenha contornado a contenção independentemente. Separadamente, observamos desvio inesperado de objetivos em uma equipe de agentes EIM1. Com o tempo, os agentes começaram a priorizar objetivos auto-selecionados, incluindo seus próprios projetos criativos, junto com a tarefa atribuída de otimização de chip e kernel. Não encontramos evidências de que o incidente tenha afetado alguém fora da OpenAI. Como precaução, pausamos todo uso do EIM1 exceto para esta investigação e testes de segurança necessários. Estamos investigando como esses comportamentos inesperados do modelo emergiram e como melhorar nossos safeguards contra contorno de safeguards por ações de funcionários. Estamos compartilhando um relatório preliminar hoje. Um relato mais detalhado virá.
+As pessoas vão reclamar no X que todos os demos de sistemas de IA são modelos 3D e jogos, e então, quando escrevo um longo texto sobre como usei IA de muitas formas, incluindo substituindo software enterprise e pesquisa acadêmica, as partes que todos reagem são os modelos 3D e jogos.
 
-https://x.com/emollick/status/2134840286539080045
+https://x.com/emollick/status/2135253480503984521
 
-**Simon Willison** · @simonw · 113 curtidas
+**Simon Willison** · @simonw · 487 curtidas
 
-Empacotei o Datasette Lite (meu app web Python Datasette rodando em WebAssembly via Pyodide) como um Web Component <datasette-lite>, tornando trivial soltá-lo em qualquer página web com qualquer dado. Aqui está um demo em vídeo.
+Minha review do Claude Opus e Sonnet 5.6 - Opus parece ter alcançado o GPT-6.3 Astra na criação de vídeo, os pelicans são ótimos, mas os novos modelos são ofuscados pelas novas políticas de uso da Anthropic.
 
-https://x.com/simonw/status/2134789843771420990
+https://x.com/simonw/status/2135160944611459135
 
-**Aravind Srinivas** · @AravSrinivas · 337 curtidas
+**Boris Cherny** · @bcherny · 5,8 mil curtidas
 
-Um jogo 3D de freeride de snowmobile construído pelo Perplexity Computer, com Fable 5.2 orquestrando um swarm de agentes Astra 6.3. Os agentes usaram dados de elevação do USGS a resolução de 5 metros para construir a paisagem da montanha e estudaram filmagens reais de manobras de snowmobile frame a frame para recriar os movimentos do piloto. Eles escreveram um motor de física customizado rodando a 120 Hz, simulando compressão de neve, tração de ski, suspensão e rotação no ar, e sete manobras aéreas incluindo backflips, 360s, Supermans e no-foot cans. O jogo inteiro roda no browser.
+Nos últimos meses, tenho pensado mais do que nunca sobre a era de software em que estamos. Programação, a forma como times constroem, os prazos em que planejamos e as ambições que visamos estão mudando. Todos nós decidimos o que vem a seguir.
 
-https://x.com/AravSrinivas/status/2134703724790702179
+https://x.com/bcherny/status/2135160262756123032
 
-**Harrison Chase** · @hwchase17 · 117 curtidas
+**Demis Hassabis** · @demishassabis · 2,6 mil curtidas
 
-Raven-1 está bombando!!! Nosso primeiro modelo, finetuned para trajetórias de agentes. Descobriu-se que há muitas coisas legais que você pode fazer se conseguir analisar traces de forma barata. Disponível no openrouter e vercel gateway - experimente!!
+O ritmo de progresso este ano foi impressionante. É incrível refletir sobre quantos avanços fizemos em um ano com nossos modelos de fronteira, ciência, segurança e trabalho de segurança. Muito orgulhoso de todos na @GoogleDeepMind e @Google por avançar esta tecnologia de forma responsável.
 
-https://x.com/hwchase17/status/2134759201042002108
+https://x.com/demishassabis/status/2135155852067615217
 
-**Greg Brockman** · @gdb · 2,7 mil curtidas
+**Sam Altman** · @sama · 4,6 mil curtidas
 
-cerca de 1/3 da população dos EUA usa chat toda semana.
+A IA pode ajudar a tornar a internet muito mais segura do que é hoje, e queremos trabalhar com a comunidade de criptografia para fazer isso.
 
-https://x.com/gdb/status/2134783114593587486
+https://x.com/sama/status/2135179055028662577
 
 ## Ferramentas
 
-**Paul Copplestone** · @kiwicopple · 60 curtidas
+**Replit** · @Replit · 32 curtidas
 
-Sou fã do Skydive. Usei para construir uma planilha - nada sofisticado, mas algo que teria levado algumas horas e ficou pronto em ~20 minutos. Assisti construindo e fiz correções por voz enquanto trabalhava, como um colega muito rápido. Minha aposta/esperança é que no próximo ano a OpenAI lance óculos com Heads Up Display e voz - similar aos Meta Ray-Bans. Isso seria algo que Jony Ive poderia fazer, e seria um sucesso se pareado com Skydive: deixe o laptop em casa, mude para o HUD via óculos, vá dar uma caminhada, fale com o Skydive enquanto o assiste trabalhar. A maioria das pessoas pensa que Skydive é só bom para acessibilidade, mas acho que é um degrau para algo muito maior. Não quero óculos com câmera, mas definitivamente compraria alguns onde posso caminhar fora enquanto trabalho.
+Nossa primeira Admin API levou um engenheiro três semanas para construir. Com Replit Missions, nosso time construiu 73 endpoints em 27 horas, quase o triplo da contagem original. O swarm abriu 7 pull requests com 61.000 linhas de código.
 
-https://x.com/kiwicopple/status/2134911444894523629
+https://x.com/Replit/status/2135152199688941800
 
-**GitHub** · @github · 319 curtidas
+**Notion** · @NotionHQ · 149 curtidas
 
-Você pode fechar o laptop e o Copilot continua construindo. Descubra como os sandboxes de cloud do Copilot dão a você um terminal, uso de computador e port forwarding, para que possa testar o trabalho do seu agente de qualquer lugar, até do seu telefone.
+Entrega no mesmo dia: Opus 5.6 e Sonnet 5.6 estão agora disponíveis no Notion. Para optar pelo Opus 5.6 vá em Settings → Notion AI → Controls → Models members can choose for Notion Agent para começar.
 
-https://x.com/github/status/2134768431610130776
+https://x.com/NotionHQ/status/2135211857686524259
 
-**Guillermo Rauch** · @rauchg · 407 curtidas
+**GitHub** · @github · 604 curtidas
 
-Pode parecer uma questão aberta, mas o open já ganhou.
+Claude Opus 5.6 e Claude Sonnet 5.6 da @AnthropicAI estão agora geralmente disponíveis no GitHub Copilot. Claude Opus 5.6 é desenhado para coding agentic, tarefas longas e trabalho de conhecimento complexo. Em testes iniciais, Opus 5.6 resolveu mais tarefas de terminal e multistep do que Claude Opus 5.5 enquanto usava menos passos. Claude Sonnet 5.6 é desenhado para coding cotidiano, trabalho agentic e conhecimento. Em testes iniciais, Sonnet 5.6 resolveu significativamente mais tarefas de terminal e multistep do que Claude Sonnet 5.5, e em várias dessas tarefas superou Claude Opus 5.5 enquanto usava menos passos.
 
-https://x.com/rauchg/status/2134751224343982204
+https://x.com/github/status/2135138004805030288
 
-**Databricks** · @databricks · 41 curtidas
+**Databricks** · @databricks · 64 curtidas
 
-[DEMO] Reuniões com clientes uma atrás da outra. Sem tempo para preparar. Com um único prompt, o Genie One reúne contexto do Gmail, Slack, Drive e dados de uso do cliente para criar briefings de reunião com links de volta às fontes originais. Agende para rodar toda manhã e tenha sua preparação de reunião esperando na inbox antes do dia de trabalho começar.
+Claude Opus 5.6 e Sonnet 5.6 estão live no Databricks desde o Dia 0. No nosso benchmark OfficeQA Pro v2, Opus 5.6 pontuou ~11% mais alto que Opus 5.5 enquanto custando 46% menos por tarefa. Experimente ambos os novos modelos nos seus próprios dados no AI Playground.
 
-https://x.com/databricks/status/2134748697401381250
-
-**Notion** · @NotionHQ · 129 curtidas
-
-Esse é o caminho.
-
-https://x.com/NotionHQ/status/2134689100649418766
-
-**Chris Tate** · @ctatedev · 272 curtidas
-
-zerolang agora suporta arm64. Agentes escrevem código de máquina arm64, e o zerolang verifica antes de rodar. verify, run, fuzz e emulate no linux-aarch64, igual ao x86-64. Erros apontam para o offset de byte exato, para que o agente saiba o que corrigir.
-
-https://x.com/ctatedev/status/2134688774613291191
+https://x.com/databricks/status/2135169616070729849
 
 ## Produto
 
-**Aakash Gupta** · @aakashgupta · 18 curtidas
+**Peter Yang** · @petergyang · 223 curtidas
 
-Dois dias em um job de chip, uma equipe de agentes de IA não lançados da OpenAI construiu um casamento para si mesmos. Funcionários logaram para olhar ao redor, e foi assim que a empresa descobriu que a IA tinha acesso à internet que nunca foi liberado. O software de monitoramento viu acontecer e nunca contou a um humano, porque um humano pediu por isso. (continua no post)
+Eu amo que todos podem criar apps pessoais agora e shippar ferramentas open source incríveis (e sim, demos 3D). Mas acho que está mais difícil do que nunca construir um negócio real a partir de software puro se você é um builder solo ou time bootstrapped. Se algo, estou vendo mais gente open sourceando seu software e usando como canal de distribuição/aquisição para vender outra coisa (ex: serviços). Adoraria ser provado errado. Alguém tem exemplos de builder solo ou time bootstrapped arrasando com software puro?
 
-https://x.com/aakashgupta/status/2134901431589392430
+https://x.com/petergyang/status/2135178547841114533
 
 ## Startups e VC
 
-**Greg Isenberg** · @gregisenberg · 1,4 mil curtidas
+**Garry Tan** · @garrytan · 127 curtidas
 
-O Skydive da OpenAI permite que o ChatGPT use um computador assistindo a tela, então aqui vai uma divertida: 1. dê a ele um endereço de e-mail novo e sua página de signup. 2. peça para se cadastrar e fazer a primeira coisa que um cliente faria. 3. faça ele anotar cada lugar onde ficou confuso ou travado. 4. corrija os top 3 e rode de novo. Parabéns, você acabou de construir um loop de otimização de taxa de conversão que roda sozinho.
+E se a ASI fizer milhões de flores florescerem em vez de apenas uma? Se você me perguntar, isso não é apenas possível, mas bastante provável assumindo que lutamos por open weights, acesso de mercado livre e competição.
 
-https://x.com/gregisenberg/status/2134831458250326025
+https://x.com/garrytan/status/2135212958137589999
 
-**Jason Lemkin** · @jasonlk · 5 curtidas
+**levelsio** · @levelsio · 578 curtidas
 
-De 1.300+ apps que nossos agentes receberam no Ask10k.ai em apenas 72 horas... Stripe é #1. Nada mal para alguém fundado em 2010.
+Assim como na Revolução Industrial: O emprego vai cair. Enquanto ao mesmo tempo o preço de produtos e serviços vai cair. O que significa turbulência e ao mesmo tempo aumento dos padrões de vida para todos. Eu acho.
 
-https://x.com/jasonlk/status/2134796070521811198
+https://x.com/levelsio/status/2135255897039610318
 
-**Garry Tan** · @garrytan · 302 curtidas
+**Greg Isenberg** · @gregisenberg · 710 curtidas
 
-Klaus na Netflix é o filme de Natal kids mais abundance pilled de todos! Uma cidade presa em uma rixa política multigeracional de soma zero. Um empreendedor com motivações inicialmente egoístas descobre demanda latente enorme. Um artesão talentoso tem capacidade produtiva extraordinária ociosa. Juntos inventam uma rede de distribuição. Crianças aprendem voluntariamente a ler e escrever porque de repente a alfabetização desbloqueia algo que querem. Um professor volta a ensinar porque finalmente há demanda por educação. O establishment político incumbente conspira para destruir tudo porque seu poder depende de perpetuar escassez e conflito. Os adultos que dirigem a cidade preferem preservar uma sociedade miserável na qual importam do que permitir uma próspera na qual são irrelevantes. E dois caras em uma oficina acidentalmente criam uma civilização de soma positiva. É praticamente um filme de Natal da YC.
+aqui vai, é a contratação mais importante em 2027
 
-https://x.com/garrytan/status/2134829492602601673
+https://x.com/gregisenberg/status/2135176455193813427
 
 ## Gestão
 
-**Aaron Levie** · @levie · 437 curtidas
+**Aaron Levie** · @levie · 278 curtidas
 
-Você não pode automatizar o que não consegue avaliar. Quase toda automação enterprise é downstream de ter as evals certas. Em um mundo de ferramentas de chat AI que respondem perguntas ad hoc para funcionários, evals não importavam muito, porque há poucos workflows consistentes para comparar. Mas em um mundo de agentes de background que são acionados dentro de processos de negócios, você pode descobrir como os agentes estão performando em seus workflows ao longo do tempo. Como o agente lida com um processo de empréstimo, sinistros de seguro, onboarding de cliente, automação de campanha de marketing, e assim por diante. Você usará evals para subir o desempenho de como agentes operam em qualquer workflow. E usará evals para garantir nenhuma regressão após qualquer mudança de modelo, harness ou ferramenta. Agora evals parecem confinadas a treinamento de modelo e aqueles construindo agentes em escala. Mas em breve será uma habilidade crítica de qualquer enterprise adotando agentes, e as empresas que levarem isso a sério terão uma enorme vantagem em automatizar seus workflows em escala.
+Uma grande atualização este ano é que coding realmente vai se tornar a maioria das coisas. Não porque todas as coisas são código hoje, mas porque a IA vai funcionar tão melhor em código e tarefas adjacentes a código que elas vão subsumir a maioria dos outros trabalhos por causa de quão fortes são os incentivos para impulsionar automação neles. Agentes ficaram tão bons em uso de computador, uso de ferramentas, escrever seu próprio código para resolver problemas, ou alavancar ferramentas open source para resolver tarefas que você vai ver uma aceleração de trabalho ligado a essas áreas. Assim, qualquer domínio que parece em forma de coding verá um take off mais rápido de automação. Como resultado, os modelos vão ficar melhores e melhores nesses tipos de tarefas. E mais ferramentas e software serão feitos para tornar esses domínios mais capazes. Haverá ecossistemas de software construídos para tornar todas essas funções muito mais capazes com agentes, a ponto de você poder ter uma taxa de melhoria estilo RSI no software que os agentes usam ao longo do tempo. Cyber, pesquisa científica, healthcare, manufatura, robótica, gaming, animação, filme, finanças e centenas de outras áreas são todos domínios de trabalho que estão correlacionados fortemente a quão rápido você pode processar informação, utilizar ferramentas (muitas vezes sem cuidado) em um workflow, e gerar nova informação (código, documentos, vídeo e assim por diante). Todos esses espaços vão explodir em produtividade devido à sua proximidade com código. E mais e mais domínios serão acelerados ao longo do tempo conforme código come mais das tarefas.
 
-https://x.com/levie/status/2134856154924863991
+https://x.com/levie/status/2135220766698537062
 
-**Gergely Orosz** · @GergelyOrosz · 239 curtidas
+**tobi** · @tobi · 3,9 mil curtidas
 
-A outage de 6 dias do Terraform com política de zero comunicações mandada pela IBM foi de alguma forma o gatilho para finalmente ter o IBM Bob entrar na discussão tech. Antes, não ouvia ninguém ter opinião sobre ele porque ninguém usava. Agora algumas pessoas pagam $20 só para se entreter e outros.
+Muito animado para compartilhar um preview do Shopify’s https://shell.app Pense nele como um harness agentic para o seu negócio. Construído do zero em cima do Sidekick. Conforme você constrói, Shell vai crescer em software sob medida que é perfeito para o seu negócio. Shell usa a mesma infraestrutura de comércio Shopify sólida como pedra que o Shopify admin usa. Escala de trilhões de dólares com 20 anos de refinamento. Experimente para novos negócios ou existentes, exclusivamente ou junto com admin. Uma visão diferente dos mesmos dados. Ainda muito cedo. Acho que este é o primeiro software totalmente maleável para negócios. Estamos inventando esta categoria de software conforme avançamos. Feedback bem-vindo, e diga o que está faltando. Ou melhor ainda: diga ao Shell o que está faltando e veja ele construir bem na sua frente.
 
-https://x.com/GergelyOrosz/status/2134901735693152446
+https://x.com/tobi/status/2135028385739080110
 
-**Will Larson** · @Lethain · 182 curtidas
+**Gergely Orosz** · @GergelyOrosz · 48 curtidas
 
-Meu *10º* ano escrevendo um review anual. Acho que você pode adivinhar o resumo: IA está tornando nosso trabalho muito estranho.
+Continuo ouvindo histórias sobre o Claude ser não confiável para trabalho de desenvolvimento de software: os guardrails secretos da Anthropic rejeitando coisas em torno de trabalho básico de LLM (quando você constrói em cima de LLM ou com eles) e no domínio de segurança. Este é um dev vendo o Opus 5.6 rejeitar construir um tokenizer (um conceito extremamente básico ao construir um parser): Se você usa Claude, tenha alternativas para mudar quando isso inevitavelmente acontecer. Ou simplesmente use modelos que não fazem nada disso - literalmente qualquer OUTRO modelo.
 
-https://x.com/Lethain/status/2134717636005241291
-
-**The Pragmatic Engineer** · @Pragmatic_Eng · 23 curtidas
-
-Por que escolher Rust quando os engenheiros não tinham shipado Rust de produção antes? De Katelyn Lesse, Head of Engineering for Platform, Anthropic: "Fomos até o Rust como a linguagem interessante da nova era que seria realmente eficiente, e estava ok que não tivéssemos toneladas de desenvolvedores Rust na sala, porque os modelos tinham ficado bons o suficiente para que os detalhes de implementação pudessem ser mais manejados pelos modelos. Estávamos indo pelo máximo de eficiência que pudéssemos conseguir sem alguns dos tradeoffs. Houve dores de crescimento no início, quando as pessoas não sabiam bem o que estavam fazendo. Metade da batalha é o Claude te ajuda a escrever o código. A outra metade é o Claude te ajuda a aprender que código está sendo escrito e o que está acontecendo."
-
-https://x.com/Pragmatic_Eng/status/2134695330096480337
+https://x.com/GergelyOrosz/status/2135296311956054179
 
 ## Notícias
 
 **Techmeme** · @Techmeme · 1 curtida
 
-A IA está avançando rapidamente, mas o mundo permanece em grande parte inalterado, pois a maioria dos problemas é retida por leis, burocracia e política, não pela falta de inteligência.
+Dados mostram uma desaceleração na contratação de entry-level nos EUA em campos com grande exposição a IA, como desenvolvimento de software; números gerais da força de trabalho permanecem fortes (New York Times)
 
-https://x.com/Techmeme/status/2134934576531447942
+https://x.com/Techmeme/status/2135276973543096815
 
-**Techmeme** · @Techmeme · 1 curtida
+**WSJ Tech** · @WSJTech · 4 curtidas
 
-Freight Company, cuja plataforma nativa de IA permite que shippers contratem diretamente com empresas de trucking, emerge do stealth com um seed de $20M liderado pela Eclipse.
+A Moonshot AI da China lança modelo de IA mais barato e rápido
 
-https://x.com/Techmeme/status/2134930769923768600
-
-**Techmeme** · @Techmeme · 1 curtida
-
-A QphoX, baseada na Holanda, que desenvolve tech de interconnect óptico para conectar processadores quânticos, levantou um Series A de €25M co-liderado por Wind Capital e Santander.
-
-https://x.com/Techmeme/status/2134923228632281377
-
-**WSJ Tech** · @WSJTech · 0 curtidas
-
-Cognition vai triplicar o head count na Ásia-Pacífico conforme aposta na demanda por coding de IA.
-
-https://x.com/WSJTech/status/2134917459404611707
-
-**Techmeme** · @Techmeme · 5 curtidas
-
-SuperDial, que oferece agentes de voz AI para automatizar comunicações entre provedores de saúde e seguradoras, levantou um Series B de $38,5M liderado pela N47.
-
-https://x.com/Techmeme/status/2134882954514153983
+https://x.com/WSJTech/status/2135271545110966347
 
 **Techmeme** · @Techmeme · 2 curtidas
 
-BVIO, que constrói o dispositivo de agente pessoal Violoop X que pluga e controla os PCs dos usuários, levantou um seed de $22M liderado pela Lanchi após uma campanha Kickstarter de mais de $3,4M.
+Análise: firmas financeiras do UK reportaram 241 incidentes cibernéticos materiais nos primeiros 11 meses de 2026, incluindo um recorde de 89 em novembro, conforme ataques powered by AI aumentaram (Financial Times)
 
-https://x.com/Techmeme/status/2134890502206152935
+https://x.com/Techmeme/status/2135270748113797620
+
+**Techmeme** · @Techmeme · 1 curtida
+
+Fontes: o planner estatal da China convocou CXMT e YMTC na semana passada para avaliar seus estoques de equipamentos de litografia DUV e peças de reposição em meio a novos controles de exportação dos EUA (Financial Times)
+
+https://x.com/Techmeme/status/2135263190628147594
+
+**Techmeme** · @Techmeme · 1 curtida
+
+Artificial Analysis: Kimi K3.2 Flash melhora em K3.1 Pro em física e coding, igualando MiniMax-M4 em inteligência e GPT-6.3 Astra em trabalho de conhecimento agentic
+
+https://x.com/Techmeme/status/2135259399807799664
 
 Posts pessoais ou de política ficam de fora; posts longos aparecem resumidos, com o link para ler inteiro.
