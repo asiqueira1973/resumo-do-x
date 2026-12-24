@@ -1,109 +1,139 @@
-# Notícias de Tech do X · 23/12
+# Notícias de Tech do X · 24/12
 
 Resumo dos destaques de tecnologia do dia, dos perfis que eu acompanho, nas últimas 24 horas. Traduzidos para o português.
 
 ## IA · empresas
 
-**ClaudeDevs** · @ClaudeDevs · 7,0 mil curtidas
+**ClaudeDevs** · @ClaudeDevs · 12,1 mil curtidas
 
-Você agora pode usar sua câmera e microfone em artifacts! Construa apps que seguem seu movimento, respondem à sua voz, reagem à música e mais. Cada artifact pede acesso primeiro. Disponível na web e desktop para todos os planos (opt-in para Enterprise).
+Projetos do Claude Code agora podem enviar mensagens uns aos outros. Cada projeto tem seu próprio contexto, então quando você precisa de algo de outro, basta pedir ao Claude. Ele vai enviar a mensagem para aquele projeto e trazer a resposta de volta ao seu chat. Disponível em Pro, Max e Ultra.
 
-https://x.com/ClaudeDevs/status/2135482569533657371
+https://x.com/ClaudeDevs/status/2135828462955081861
 
-**Claude** · @claudeai · 12,8 mil curtidas
+**OpenAI** · @OpenAI · 14,9 mil curtidas
 
-Claude 3D Builds está agora em beta. Descreva um objeto, teste em uma simulação, depois imprima ou construa você mesmo. Aqui está o que as pessoas já estão fazendo: um brinquedo de unicórnio alado. Empurre e as engrenagens fazem as pernas trotarem e as asas baterem.
+O que você está prestes a ver foi criado de forma colaborativa entre humanos e GPT-Ada, um dos nossos modelos Voyager.
 
-https://x.com/claudeai/status/2135497794446372898
+https://x.com/OpenAI/status/2135793003688288338
 
-**OpenAI** · @OpenAI · 7,0 mil curtidas
+**Mistral** · @MistralAI · 19,3 mil curtidas
 
-GPT-Ada é de classe mundial em desenvolvimento de jogos. Em apenas duas semanas, construímos dois jogos com GPT-Ada, o primeiro modelo no programa OpenAI Voyager. Prototipagem mais rápida permite aos desenvolvedores ter mais tempo para explorar suas ideias criativas em paralelo.
+Um punhado de empresas de IA decide quais cientistas têm acesso a IA de fronteira e o que podem perguntar a ela. Acreditamos que isso é altamente não científico e perigoso. Apresentando Mistral Discovery, nosso novo time de pesquisa com um objetivo: construir a IA que acelera a ciência, de forma aberta, para pesquisadores em todos os lugares. A ambição da Bell Labs, a abertura do CERN, para a era da IA.
 
-https://x.com/OpenAI/status/2135495906405532006
+https://x.com/MistralAI/status/2135411818650534072
 
-**OpenAI** · @OpenAI · 7,9 mil curtidas
+**Claude** · @claudeai · 7,2 mil curtidas
 
-ChatGPT para Serviços Financeiros acabou de receber uma grande atualização, combinando o raciocínio financeiro mais forte do GPT-6.3 Astra com novas ferramentas para pesquisa e análise de investimentos. Com Company Screeners, busca financeira mais precisa e dados embutidos mais ricos, profissionais financeiros podem avaliar mais oportunidades de investimento em maior profundidade.
+Novidade nos widgets do Claude no iPhone e Android: peça ao Claude Opus 5.6 um estilo e receba um widget correspondente. Adicione-os à Lock Screen, Control Center ou ao botão de ação no iPhone. Altere configurações como cidade ou °F/°C. Atualize o app Claude para experimentar.
 
-https://x.com/OpenAI/status/2135466129850249397
+https://x.com/claudeai/status/2135828725987987575
 
-**Perplexity** · @perplexity_ai · 579 curtidas
+**Perplexity** · @perplexity_ai · 128 curtidas
 
-Você agora pode adicionar GPUs sob demanda dentro do Perplexity Computer. Treine modelos customizados nos seus próprios dados, renderize cenas 3D de alta resolução ou prototype jogos de vídeo diretamente de uma thread. Abra o menu +, selecione Add a GPU e defina um limite de gasto para começar.
+Os Teammates do Perplexity agora podem auditar sua stack para prontidão pós-quântica. O Engenheiro de Criptografia mapeia criptografia de chave pública no GitHub, Wiz e Cloudflare, classifica cada uso contra orientações do NIST e NSA e redige correções para revisão.
 
-https://x.com/perplexity_ai/status/2135463296618938651
+https://x.com/perplexity_ai/status/2135842641875284434
 
 ## IA · pessoas
 
-**Ethan Mollick** · @emollick · 397 curtidas
+**Ethan Mollick** · @emollick · 227 curtidas
 
-Existe um tipo de diagrama científico chamado "horrendogram" cujo ponto não é clarificar algo, mas mostrar como a realidade é complexa e bagunçada, e por que isso torna as coisas difíceis de entender. Este é um horrendogram e tanto.
+Isso é tudo interessante, mas não tão surpreendente como um evento emergente para aqueles de nós que brincaram bastante com LLMs; os detalhes seriam fortemente influenciados por prompts e treinamento. Estou um pouco surpreso com o tom da discussão da OpenAI (mais o que espero da Anthropic).
 
-https://x.com/emollick/status/2135605483331576111
+https://x.com/emollick/status/2135947844054114547
 
-**Aravind Srinivas** · @AravSrinivas · 259 curtidas
+**Boris Cherny** · @bcherny · 55,8 mil curtidas
 
-O que você pode criar com Perplexity usando enxames de agentes que podem alugar GPUs na nuvem é Irreal. Isso combina o melhor do Opus 5.6 e Astra 6.3 dentro do Perplexity Computer conectado a GPUs na nuvem.
+Criei o Claude Code em 2024. Desde então, o time lançou tantas novas features e o modelo ficou muito mais capaz. Muita coisa mudou desde a última vez que compartilhei como uso o Claude Code. A forma como uso agora é diferente de como usava há um ano. Então aqui vai. É assim que uso o Claude Code hoje.
 
-https://x.com/AravSrinivas/status/2135579452675674192
+https://x.com/bcherny/status/2135821781680509089
+
+**Sam Altman** · @sama · 42,7 mil curtidas
+
+Este é um momento urgente para a IA. Os modelos agora são mais inteligentes que as pessoas em algumas formas importantes, e isso é uma mudança qualitativa que requer a atenção do governo federal. Para ser claro, o compromisso da OpenAI com a segurança não depende de se ou como os governos regulam a IA. Por iniciativa própria, desaceleramos substancialmente a taxa de melhoria de capacidade para focar em segurança e security, e nossa perspectiva é que prosseguir com modelos cada vez mais inteligentes — na OpenAI e na indústria — depende principalmente da confiança em seus casos de segurança.
+
+https://x.com/sama/status/2135841878721589325
 
 ## Ferramentas
 
-**Replit** · @Replit · 62 curtidas
+**GitHub** · @github · 472 curtidas
 
-Replit Desktop agora importa suas skills, pastas de projeto, servidores MCP remotos e chats do Claude Code e Codex. Você já ensinou um agente como você trabalha. Não deveria ter que fazer de novo.
+Proteja seu repositório em dois minutos. O gh secure habilita cinco configurações de segurança de repositório com apenas um comando, incluindo proteção de branch, secret scanning, Dependabot e CodeQL. Experimente a extensão gratuita do GitHub CLI do GitHub Security Lab.
 
-https://x.com/Replit/status/2135468646189191303
+https://x.com/github/status/2135891963798765935
 
-**Vercel Developers** · @vercel_dev · 80 curtidas
+**Supabase** · @supabase · 163 curtidas
 
-Batch processing está em beta no AI Gateway. Zero armazenamento de payload no Vercel. SDKs drop-in de OpenAI e Anthropic. Webhooks de completion via AI SDK. Até 50% de custo menor em tokens, 0% de markup.
+Fundadores não tiram férias. Esta semana, estamos celebrando startups do nosso programa que estão acelerando para a linha de chegada de 2026. Elas vão ajudar agentes a entender você melhor, trabalhar de forma mais eficiente e... talvez ajudar você a fazer um novo amigo.
 
-https://x.com/vercel_dev/status/2135499179690430715
+https://x.com/supabase/status/2135455878946120147
 
 ## Produto
 
-**Aakash Gupta** · @aakashgupta · 36 curtidas
+**Lenny Rachitsky** · @lennysan · 93 curtidas
 
-Meu time construiu duas ferramentas de software funcionais no mês passado por $3.21 em créditos. Esse é o total para ambas, e levaram 4 minutos e 9 segundos combinados. Sei as figuras exatas porque meu growth lead pediu ao nosso funcionário de IA um recibo itemizado, como um encanador deixa no balcão.
+Minha pergunta favorita de entrevista do ano: Onde os cérebros humanos continuarão sendo valiosos conforme a IA fica mais inteligente? Qual é a sua resposta?
 
-https://x.com/aakashgupta/status/2135636078963151244
+https://x.com/lennysan/status/2135883093374615850
 
 ## Startups e VC
 
-**Y Combinator** · @ycombinator · 233 curtidas
+**Y Combinator** · @ycombinator · 346 curtidas
 
 Parabéns a @danifesto e ao time da Pickle (W25) no raise de $73M! A Pickle está construindo um agente de IA pessoal que pode fazer ligações, reservar reservas, agendar compromissos e comprar online em seu nome. Com um time de apenas seis pessoas, eles se tornaram o agente de IA mais popular da Coreia do Sul, crescendo de 40.000 para mais de 1 milhão de usuários ativos mensais em menos de dois meses.
 
 https://x.com/ycombinator/status/2135508804884418870
 
+**a16z** · @a16z · 403 curtidas
+
+Ben Horowitz sobre como a IA matou o "Mythical Man Month", a regra que impedia incumbentes de simplesmente contratar mais que startups: se você é o Google, não pode simplesmente colocar mil engenheiros de software em um produto e eliminar uma startup porque só consegue construir aquele produto com, digamos, sete ou oito pessoas. E uma vez que eles descobriram, eles têm essa liderança e você vai ficar para trás por muito tempo. Isso não é verdade com IA.
+
+https://x.com/a16z/status/2135759903797174700
+
+**Marc Andreessen** · @pmarca · 913 curtidas
+
+Fundadores: um ator criminoso está se passando por parceiros da a16z para marcar reuniões com vocês. Eles marcam através da sua própria página do Calendly ou Google Calendar e adicionam um link do DocSend “sobre como trabalhamos com fundadores”. Esse link leva a uma página pedindo para colar um comando no Terminal. Não faça. Isso instala malware que rouba seus logins e arquivos. A a16z nunca vai pedir para você executar comandos no seu computador.
+
+https://x.com/pmarca/status/2135880973057396906
+
 ## Gestão
 
-**Aaron Levie** · @levie · 164 curtidas
+**Aaron Levie** · @levie · 136 curtidas
 
-Se você escrevesse uma história de ficção científica sobre como o futuro seria em uma organização, seria basicamente isso. Mas é real e está realmente acontecendo em 2026. E provavelmente oferece um vislumbre breve do futuro. Quando você imagina a Anthropic, deve imaginar uma empresa de milhares de humanos... tentando lidar com uma "empresa sombra" 10x maior de agentes de IA que também trabalham substancialmente mais rápido do que os humanos.
+Post matador. No limite, agentes só funcionam se você puder confiar que eles acessam apenas os dados certos, compartilham com as pessoas ou agentes certos, escalam para a pessoa certa quando apropriado, têm sistemas que alertam ou bloqueiam em uso indevido, e assim por diante. O momento em que você não consegue fazer isso de forma confiável sem supervisão humana tremenda é quando você não consegue ganhos de produtividade significativos da automação em escala.
 
-https://x.com/levie/status/2135623135399653613
+https://x.com/levie/status/2135987909261930531
 
-**tobi** · @tobi · 186 curtidas
+**Satya Nadella** · @satyanadella · 1,1 mil curtidas
 
-Software mágico.
+O problema de alinhamento atacante-agente: hoje, atacantes podem iniciar incêndios, mas não conseguem controlar como eles se espalham. Para dar vantagem aos defensores, temos que continuar empurrando novos primitivos de segurança e mecanismos de defesa que operam na velocidade da máquina.
 
-https://x.com/tobi/status/2135495711256969646
+https://x.com/satyanadella/status/2135897554567184725
+
+**Patrick Collison** · @patrickc · 710 curtidas
+
+Esta manhã, meu agente comprou $10 de créditos da OpenRouter usando o saldo na minha conta Stripe via OUSD e Tempo. Fiquei impressionado com quantas novas capacidades de 2026 estão convergindo: contas financeiras e Stripe Treasury, suporte MCP abrangente no Stripe, suporte a stablecoin no Stripe, OpenStandard, Tempo, OpenRouter, MPP.
+
+https://x.com/patrickc/status/2135770583149510910
 
 ## Notícias
 
-**Techmeme** · @Techmeme · 4 curtidas
+**Techmeme** · @Techmeme · 1 curtida
 
-Pesquisadores detalham uma campanha usando mais de 8.000 skills de coding de IA maliciosas para entregar um infostealer do Windows, com algumas empurradas para o topo da lista "Hot" do skills.sh (JFrog Security Research).
+Deutsche Bank: recompras de ações por empresas de chips, hardware e engenharia que estão surfando o boom de data centers chegaram a $140,5 bilhões até o final de setembro, mais de 4x o nível de 2023.
 
-https://x.com/Techmeme/status/2135611620428796266
+https://x.com/Techmeme/status/2136007965496987766
 
-**Techmeme** · @Techmeme · 2 curtidas
+**Techmeme** · @Techmeme · 1 curtida
 
-A Anthropic diz que sua iniciativa OSS Scanner inscreveu 594 projetos open-source e enviou 85.077 relatórios de vulnerabilidade, com maintainers corrigindo 21.337 issues.
+Como a Amazon desistiu de Artificial, seu filme de $45 milhões crítico de Sam Altman, depois que Andy Jassy o assistiu e discutiu se livrar dele com o chefe do estúdio Mike Hopkins.
 
-https://x.com/Techmeme/status/2135604031720763510
+https://x.com/Techmeme/status/2136004176866107570
+
+**Techmeme** · @Techmeme · 0 curtidas
+
+Um professor de matemática detalha o trabalho com a Anthropic para formalizar topologia quântica na linguagem de programação Lean e construir ferramentas para testar e auditar provas em escala.
+
+https://x.com/Techmeme/status/2136001782786805812
 
 Posts pessoais ou de política ficam de fora; posts longos aparecem resumidos, com o link para ler inteiro.
