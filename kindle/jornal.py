@@ -169,17 +169,21 @@ def capitular(t: str) -> str:
     return f'<span class="cap">{e(t[:1])}</span>{e(t[1:])}' if t else ""
 
 
-def chamada_vice(sec, p) -> str:
+def chamada_vice(sec, p, curta=False) -> str:
+    """Chamada de "Também hoje"; a curta leva só o chapéu e a manchete."""
     if not p:
         return ""
     tit, _ = titulo_corpo(p, limite=110)
-    if len(tit) > 120:
-        tit = tit[:115].rsplit(" ", 1)[0] + "…"
+    teto = 90 if curta else 120
+    if len(tit) > teto:
+        tit = tit[:teto - 5].rsplit(" ", 1)[0] + "…"
+    assina = ("" if curta else
+              f'<p class="assina">{e(p["autor"])} · @{e(p["handle"])} · {e(p["curtidas"])}</p>')
     return f"""
-      <div class="vice">
+      <div class="vice{' curta' if curta else ''}">
         <p class="chapeu">Também hoje · {e(sec)}</p>
         <h3>{e(tit)}</h3>
-        <p class="assina">{e(p["autor"])} · @{e(p["handle"])} · {e(p["curtidas"])}</p>
+        {assina}
       </div>"""
 
 
@@ -202,11 +206,21 @@ def bloco_post(p, classe="post"):
 
 
 # ---------------------------------------------------------------- página
-# níveis de aperto da capa: (tamanho máx. do texto principal, nº de chamadas)
+# Capa: primeiro aperta até caber numa página (NIVEIS), depois devolve
+# conteúdo aos poucos (DEGRAUS) enquanto continuar cabendo.
+# teto = tamanho máx. do texto principal; cheias/curtas = chamadas de
+# "Também hoje" com e sem assinatura; rank = itens de "Mais curtidos".
 NIVEIS = [(360, 2), (360, 1), (220, 1), (220, 0), (120, 0)]
+DEGRAUS = [("cheias", 1, 4), ("curtas", 1, 3), ("teto", 40, 640), ("rank", 1, 8)]
 
 
-def montar_html(arquivo: Path, nivel: int = 0, so_capa: bool = False) -> tuple[str, date]:
+def config_inicial(nivel: int) -> dict:
+    teto, cheias = NIVEIS[nivel]
+    return {"teto": teto, "cheias": cheias, "curtas": 0, "rank": 5}
+
+
+def montar_html(arquivo: Path, cfg: dict | None = None, so_capa: bool = False) -> tuple[str, date]:
+    cfg = cfg or config_inicial(0)
     titulo, intro, secoes, rodape = carregar(arquivo)
     d = data_da_edicao(titulo, arquivo)
     num = numero_da_edicao(d)
@@ -219,17 +233,18 @@ def montar_html(arquivo: Path, nivel: int = 0, so_capa: bool = False) -> tuple[s
     tit_lider, corpo_lider = titulo_corpo(lider, limite=170)
     lider_inteiro = True
     longa = len(tit_lider) > 100
-    teto, n_cham = NIVEIS[nivel]
+    teto = cfg["teto"]
     if len(corpo_lider) > teto:
         corpo_lider = corpo_lider[:teto - 20].rsplit(" ", 1)[0].rstrip(",;:") + "… (continua na pág. 2)"
         lider_inteiro = False
     ordem = sorted(todos, key=lambda x: -x[1]["peso"])
-    chamadas = ordem[1:1 + n_cham]
+    chamadas = ordem[1:1 + cfg["cheias"]]
+    curtas = ordem[1 + cfg["cheias"]:1 + cfg["cheias"] + cfg["curtas"]]
 
     # coluna lateral da capa
-    na_capa = [lider] + [p for _, p in chamadas]
+    na_capa = [lider] + [p for _, p in chamadas + curtas]
     ranking = sorted((p for _, p in todos if all(p is not q for q in na_capa)),
-                     key=lambda p: -p["peso"])[:5]
+                     key=lambda p: -p["peso"])[:cfg["rank"]]
     lista_rank = "".join(
         f'<li><b>{e(p["autor"])}</b><span>{e(p["curtidas"].replace(" curtidas", ""))}</span></li>'
         for p in ranking)
@@ -278,6 +293,7 @@ def montar_html(arquivo: Path, nivel: int = 0, so_capa: bool = False) -> tuple[s
       <p class="corpo">{e(corpo_lider or lider["texto"])}</p>
       {link_lider}
       {"".join(chamada_vice(sec, p) for sec, p in chamadas)}
+      {"".join(chamada_vice(sec, p, curta=True) for sec, p in curtas)}
     </div>
     <aside class="lateral">
       <h4>Mais curtidos</h4>
@@ -301,12 +317,30 @@ def main():
     arq = Path(sys.argv[1]) if len(sys.argv) > 1 else RAIZ / "latest.md"
     if not arq.is_absolute():
         arq = (RAIZ / arq) if (RAIZ / arq).exists() else arq.resolve()
-    # aperta a capa até ela caber numa página só
+    def cabe(cfg):
+        capa, _ = montar_html(arq, cfg, so_capa=True)
+        return capa, len(HTML(string=capa, base_url=str(AQUI)).render().pages) == 1
+
+    # 1) aperta a capa até ela caber numa página só
     for nivel in range(len(NIVEIS)):
-        capa, _ = montar_html(arq, nivel, so_capa=True)
-        if len(HTML(string=capa, base_url=str(AQUI)).render().pages) == 1:
+        cfg = config_inicial(nivel)
+        atual, ok = cabe(cfg)
+        if ok:
             break
-    doc, d = montar_html(arq, nivel)
+    # 2) preenche o espaço que sobrou, um degrau de cada vez
+    melhorou = ok
+    while melhorou:
+        melhorou = False
+        for chave, passo, maximo in DEGRAUS:
+            if cfg[chave] + passo > maximo:
+                continue
+            teste = dict(cfg, **{chave: cfg[chave] + passo})
+            capa, ok = cabe(teste)
+            if ok and capa != atual:
+                cfg, atual, melhorou = teste, capa, True
+                break
+    print(f"[capa] {cfg}", file=sys.stderr)
+    doc, d = montar_html(arq, cfg)
     saida = AQUI / "out"
     saida.mkdir(exist_ok=True)
     nome = f"Noticias-Tech-do-X-{d.isoformat()}"
