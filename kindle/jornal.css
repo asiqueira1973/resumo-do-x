@@ -94,3 +94,5 @@ a { color: #000; text-decoration: none; }
 .art .kick, .art h3, .art .by, .art .fina { break-after: avoid; break-inside: avoid; }
 .art p { orphans: 3; widows: 3; }
 .art h3 { overflow-wrap: anywhere; }
+/* cada seção (a partir da segunda) começa numa página nova */
+.cols + .ih { break-before: page; }
