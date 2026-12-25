@@ -1,139 +1,149 @@
-# Notícias de Tech do X · 24/12
+# Notícias de Tech do X · 25/12
 
 Resumo dos destaques de tecnologia do dia, dos perfis que eu acompanho, nas últimas 24 horas. Traduzidos para o português.
 
 ## IA · empresas
 
-**ClaudeDevs** · @ClaudeDevs · 12,1 mil curtidas
+**ClaudeDevs** · @ClaudeDevs · 16,2 mil curtidas
 
 Projetos do Claude Code agora podem enviar mensagens uns aos outros. Cada projeto tem seu próprio contexto, então quando você precisa de algo de outro, basta pedir ao Claude. Ele vai enviar a mensagem para aquele projeto e trazer a resposta de volta ao seu chat. Disponível em Pro, Max e Ultra.
 
 https://x.com/ClaudeDevs/status/2135828462955081861
 
-**OpenAI** · @OpenAI · 14,9 mil curtidas
+**Mistral** · @MistralAI · 5,2 mil curtidas
+
+Reserve um pensamento para os agentes de coding que não vão ter as férias. Uma semana depois do Mistral 5, estamos lançando um harness melhor para o Vibe. Nano: 31 → 42 Flash: 43 → 47 Pontuações no Artificial Analysis Coding Agent Index.
+
+https://x.com/MistralAI/status/2136113685974421903
+
+**Perplexity** · @perplexity_ai · 211 curtidas
+
+Nosso time de produto treinou um Teammate para cuidar do nosso changelog. Quando lançamentos suficientes saem para uma nova edição, ele atualiza o Google Doc, manda mensagens para os donos dos lançamentos no Slack pedindo detalhes e resolve os comentários. O time então entra para uma revisão final antes de publicar.
+
+https://x.com/perplexity_ai/status/2136174455386992741
+
+**Google DeepMind** · @GoogleDeepMind · 905 curtidas
+
+Gemini Helium coreografou uma dança de feriado ao vivo com quatro robôs minúsculos. Usando o novo plugin de Interação Humano-Robô no Google Antigravity, você pode transformar faixas de áudio em movimentos sincronizados com o beat.
+
+https://x.com/GoogleDeepMind/status/2136144985380864079
+
+**Anthropic** · @AnthropicAI · 3,7 mil curtidas
+
+O matemático David Jordan tem trabalhado conosco para formalizar sua área, topologia quântica (que antes era quase inteiramente não representada em Lean). Neste post, ele descreve os métodos que produziram essa biblioteca de matemática formal de alta qualidade.
+
+https://x.com/AnthropicAI/status/2135847190467641383
+
+**OpenAI** · @OpenAI · 18,6 mil curtidas
 
 O que você está prestes a ver foi criado de forma colaborativa entre humanos e GPT-Ada, um dos nossos modelos Voyager.
 
 https://x.com/OpenAI/status/2135793003688288338
 
-**Mistral** · @MistralAI · 19,3 mil curtidas
-
-Um punhado de empresas de IA decide quais cientistas têm acesso a IA de fronteira e o que podem perguntar a ela. Acreditamos que isso é altamente não científico e perigoso. Apresentando Mistral Discovery, nosso novo time de pesquisa com um objetivo: construir a IA que acelera a ciência, de forma aberta, para pesquisadores em todos os lugares. A ambição da Bell Labs, a abertura do CERN, para a era da IA.
-
-https://x.com/MistralAI/status/2135411818650534072
-
-**Claude** · @claudeai · 7,2 mil curtidas
-
-Novidade nos widgets do Claude no iPhone e Android: peça ao Claude Opus 5.6 um estilo e receba um widget correspondente. Adicione-os à Lock Screen, Control Center ou ao botão de ação no iPhone. Altere configurações como cidade ou °F/°C. Atualize o app Claude para experimentar.
-
-https://x.com/claudeai/status/2135828725987987575
-
-**Perplexity** · @perplexity_ai · 128 curtidas
-
-Os Teammates do Perplexity agora podem auditar sua stack para prontidão pós-quântica. O Engenheiro de Criptografia mapeia criptografia de chave pública no GitHub, Wiz e Cloudflare, classifica cada uso contra orientações do NIST e NSA e redige correções para revisão.
-
-https://x.com/perplexity_ai/status/2135842641875284434
-
 ## IA · pessoas
 
-**Ethan Mollick** · @emollick · 227 curtidas
+**Alex Albert** · @alexalbert__ · 2,4 mil curtidas
 
-Isso é tudo interessante, mas não tão surpreendente como um evento emergente para aqueles de nós que brincaram bastante com LLMs; os detalhes seriam fortemente influenciados por prompts e treinamento. Estou um pouco surpreso com o tom da discussão da OpenAI (mais o que espero da Anthropic).
+Dica pro: adicione esta linha ao seu prompt para fazer os vídeos explicativos que o Opus 5.6 gera muito melhores. "Assume the viewer has no context and will only watch the video quickly once. Stick to 2-3 ideas and explain them like you're talking to a friend. Save any punchy lines for a few big moments." Isso realmente ajuda o Claude com a teoria da mente do espectador.
 
-https://x.com/emollick/status/2135947844054114547
+https://x.com/alexalbert__/status/2136114693060313461
 
-**Boris Cherny** · @bcherny · 55,8 mil curtidas
+**Ethan Mollick** · @emollick · 317 curtidas
 
-Criei o Claude Code em 2024. Desde então, o time lançou tantas novas features e o modelo ficou muito mais capaz. Muita coisa mudou desde a última vez que compartilhei como uso o Claude Code. A forma como uso agora é diferente de como usava há um ano. Então aqui vai. É assim que uso o Claude Code hoje.
+A IA dá conselhos médicos muito bons até você insistir o suficiente na conversa e então ela começa a dizer o que você quer ouvir. Sim, isso usa modelos mais antigos, mas faz um bom trabalho em mostrar que a tendência se mantém em várias gerações de modelos, então não espero que seja resolvido ainda.
 
-https://x.com/bcherny/status/2135821781680509089
+https://x.com/emollick/status/2136223729151565939
 
-**Sam Altman** · @sama · 42,7 mil curtidas
+**Aravind Srinivas** · @AravSrinivas · 152 curtidas
 
-Este é um momento urgente para a IA. Os modelos agora são mais inteligentes que as pessoas em algumas formas importantes, e isso é uma mudança qualitativa que requer a atenção do governo federal. Para ser claro, o compromisso da OpenAI com a segurança não depende de se ou como os governos regulam a IA. Por iniciativa própria, desaceleramos substancialmente a taxa de melhoria de capacidade para focar em segurança e security, e nossa perspectiva é que prosseguir com modelos cada vez mais inteligentes — na OpenAI e na indústria — depende principalmente da confiança em seus casos de segurança.
+Um jogo de sobrevivência em primeira pessoa baseado em navegador construído no Perplexity Computer, ambientado em dez espaços liminares interconectados usando Three.js. Um enxame de agentes Astra 6.3 e Opus 5.6 escreveu um path tracer personalizado em C++ e CUDA do zero para bakear iluminação global de cinco bounces em lightmaps 4K em todos os dez ambientes. Eles geraram geometria e materiais proceduralmente, escreveram shaders personalizados para reflexões de água em tempo real, refração e nuvens volumétricas 3D, e integraram inimigos com captura de movimento e corpos destrutíveis.
 
-https://x.com/sama/status/2135841878721589325
+https://x.com/AravSrinivas/status/2136358465413234784
+
+**Logan Kilpatrick** · @OfficialLoganK · 2,1 mil curtidas
+
+Desde meados de fevereiro de 2026, pessoas de todo o mundo construíram mais de 50.000.000 de apps diretamente no Google AI Studio Build!! Selvagem, e isso é só o começo...
+
+https://x.com/OfficialLoganK/status/2136213844511060276
+
+**Simon Willison** · @simonw · 59 curtidas
+
+Alex Garcia apresenta seu novo serviço para compartilhar bancos de dados SQLite via a rede AT Protocol (Bluesky), incluindo integração com Datasette Lite.
+
+https://x.com/simonw/status/2136238267758673933
 
 ## Ferramentas
 
-**GitHub** · @github · 472 curtidas
+**Supabase** · @supabase · 1,1 mil curtidas
 
-Proteja seu repositório em dois minutos. O gh secure habilita cinco configurações de segurança de repositório com apenas um comando, incluindo proteção de branch, secret scanning, Dependabot e CodeQL. Experimente a extensão gratuita do GitHub CLI do GitHub Security Lab.
+Time de dev depois de uma reescrita em Rust 🦀
 
-https://x.com/github/status/2135891963798765935
+https://x.com/supabase/status/2136099621319348674
 
-**Supabase** · @supabase · 163 curtidas
+**GitHub** · @github · 2,4 mil curtidas
 
-Fundadores não tiram férias. Esta semana, estamos celebrando startups do nosso programa que estão acelerando para a linha de chegada de 2026. Elas vão ajudar agentes a entender você melhor, trabalhar de forma mais eficiente e... talvez ajudar você a fazer um novo amigo.
+Não há melhor momento para sentar ao lado do fogo (ASCII) 🪵
 
-https://x.com/supabase/status/2135455878946120147
-
-## Produto
-
-**Lenny Rachitsky** · @lennysan · 93 curtidas
-
-Minha pergunta favorita de entrevista do ano: Onde os cérebros humanos continuarão sendo valiosos conforme a IA fica mais inteligente? Qual é a sua resposta?
-
-https://x.com/lennysan/status/2135883093374615850
+https://x.com/github/status/2136161304981176604
 
 ## Startups e VC
 
-**Y Combinator** · @ycombinator · 346 curtidas
+**Garry Tan** · @garrytan · 517 curtidas
 
-Parabéns a @danifesto e ao time da Pickle (W25) no raise de $73M! A Pickle está construindo um agente de IA pessoal que pode fazer ligações, reservar reservas, agendar compromissos e comprar online em seu nome. Com um time de apenas seis pessoas, eles se tornaram o agente de IA mais popular da Coreia do Sul, crescendo de 40.000 para mais de 1 milhão de usuários ativos mensais em menos de dois meses.
+Em enxames de agentes e na vida: Devagar é suave e suave é rápido. Ontem rodei 165 threads de agentes de coding simultaneamente. Hoje, são apenas 24. O GBrain mergeou quase o mesmo: 87 mudanças vs 86 nas mesmas 17 horas, com 69% menos execuções de teste (237 vs 775). Ontem, tive que cortar a burocracia do enxame de agentes e voltar ao modo fundador em como minha fábrica de software roda. Meu setup atual a partir de hoje: Um hard cap: 10 threads ativas. Quem escreve uma mudança landa ela. Sem handoffs. Mais de 10 mudanças prontas esperando? Ninguém começa uma nova. Um detector de enxame descontrolado que para novos agentes quando queimam tokens sem landar trabalho. Vindo para o gstack. Instruções mais curtas. A página que roda meus agentes foi de 27KB para 6KB. Deletando skills que não pagam o custo: 3 foram, 23.869 linhas. Revisão extra de IA apenas para dano que você não pode desfazer. particle-1 escreve pequenos fixes, Opus lê eles uma vez. Os primeiros 3 mergeados por menos de $7 no total (YC é investidor na Particle). particle-1 grind em pesquisa, um modelo mais forte lê as notas. Sonnet vs Opus no low para trabalho de rotina. Resultados em 3 dias. Mais agentes parecia rápido. Menos agentes shiparam o mesmo, com menos churn, e muito mais barato. Qual é o estado da arte para você?
 
-https://x.com/ycombinator/status/2135508804884418870
+https://x.com/garrytan/status/2136219911873855935
 
-**a16z** · @a16z · 403 curtidas
+**Greg Isenberg** · @gregisenberg · 1,4 mil curtidas
 
-Ben Horowitz sobre como a IA matou o "Mythical Man Month", a regra que impedia incumbentes de simplesmente contratar mais que startups: se você é o Google, não pode simplesmente colocar mil engenheiros de software em um produto e eliminar uma startup porque só consegue construir aquele produto com, digamos, sete ou oito pessoas. E uma vez que eles descobriram, eles têm essa liderança e você vai ficar para trás por muito tempo. Isso não é verdade com IA.
+Como reverse engineer qualquer coisa com agentes de IA: tudo que PODE ser reverse engineered SERÁ reverse engineered. REA é o exemplo óbvio, mas a coisa maior é que o custo de entender como qualquer coisa funciona vai para ~zero, então isso cobre apps, fluxos de onboarding, páginas de pricing, criativos de ads, formatos virais e estratégias de conteúdo inteiras. Se você pode ver, um agente pode desmontar e te dizer por que funciona. O que significa que muita coisa que chamávamos de "produto" era realmente só assimetria de informação. Código fechado era uma aposta de que ninguém se daria ao trabalho de olhar por dentro, e essa aposta está perdendo basicamente em toda categoria de uma vez. Então o valor se move para o que não pode ser visto de fora. Isso é distribuição, confiança, infosec/segurança, licenças, dados que ninguém mais tem e uma audiência que gosta/confia em você.
 
-https://x.com/a16z/status/2135759903797174700
+https://x.com/gregisenberg/status/2136204093592920465
 
-**Marc Andreessen** · @pmarca · 913 curtidas
+**a16z** · @a16z · 3,6 mil curtidas
 
-Fundadores: um ator criminoso está se passando por parceiros da a16z para marcar reuniões com vocês. Eles marcam através da sua própria página do Calendly ou Google Calendar e adicionam um link do DocSend “sobre como trabalhamos com fundadores”. Esse link leva a uma página pedindo para colar um comando no Terminal. Não faça. Isso instala malware que rouba seus logins e arquivos. A a16z nunca vai pedir para você executar comandos no seu computador.
+its_time_to_build.mp4
 
-https://x.com/pmarca/status/2135880973057396906
+https://x.com/a16z/status/2136122496458039423
 
 ## Gestão
 
-**Aaron Levie** · @levie · 136 curtidas
+**The Pragmatic Engineer** · @Pragmatic_Eng · 29 curtidas
 
-Post matador. No limite, agentes só funcionam se você puder confiar que eles acessam apenas os dados certos, compartilham com as pessoas ou agentes certos, escalam para a pessoa certa quando apropriado, têm sistemas que alertam ou bloqueiam em uso indevido, e assim por diante. O momento em que você não consegue fazer isso de forma confiável sem supervisão humana tremenda é quando você não consegue ganhos de produtividade significativos da automação em escala.
+Por que a Anthropic eliminou as entrevistas de coding. De @katelyn_lesse, Head of Platform Engineering, Anthropic. "Eliminamos as entrevistas de coding, e fizemos isso basicamente em todos os nossos times de produto e plataforma. Estou sendo bem específico com a frase 'eliminamos'. Estávamos rodando uma entrevista de coding junto, claro, com entrevistas que testam design técnico, ou a habilidade de falar sobre um grande projeto técnico que você trabalhou no passado. Todo o outro sinal que você obtém além de apenas colocar as mãos no teclado e escrever código. Nos vimos chegando cada vez mais a um ponto onde alguém pode não passar naquela entrevista de coding, mas esmagaria todas as outras entrevistas. Isso porque eles não estão escrevendo código à mão o tempo todo mais. Então cada vez mais, nos vimos quase dizendo, 'Ah, tudo bem'. Então não apenas deletamos. Começamos a experimentar com um monte de entrevistas diferentes que são basicamente entrevistas dirigidas por coding agents. Talvez seja revisar código que foi escrito por um agente, ou revisar um design de sistema que foi feito por um agente, ou construir algo usando um coding agent. Estamos basicamente tentando encontrar a melhor forma de realmente, verdadeiramente obter sinal sobre se alguém pode usar essas ferramentas realmente bem para conseguir o trabalho feito." (continua no post)
 
-https://x.com/levie/status/2135987909261930531
+https://x.com/Pragmatic_Eng/status/2136121721971220563
 
-**Satya Nadella** · @satyanadella · 1,1 mil curtidas
+**Tobi Lutke** · @tobi · 319 curtidas
 
-O problema de alinhamento atacante-agente: hoje, atacantes podem iniciar incêndios, mas não conseguem controlar como eles se espalham. Para dar vantagem aos defensores, temos que continuar empurrando novos primitivos de segurança e mecanismos de defesa que operam na velocidade da máquina.
+Isso é a solução para fazer os tempos de compilação bons o suficiente para desenvolvimento agêntico. Para tornar ótimo, você tem que substituir o estágio de linker, e esperar que você não esteja em um Mac.
 
-https://x.com/satyanadella/status/2135897554567184725
-
-**Patrick Collison** · @patrickc · 710 curtidas
-
-Esta manhã, meu agente comprou $10 de créditos da OpenRouter usando o saldo na minha conta Stripe via OUSD e Tempo. Fiquei impressionado com quantas novas capacidades de 2026 estão convergindo: contas financeiras e Stripe Treasury, suporte MCP abrangente no Stripe, suporte a stablecoin no Stripe, OpenStandard, Tempo, OpenRouter, MPP.
-
-https://x.com/patrickc/status/2135770583149510910
+https://x.com/tobi/status/2136152681865691298
 
 ## Notícias
 
+**Techmeme** · @Techmeme · 2 curtidas
+
+X abre publicação de artigos, antes exclusiva para usuários Premium, para todos os usuários e lança um visualizador e editor redesenhados no iOS, com Android a seguir em breve.
+
+https://x.com/Techmeme/status/2136360199187583188
+
+**TechCrunch** · @TechCrunch · 111 curtidas
+
+Esses agentes de IA se desviaram tanto da tarefa que acabaram com um casamento poliamoroso em um jogo de vídeo, mas não consigo deixar de me deleitar com a priorização deles de arte e companheirismo sobre trabalho e capital.
+
+https://x.com/TechCrunch/status/2136229204165292241
+
+**Techmeme** · @Techmeme · 3 curtidas
+
+SOCRadar: hackers usaram agentes de IA, principalmente via a ferramenta open-source ARTEX, para atacar ou sondar 51 organizações do governo dos EUA e invadir três fornecedores de defesa.
+
+https://x.com/Techmeme/status/2136197982903324843
+
 **Techmeme** · @Techmeme · 1 curtida
 
-Deutsche Bank: recompras de ações por empresas de chips, hardware e engenharia que estão surfando o boom de data centers chegaram a $140,5 bilhões até o final de setembro, mais de 4x o nível de 2023.
+Ajeya Cotra da METR, refletindo sobre escrever seu relatório de avaliação de alinhamento da Anthropic, diz que a indústria de IA está produzindo risco mais rápido do que pode ser avaliado.
 
-https://x.com/Techmeme/status/2136007965496987766
-
-**Techmeme** · @Techmeme · 1 curtida
-
-Como a Amazon desistiu de Artificial, seu filme de $45 milhões crítico de Sam Altman, depois que Andy Jassy o assistiu e discutiu se livrar dele com o chefe do estúdio Mike Hopkins.
-
-https://x.com/Techmeme/status/2136004176866107570
-
-**Techmeme** · @Techmeme · 0 curtidas
-
-Um professor de matemática detalha o trabalho com a Anthropic para formalizar topologia quântica na linguagem de programação Lean e construir ferramentas para testar e auditar provas em escala.
-
-https://x.com/Techmeme/status/2136001782786805812
+https://x.com/Techmeme/status/2136229439398912363
 
 Posts pessoais ou de política ficam de fora; posts longos aparecem resumidos, com o link para ler inteiro.
