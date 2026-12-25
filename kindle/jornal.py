@@ -2,7 +2,8 @@
 """Notícias Tech do X — edição para Kindle.
 
 Lê a edição em Markdown (latest.md ou AAAA-MM-DD.md), diagrama como jornal
-e gera um PDF no tamanho da tela do Kindle (proporção 3:4).
+e gera um PDF no tamanho da tela do Kindle (proporção 3:4), com capa e
+páginas internas diagramadas no estilo da primeira página de O Globo.
 
 Uso:
     python kindle/jornal.py                 # usa latest.md, grava em kindle/out/
@@ -14,7 +15,7 @@ import sys
 from datetime import date
 from pathlib import Path
 
-from weasyprint import HTML
+from pypdf import PdfReader, PdfWriter
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import editor  # noqa: E402
@@ -165,107 +166,179 @@ def e(t: str) -> str:
     return html.escape(t, quote=True)
 
 
-def capitular(t: str) -> str:
-    return f'<span class="cap">{e(t[:1])}</span>{e(t[1:])}' if t else ""
-
-
-def chamada_vice(sec, p, curta=False) -> str:
-    """Chamada de "Também hoje"; a curta leva só o chapéu e a manchete."""
-    if not p:
-        return ""
-    tit, _ = titulo_corpo(p, limite=110)
-    teto = 90 if curta else 120
-    if len(tit) > teto:
-        tit = tit[:teto - 5].rsplit(" ", 1)[0] + "…"
-    assina = ("" if curta else
-              f'<p class="assina">{e(p["autor"])} · @{e(p["handle"])} · {e(p["curtidas"])}</p>')
-    return f"""
-      <div class="vice{' curta' if curta else ''}">
-        <p class="chapeu">Também hoje · {e(sec)}</p>
-        <h3>{e(tit)}</h3>
-        {assina}
-      </div>"""
-
-
 def link_curto(url: str) -> str:
     return re.sub(r"^https?://(www\.)?", "", url).split("/status/")[0]
 
 
-def bloco_post(p, classe="post"):
+def corta(t: str, n: int) -> str:
+    t = limpa(t)
+    if len(t) <= n:
+        return t
+    return t[:n].rsplit(" ", 1)[0].rstrip(",;:—-") + "…"
+
+
+PAGINAS: dict = {}  # id do post -> página onde ele começa (preenchido na 1ª passada)
+
+
+def pagina(p) -> str:
+    """Chamada "PÁGINA n" para a página interna onde está o texto completo."""
+    return f'<span class="pg">PÁGINA {PAGINAS.get(p["id"], 0)}</span>'
+
+
+def paragrafos(texto: str) -> str:
+    """Posts longos viram parágrafos de ~380 caracteres; curtos, um só."""
+    frases = re.split(r"(?<=[.!?])\s+(?=[A-ZÀ-Ú\"“(])", limpa(texto))
+    grupos, atual = [], ""
+    for f in frases:
+        atual = (atual + " " + f).strip()
+        if len(atual) > 380:
+            grupos.append(atual)
+            atual = ""
+    if atual:
+        grupos.append(atual)
+    return "".join(f"<p>{e(g)}</p>" for g in grupos)
+
+
+def artigo(p) -> str:
     tit, corpo = titulo_corpo(p)
-    corpo_html = f'<p class="corpo">{e(corpo)}</p>' if corpo else ""
-    link = (f'<a class="link" href="{e(p["link"])}">{e(link_curto(p["link"]))} ›</a>'
+    fina = f'<p class="fina">{e(p["linha_fina"])}</p>' if p.get("linha_fina") else ""
+    link = (f'<a class="src" href="{e(p["link"])}">{e(link_curto(p["link"]))} ›</a>'
             if p["link"] else "")
     return f"""
-    <article class="{classe}">
+    <article class="art{' curto' if len(p['texto']) < 250 else ''}">
+      <p class="kick"><span class="mk">§{p['id']}§</span>{e(p["autor"])}</p>
       <h3>{e(tit)}</h3>
-      <p class="assina">{e(p["autor"])} · @{e(p["handle"])} · {e(p["curtidas"])}</p>
-      {corpo_html}
-      {link}
+      <p class="by">@{e(p["handle"])} · {e(p["curtidas"])}</p>
+      {fina}{paragrafos(corpo) if corpo else ""}{link}
     </article>"""
 
 
 # ---------------------------------------------------------------- página
-# Capa: primeiro aperta até caber numa página (NIVEIS), depois devolve
-# conteúdo aos poucos (DEGRAUS) enquanto continuar cabendo.
-# teto = tamanho máx. do texto principal; cheias/curtas = chamadas de
-# "Também hoje" com e sem assinatura; rank = itens de "Mais curtidos".
-NIVEIS = [(360, 2), (360, 1), (220, 1), (220, 0), (120, 0)]
-DEGRAUS = [("cheias", 1, 4), ("curtas", 1, 3), ("teto", 40, 640), ("rank", 1, 8)]
+# Capa: começa cheia e vai tirando conteúdo (NIVEIS) até caber numa página.
+# chamadas = notas da faixa do topo; notas = notas em colunas abaixo da
+# manchete; resumo = tamanho do texto de cada nota; rank = itens de "Mais curtidos".
+NIVEIS = [
+    {"chamadas": 3, "notas": 3, "resumo": 110, "rank": 5, "destaque": True},
+    {"chamadas": 3, "notas": 3, "resumo": 90, "rank": 4, "destaque": True},
+    {"chamadas": 3, "notas": 3, "resumo": 70, "rank": 3, "destaque": True},
+    {"chamadas": 3, "notas": 2, "resumo": 70, "rank": 3, "destaque": True},
+    {"chamadas": 2, "notas": 2, "resumo": 60, "rank": 3, "destaque": False},
+]
 
 
 def config_inicial(nivel: int) -> dict:
-    teto, cheias = NIVEIS[nivel]
-    return {"teto": teto, "cheias": cheias, "curtas": 0, "rank": 5}
+    return dict(NIVEIS[nivel])
 
 
-def montar_html(arquivo: Path, cfg: dict | None = None, so_capa: bool = False) -> tuple[str, date]:
+def montar_html(arquivo: Path, cfg: dict | None = None, parte: str = "capa") -> tuple[str, date]:
+    """Monta o HTML de uma parte do jornal: "capa" ou "miolo" (páginas internas).
+
+    O miolo começa com uma página em branco, que sai na montagem final: assim a
+    numeração e o cabeçalho do Chromium já começam certos na página 2."""
     cfg = cfg or config_inicial(0)
     titulo, intro, secoes, rodape = carregar(arquivo)
     d = data_da_edicao(titulo, arquivo)
     num = numero_da_edicao(d)
     data_ext = f"{DIAS[d.weekday()]}, {d.day} de {MESES[d.month - 1]} de {d.year}"
+    data_curta = f"{DIAS[d.weekday()]} {d.strftime('%d.%m.%Y')}"
 
     todos = [(s["nome"], p) for s in secoes for p in s["posts"]]
     if not todos:
         raise SystemExit("Nenhum post encontrado na edição.")
-    sec_lider, lider = max(todos, key=lambda x: x[1]["peso"])
-    tit_lider, corpo_lider = titulo_corpo(lider, limite=170)
-    lider_inteiro = True
-    longa = len(tit_lider) > 100
-    teto = cfg["teto"]
-    if len(corpo_lider) > teto:
-        corpo_lider = corpo_lider[:teto - 20].rsplit(" ", 1)[0].rstrip(",;:") + "… (continua na pág. 2)"
-        lider_inteiro = False
+    for i, (_, p) in enumerate(todos):
+        p["id"] = f"n{i + 1}"
+    total = len(todos)
     ordem = sorted(todos, key=lambda x: -x[1]["peso"])
-    chamadas = ordem[1:1 + cfg["cheias"]]
-    curtas = ordem[1 + cfg["cheias"]:1 + cfg["cheias"] + cfg["curtas"]]
+    usados: list = []
 
-    # coluna lateral da capa
-    na_capa = [lider] + [p for _, p in chamadas + curtas]
-    ranking = sorted((p for _, p in todos if all(p is not q for q in na_capa)),
-                     key=lambda p: -p["peso"])[:cfg["rank"]]
+    def proximos(n, filtro=lambda p: True):
+        sel = [x for x in ordem if all(x[1] is not u for u in usados) and filtro(x[1])][:n]
+        usados.extend(p for _, p in sel)
+        return sel
+
+    # manchete: o post mais curtido
+    (sec_lider, lider), = proximos(1)
+    tit_lider, _ = titulo_corpo(lider, limite=150)
+    fina_lider = lider.get("linha_fina") or corta(titulo_corpo(lider)[1] or lider["texto"], 150)
+    # bloco escuro (no lugar da foto): frase de um post com texto longo
+    destaque = proximos(1, lambda p: len(p["texto"]) >= 200) if cfg["destaque"] else []
+    # rodapé da capa: o post mais longo que sobrou
+    restantes = [x for x in todos if all(x[1] is not u for u in usados)]
+    rodape_capa = max(restantes, key=lambda x: len(x[1]["texto"])) if restantes else None
+    if rodape_capa:
+        usados.append(rodape_capa[1])
+    chamadas = proximos(cfg["chamadas"])
+    notas = proximos(cfg["notas"])
+    ranking = proximos(cfg["rank"])
+
+    def chamada(sec, p):
+        tit, _ = titulo_corpo(p, limite=90)
+        return (f'<div class="teaser"><p class="tk">{e(sec)}:</p>'
+                f'<p class="tt">{e(corta(tit, 75))}</p>{pagina(p)}</div>')
+
+    def nota(sec, p):
+        tit, corpo = titulo_corpo(p, limite=90)
+        return (f'<div class="brief"><p class="kick">{e(sec)}</p><h3>{e(corta(tit, 80))}</h3>'
+                f'<p>{e(corta(corpo or p["texto"], cfg["resumo"]))}</p>{pagina(p)}</div>')
+
+    bloco = ""
+    if destaque:
+        sec_d, pd = destaque[0]
+        frase, _ = manchete_e_corpo(pd["texto"], limite=130)
+        bloco = (f'<div class="photo"><p class="q">“{e(corta(frase, 140))}”</p>'
+                 f'<p class="qa">{e(pd["autor"].upper())} · {e(sec_d)} '
+                 f'{pagina(pd)}</p></div>')
     lista_rank = "".join(
         f'<li><b>{e(p["autor"])}</b><span>{e(p["curtidas"].replace(" curtidas", ""))}</span></li>'
-        for p in ranking)
+        for _, p in ranking)
     indice = "".join(
-        f'<li>{e(s["nome"])}<span>{len(s["posts"])}</span></li>'
-        for s in secoes if s["posts"])
-    total = len(todos)
+        f'<li>{e(s["nome"])}<span>{len(s["posts"])}</span></li>' for s in secoes if s["posts"])
 
-    # miolo
+    feature = ""
+    if rodape_capa:
+        sec_f, pf = rodape_capa
+        tit_f, corpo_f = titulo_corpo(pf, limite=90)
+        palavras = corta(tit_f, 70).upper().split()
+        meio = max(1, len(palavras) // 2)
+        feature = f"""
+  <div class="feature">
+    <p class="fk">{e(sec_f)} · {e(pf["autor"])}</p>
+    <p class="fh"><span>{e(" ".join(palavras[:meio]))}</span> {e(" ".join(palavras[meio:]))}</p>
+    <p class="ft">{e(corta(pf.get("linha_fina") or corpo_f or pf["texto"], 150))} {pagina(pf)}</p>
+  </div>"""
+
+    capa = f"""
+<section class="capa">
+  <div class="topstrip">{"".join(chamada(s, p) for s, p in chamadas)}</div>
+  <header class="mast">
+    <h1 class="logo">{e(NOME.upper())}</h1>
+    <p class="dateline"><b>{e(data_ext)}</b> · Edição nº {num} · {total} notas · Os perfis que eu sigo, nas últimas 24 horas</p>
+  </header>
+  <div class="leadrow{'' if bloco else ' sem-foto'}">
+    {bloco}
+    <aside class="side">
+      <p class="sidek">Mais curtidos</p>
+      <ol class="rank">{lista_rank}</ol>
+    </aside>
+  </div>
+  <p class="kick big">{e(sec_lider)} · {e(lider["autor"])}</p>
+  <h2 class="manchete">{e(tit_lider)}</h2>
+  <p class="linhafina">{e(fina_lider)} {pagina(lider)}</p>
+  <div class="briefs n{len(notas)}">
+    <div class="rail"><p class="railh">Nesta edição</p><ul>{indice}</ul></div>
+    {"".join(nota(s, p) for s, p in notas)}
+  </div>
+  {feature}
+</section>"""
+
     miolo = []
     for s in secoes:
-        posts = [p for p in s["posts"]
-                 if p is not lider or not lider_inteiro]
-        if not posts:
+        if not s["posts"]:
             continue
-        posts.sort(key=lambda p: -p["peso"])
-        miolo.append(f'<h2 class="secao">{e(s["nome"])}</h2>')
-        miolo.extend(bloco_post(p) for p in posts)
-
-    link_lider = (f'<a class="link" href="{e(lider["link"])}">'
-                  f'{e(link_curto(lider["link"]))} ›</a>' if lider["link"] else "")
+        miolo.append(f'<div class="ih"><span class="ihl">{e(NOME.upper())}</span>'
+                     f'<span class="ihd">{e(data_curta)}</span></div>'
+                     f'<h2 class="sec">{e(s["nome"])}</h2><div class="cols">'
+                     + "".join(artigo(p) for p in s["posts"]) + "</div>")
 
     css = (AQUI / "jornal.css").read_text(encoding="utf-8")
     doc = f"""<!DOCTYPE html>
@@ -274,78 +347,100 @@ def montar_html(arquivo: Path, cfg: dict | None = None, so_capa: bool = False) -
 <meta name="author" content="{e(NOME)}">
 <style>{css}</style></head>
 <body>
-<section class="capa">
-  <header class="cabeca">
-    <div class="topo"><span>Edição matinal</span><span>Vol. I · Nº {num}</span></div>
-    <h1>{e(NOME)}</h1>
-    <div class="data"><span>{e(data_ext)}</span><span>{total} notas · 24 h</span></div>
-  </header>
-
-  <div class="manchete{' longa' if longa else ''}">
-    <p class="chapeu">{e(sec_lider)}</p>
-    <h2>{e(tit_lider)}</h2>
-    {f'<p class="linha-fina">{e(lider["linha_fina"])}</p>' if lider.get("linha_fina") else ""}
-  </div>
-
-  <div class="capa-grade">
-    <div class="principal">
-      <p class="assina">{e(lider["autor"])} · @{e(lider["handle"])} · {e(lider["curtidas"])}</p>
-      <p class="corpo">{e(corpo_lider or lider["texto"])}</p>
-      {link_lider}
-      {"".join(chamada_vice(sec, p) for sec, p in chamadas)}
-      {"".join(chamada_vice(sec, p, curta=True) for sec, p in curtas)}
-    </div>
-    <aside class="lateral">
-      <h4>Mais curtidos</h4>
-      <ol class="rank">{lista_rank}</ol>
-      <h4>Nesta edição</h4>
-      <ul class="indice">{indice}</ul>
-    </aside>
-  </div>
-</section>
-
-<section class="miolo" style="{'display:none' if so_capa else ''}">
+{capa if parte == "capa" else '<div class="branca"></div>'}
+<section class="miolo" style="{'display:none' if parte == "capa" else ''}">
   {''.join(miolo)}
-  <p class="fim">■</p>
   <p class="nota">{e(intro)} {e(rodape)}</p>
 </section>
 </body></html>"""
     return doc, d
 
 
+# ---------------------------------------------------------------- PDF (Chromium)
+RODAPE = """<div style="width:100%;margin:0 .18in .1in;text-align:right;font:800 6pt sans-serif">
+<span class="pageNumber"></span></div>"""
+
+
+MARGEM_MIOLO = {"top": "0.16in", "bottom": "0.32in", "left": "0.18in", "right": "0.18in"}
+
+
+class Grafica:
+    """Gera PDFs com o Chromium (Playwright), que quebra bem colunas entre páginas."""
+
+    def __enter__(self):
+        from playwright.sync_api import sync_playwright
+        self._pw = sync_playwright().start()
+        self._b = self._pw.chromium.launch()
+        self._page = self._b.new_page()
+        return self
+
+    def __exit__(self, *a):
+        self._b.close()
+        self._pw.stop()
+
+    def pdf(self, doc: str, destino: Path, data_curta: str | None = None) -> int:
+        """Sem data_curta: capa (margem zero). Com: miolo (margens e número da página)."""
+        tmp = AQUI / "_render.html"
+        tmp.write_text(doc, encoding="utf-8")
+        self._page.goto(tmp.as_uri(), wait_until="load")
+        self._page.evaluate("document.fonts.ready")
+        opcoes = dict(path=str(destino), width="4.5in", height="6in", print_background=True)
+        if data_curta is None:
+            opcoes["margin"] = {"top": "0", "bottom": "0", "left": "0", "right": "0"}
+        else:
+            opcoes.update(margin=MARGEM_MIOLO, display_header_footer=True,
+                          header_template="<span></span>", footer_template=RODAPE)
+        self._page.pdf(**opcoes)
+        tmp.unlink()
+        return len(PdfReader(destino).pages)
+
+
+def localizar_posts(pdf: Path) -> dict:
+    """Acha em que página cada post começa, pelas marcas §nX§ invisíveis."""
+    achados = {}
+    for n, pg in enumerate(PdfReader(pdf).pages, start=1):
+        for m in re.finditer(r"§\s*n\s*(\d+)\s*§", pg.extract_text() or "", re.I):
+            achados.setdefault(f"n{m[1]}", n)
+    return achados
+
+
+def juntar(capa: Path, miolo: Path, destino: Path, titulo: str) -> None:
+    w = PdfWriter()
+    w.append(str(capa))
+    w.append(str(miolo), pages=(1, len(PdfReader(miolo).pages)))  # sem a página em branco
+    w.add_metadata({"/Title": titulo, "/Author": NOME})
+    with open(destino, "wb") as f:
+        w.write(f)
+
+
 def main():
     arq = Path(sys.argv[1]) if len(sys.argv) > 1 else RAIZ / "latest.md"
     if not arq.is_absolute():
         arq = (RAIZ / arq) if (RAIZ / arq).exists() else arq.resolve()
-    def cabe(cfg):
-        capa, _ = montar_html(arq, cfg, so_capa=True)
-        return capa, len(HTML(string=capa, base_url=str(AQUI)).render().pages) == 1
-
-    # 1) aperta a capa até ela caber numa página só
-    for nivel in range(len(NIVEIS)):
-        cfg = config_inicial(nivel)
-        atual, ok = cabe(cfg)
-        if ok:
-            break
-    # 2) preenche o espaço que sobrou, um degrau de cada vez
-    melhorou = ok
-    while melhorou:
-        melhorou = False
-        for chave, passo, maximo in DEGRAUS:
-            if cfg[chave] + passo > maximo:
-                continue
-            teste = dict(cfg, **{chave: cfg[chave] + passo})
-            capa, ok = cabe(teste)
-            if ok and capa != atual:
-                cfg, atual, melhorou = teste, capa, True
-                break
-    print(f"[capa] {cfg}", file=sys.stderr)
-    doc, d = montar_html(arq, cfg)
     saida = AQUI / "out"
     saida.mkdir(exist_ok=True)
+    capa_pdf, miolo_pdf = saida / "_capa.pdf", saida / "_miolo.pdf"
+
+    with Grafica() as g:
+        # 1) a capa precisa caber numa página: tira conteúdo, nível a nível, até caber
+        for nivel in range(len(NIVEIS)):
+            cfg = config_inicial(nivel)
+            capa, d = montar_html(arq, cfg, "capa")
+            if g.pdf(capa, capa_pdf) == 1:
+                break
+        print(f"[capa] {cfg}", file=sys.stderr)
+        data_curta = f"{DIAS[d.weekday()]} {d.strftime('%d.%m.%Y')}"
+        # 2) o miolo diz em que página cada post começa; 3) a capa sai com esses números
+        miolo, _ = montar_html(arq, cfg, "miolo")
+        g.pdf(miolo, miolo_pdf, data_curta)
+        PAGINAS.update(localizar_posts(miolo_pdf))
+        capa, _ = montar_html(arq, cfg, "capa")
+        g.pdf(capa, capa_pdf)
     nome = f"Noticias-Tech-do-X-{d.isoformat()}"
-    (saida / f"{nome}.html").write_text(doc, encoding="utf-8")
-    HTML(string=doc, base_url=str(AQUI)).write_pdf(saida / f"{nome}.pdf")
+    (saida / f"{nome}.html").write_text(capa + miolo, encoding="utf-8")
+    juntar(capa_pdf, miolo_pdf, saida / f"{nome}.pdf", f"{NOME} · {d.strftime('%d/%m/%Y')}")
+    capa_pdf.unlink()
+    miolo_pdf.unlink()
     print(saida / f"{nome}.pdf")
 
 

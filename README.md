@@ -15,3 +15,7 @@ e `.github/workflows/kindle.yml` envia o PDF para o e-mail do Kindle sempre que 
 `latest.md` é atualizado (de segunda a sexta). Secrets necessários: `GMAIL_USER`,
 `GMAIL_APP_PASSWORD` e `KINDLE_EMAIL`. Opcional: `ANTHROPIC_API_KEY`, para o Claude reescrever
 as manchetes e traduzir posts em inglês (`kindle/editor.py`); sem ela, a manchete é a primeira frase do post. Para testar à mão: aba Actions → "Edição para o Kindle" → Run workflow.
+
+O jornal é diagramado no estilo da primeira página de O Globo: a capa traz a manchete, as chamadas
+e um "PÁGINA n" indicando onde cada texto continua, e o miolo tem três colunas por tema. O PDF é
+gerado pelo Chromium (Playwright), e as fontes ficam em `kindle/fonts`.

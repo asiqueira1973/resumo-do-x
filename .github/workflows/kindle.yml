@@ -29,8 +29,8 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: |
-          sudo apt-get install -y -qq libpango-1.0-0 libpangoft2-1.0-0 > /dev/null
           pip install -q -r kindle/requirements.txt
+          python -m playwright install --with-deps chromium > /dev/null
           echo "arquivo=$(python kindle/jornal.py latest.md)" >> "$GITHUB_OUTPUT"
 
       - name: Envia para o Kindle
