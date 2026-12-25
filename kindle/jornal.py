@@ -182,7 +182,10 @@ PAGINAS: dict = {}  # id do post -> página onde ele começa (preenchido na 1ª 
 
 def pagina(p) -> str:
     """Chamada "PÁGINA n" para a página interna onde está o texto completo."""
-    return f'<span class="pg">PÁGINA {PAGINAS.get(p["id"], 0)}</span>'
+    # 1ª passada (páginas ainda desconhecidas): reserva o espaço com "PÁGINA 0",
+    # para a capa medir o mesmo tamanho que terá no fim; depois, sem página, some
+    n = PAGINAS.get(p["id"], 0 if not PAGINAS else None)
+    return f'<span class="pg">PÁGINA {n}</span>' if n is not None else ""
 
 
 def paragrafos(texto: str) -> str:
@@ -205,7 +208,7 @@ def artigo(p) -> str:
     link = (f'<a class="src" href="{e(p["link"])}">{e(link_curto(p["link"]))} ›</a>'
             if p["link"] else "")
     return f"""
-    <article class="art{' curto' if len(p['texto']) < 250 else ''}">
+    <article id="{p['id']}" class="art{' curto' if len(p['texto']) < 250 else ''}">
       <p class="kick"><span class="mk">§{p['id']}§</span>{e(p["autor"])}</p>
       <h3>{e(tit)}</h3>
       <p class="by">@{e(p["handle"])} · {e(p["curtidas"])}</p>
@@ -340,6 +343,10 @@ def montar_html(arquivo: Path, cfg: dict | None = None, parte: str = "capa") -> 
                      f'<h2 class="sec">{e(s["nome"])}</h2><div class="cols">'
                      + "".join(artigo(p) for p in s["posts"]) + "</div>")
 
+    # página em branco do miolo (sai na montagem): links para cada artigo, que viram
+    # destinos nomeados no PDF e dizem a página de cada post (localizar_posts)
+    branca = ('<div class="branca">'
+              + "".join(f'<a href="#{p["id"]}">.</a>' for _, p in todos) + "</div>")
     css = (AQUI / "jornal.css").read_text(encoding="utf-8")
     doc = f"""<!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8">
@@ -347,7 +354,7 @@ def montar_html(arquivo: Path, cfg: dict | None = None, parte: str = "capa") -> 
 <meta name="author" content="{e(NOME)}">
 <style>{css}</style></head>
 <body>
-{capa if parte == "capa" else '<div class="branca"></div>'}
+{capa if parte == "capa" else branca}
 <section class="miolo" style="{'display:none' if parte == "capa" else ''}">
   {''.join(miolo)}
   <p class="nota">{e(intro)} {e(rodape)}</p>
@@ -396,9 +403,18 @@ class Grafica:
 
 
 def localizar_posts(pdf: Path) -> dict:
-    """Acha em que página cada post começa, pelas marcas §nX§ invisíveis."""
+    """Acha em que página cada post começa.
+
+    Cada artigo do miolo tem id="nX", e a página em branco do início aponta para
+    ele com <a href="#nX">; o Chromium grava isso como destino nomeado no PDF,
+    com a página. Para o que faltar, procura as marcas §nX§ invisíveis no texto."""
+    leitor = PdfReader(pdf)
     achados = {}
-    for n, pg in enumerate(PdfReader(pdf).pages, start=1):
+    for nome, destino in leitor.named_destinations.items():
+        m = re.fullmatch(r"/?(n\d+)", str(nome))
+        if m and destino.page is not None:
+            achados[m[1]] = leitor.get_page_number(destino.page.get_object()) + 1
+    for n, pg in enumerate(leitor.pages, start=1):
         for m in re.finditer(r"§\s*n\s*(\d+)\s*§", pg.extract_text() or "", re.I):
             achados.setdefault(f"n{m[1]}", n)
     return achados
@@ -435,7 +451,12 @@ def main():
         g.pdf(miolo, miolo_pdf, data_curta)
         PAGINAS.update(localizar_posts(miolo_pdf))
         capa, _ = montar_html(arq, cfg, "capa")
-        g.pdf(capa, capa_pdf)
+        # se o número real da página deixar a capa maior que uma página, tira mais um nível
+        while g.pdf(capa, capa_pdf) > 1 and nivel + 1 < len(NIVEIS):
+            nivel += 1
+            cfg = config_inicial(nivel)
+            capa, _ = montar_html(arq, cfg, "capa")
+            print(f"[capa] reduzida para {cfg}", file=sys.stderr)
     nome = f"Noticias-Tech-do-X-{d.isoformat()}"
     (saida / f"{nome}.html").write_text(capa + miolo, encoding="utf-8")
     juntar(capa_pdf, miolo_pdf, saida / f"{nome}.pdf", f"{NOME} · {d.strftime('%d/%m/%Y')}")
