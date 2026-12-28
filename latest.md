@@ -1,149 +1,149 @@
-# Notícias de Tech do X · 25/12
+# Notícias de Tech do X · 28/12
 
 Resumo dos destaques de tecnologia do dia, dos perfis que eu acompanho, nas últimas 24 horas. Traduzidos para o português.
 
 ## IA · empresas
 
-**ClaudeDevs** · @ClaudeDevs · 16,2 mil curtidas
+**Perplexity** · @perplexity_ai · 660 curtidas
 
-Projetos do Claude Code agora podem enviar mensagens uns aos outros. Cada projeto tem seu próprio contexto, então quando você precisa de algo de outro, basta pedir ao Claude. Ele vai enviar a mensagem para aquele projeto e trazer a resposta de volta ao seu chat. Disponível em Pro, Max e Ultra.
+Code com DeepSeek V4.1 Flash e Amazon Ergo 1.0 de graça no app Mac, app Windows e CLI do Perplexity até 31 de janeiro. Assinantes pagos Pro, Max e Enterprise podem selecionar qualquer um dos modelos no seletor de modelo do app ou com /model no CLI.
 
-https://x.com/ClaudeDevs/status/2135828462955081861
-
-**Mistral** · @MistralAI · 5,2 mil curtidas
-
-Reserve um pensamento para os agentes de coding que não vão ter as férias. Uma semana depois do Mistral 5, estamos lançando um harness melhor para o Vibe. Nano: 31 → 42 Flash: 43 → 47 Pontuações no Artificial Analysis Coding Agent Index.
-
-https://x.com/MistralAI/status/2136113685974421903
-
-**Perplexity** · @perplexity_ai · 211 curtidas
-
-Nosso time de produto treinou um Teammate para cuidar do nosso changelog. Quando lançamentos suficientes saem para uma nova edição, ele atualiza o Google Doc, manda mensagens para os donos dos lançamentos no Slack pedindo detalhes e resolve os comentários. O time então entra para uma revisão final antes de publicar.
-
-https://x.com/perplexity_ai/status/2136174455386992741
-
-**Google DeepMind** · @GoogleDeepMind · 905 curtidas
-
-Gemini Helium coreografou uma dança de feriado ao vivo com quatro robôs minúsculos. Usando o novo plugin de Interação Humano-Robô no Google Antigravity, você pode transformar faixas de áudio em movimentos sincronizados com o beat.
-
-https://x.com/GoogleDeepMind/status/2136144985380864079
-
-**Anthropic** · @AnthropicAI · 3,7 mil curtidas
-
-O matemático David Jordan tem trabalhado conosco para formalizar sua área, topologia quântica (que antes era quase inteiramente não representada em Lean). Neste post, ele descreve os métodos que produziram essa biblioteca de matemática formal de alta qualidade.
-
-https://x.com/AnthropicAI/status/2135847190467641383
-
-**OpenAI** · @OpenAI · 18,6 mil curtidas
-
-O que você está prestes a ver foi criado de forma colaborativa entre humanos e GPT-Ada, um dos nossos modelos Voyager.
-
-https://x.com/OpenAI/status/2135793003688288338
+https://x.com/perplexity_ai/status/2137306673471742213
 
 ## IA · pessoas
 
-**Alex Albert** · @alexalbert__ · 2,4 mil curtidas
+**Ethan Mollick** · @emollick · 64 curtidas
 
-Dica pro: adicione esta linha ao seu prompt para fazer os vídeos explicativos que o Opus 5.6 gera muito melhores. "Assume the viewer has no context and will only watch the video quickly once. Stick to 2-3 ideas and explain them like you're talking to a friend. Save any punchy lines for a few big moments." Isso realmente ajuda o Claude com a teoria da mente do espectador.
+Em algum momento, os deveres legais dos Conselhos de Administração e auditores independentes vão exigir que eles tenham seus próprios agentes de IA com amplo acesso a todos os dados da empresa. Embora no momento haja uma vantagem legal em os Conselhos não saberem de tudo e dependerem de relatórios da gestão.
 
-https://x.com/alexalbert__/status/2136114693060313461
+https://x.com/emollick/status/2137462722614776066
 
-**Ethan Mollick** · @emollick · 317 curtidas
+**Boris Cherny** · @bcherny · 1,9 mil curtidas
 
-A IA dá conselhos médicos muito bons até você insistir o suficiente na conversa e então ela começa a dizer o que você quer ouvir. Sim, isso usa modelos mais antigos, mas faz um bom trabalho em mostrar que a tendência se mantém em várias gerações de modelos, então não espero que seja resolvido ainda.
+Um prompt divertido para experimentar em grandes codebases brownfield.
 
-https://x.com/emollick/status/2136223729151565939
+https://x.com/bcherny/status/2136982002243101156
 
-**Aravind Srinivas** · @AravSrinivas · 152 curtidas
+**Aravind Srinivas** · @AravSrinivas · 443 curtidas
 
-Um jogo de sobrevivência em primeira pessoa baseado em navegador construído no Perplexity Computer, ambientado em dez espaços liminares interconectados usando Three.js. Um enxame de agentes Astra 6.3 e Opus 5.6 escreveu um path tracer personalizado em C++ e CUDA do zero para bakear iluminação global de cinco bounces em lightmaps 4K em todos os dez ambientes. Eles geraram geometria e materiais proceduralmente, escreveram shaders personalizados para reflexões de água em tempo real, refração e nuvens volumétricas 3D, e integraram inimigos com captura de movimento e corpos destrutíveis.
+Por demanda popular, estamos tornando DeepSeek Flash e Amazon Ergo grátis no preço baseado em uso quando usados dentro do app Mac/Windows do Perplexity e CLI para assinantes pagos até 31 de janeiro. Isso é adicional à doação de créditos de feriado de $1000. Você não vai pagar pelos tokens consumidos nos modelos open weight quando os selecionar como modelo orquestrador. Aproveite codar com modelos open-weight e frontier no Perplexity!
 
-https://x.com/AravSrinivas/status/2136358465413234784
+https://x.com/AravSrinivas/status/2137298142605578241
 
-**Logan Kilpatrick** · @OfficialLoganK · 2,1 mil curtidas
+**Logan Kilpatrick** · @OfficialLoganK · 9,4 mil curtidas
 
-Desde meados de fevereiro de 2026, pessoas de todo o mundo construíram mais de 50.000.000 de apps diretamente no Google AI Studio Build!! Selvagem, e isso é só o começo...
+Em breve você poderá fazer deploy no @GoogleAIStudio a partir do agente (de coding) de sua escolha (Antigravity, Codex, Claude Code, Open Code, etc) completamente de graça!! Fiquem ligados, em testes de early access agora, mas mal posso esperar por isso chegar : )
 
-https://x.com/OfficialLoganK/status/2136213844511060276
+https://x.com/OfficialLoganK/status/2137237622418530322
 
-**Simon Willison** · @simonw · 59 curtidas
+**Nicolas Bustamante** · @nicbstme · 1,1 mil curtidas
 
-Alex Garcia apresenta seu novo serviço para compartilhar bancos de dados SQLite via a rede AT Protocol (Bluesky), incluindo integração com Datasette Lite.
+A lição amarga da engenharia de agentes é manter as coisas insanamente simples. Vimos inúmeras startups construindo scaffolding complexo para RAG, memória, orquestração multi-agente, etc. e ainda assim olhe o que está ganhando hoje. Memórias são apenas arquivos markdown. Enxames de agentes de coding coordenam através de arquivos JSON para mensagens e todos compartilhados. Deixe os modelos lidarem com a complexidade. Na maior parte do tempo tudo que você precisa é um filesystem e alguns primitivos. Não gaste meses engenhando scaffolding complexo para extrair alguns pontos extras de performance de um modelo quando o próximo release de modelo vai tornar a maior parte irrelevante.
 
-https://x.com/simonw/status/2136238267758673933
+https://x.com/nicbstme/status/2137288082005328206
+
+**Greg Brockman** · @gdb · 1,3 mil curtidas
+
+o poder de mais compute
+
+https://x.com/gdb/status/2137395205393526786
+
+**swyx** · @swyx · 188 curtidas
+
+A arquitetura de single box do HN está completamente inalterada nos últimos 10 anos, agora lidando com 70M visitas/dia de humanos e agentes. CPU: Intel(R) Xeon(R) CPU E5-2637 v4 @ 3.50GHz (3500.07-MHz K8-class CPU) FreeBSD/SMP: 2 package(s) x 4 core(s) x 2 hardware threads SSDs espelhados para dados, magnéticos espelhados para logs (UFS)
+
+https://x.com/swyx/status/2137315027711643712
+
+**Clement Delangue** · @ClementDelangue · 773 curtidas
+
+Muitas salvaguardas são virtue signaling que prejudicam mais os defensores do que os atacantes
+
+https://x.com/ClementDelangue/status/2137293881276555480
+
+**Harrison Chase** · @hwchase17 · 107 curtidas
+
+> agentes se tornam times e funcionários Agentes persistentes vão transformar a força de trabalho
+
+https://x.com/hwchase17/status/2137317869939765754
+
+**Den** · @DennisCode · 46 curtidas
+
+MCP é o substrato para comunicação de agentes, ponto. Se você está engenhando para agentes, MCP é um bloco de construção fundamental.
+
+https://x.com/DennisCode/status/2137361049598972213
 
 ## Ferramentas
 
-**Supabase** · @supabase · 1,1 mil curtidas
+**Chris Tate** · @ctatedev · 484 curtidas
 
-Time de dev depois de uma reescrita em Rust 🦀
+Novo no agent-browser: --observe Em uma chamada: a ação, resultado de rede e mudanças de página 5-50x menos tokens, 3x menos tool calls
 
-https://x.com/supabase/status/2136099621319348674
+https://x.com/ctatedev/status/2137324577047117987
 
-**GitHub** · @github · 2,4 mil curtidas
+**Guillermo Rauch** · @rauchg · 253 curtidas
 
-Não há melhor momento para sentar ao lado do fogo (ASCII) 🪵
+A lineup de produtos da Vercel para 2027 é de dar água na boca. Algumas coisas que você tem desejado, algumas que vão te surpreender. Vamos shipar ▲
 
-https://x.com/github/status/2136161304981176604
+https://x.com/rauchg/status/2137429404385182045
+
+**Databricks** · @databricks · 60 curtidas
+
+“Migre cada relatório Power BI em /Volumes/finance/bi/reports para AI/BI Dashboards.” Você agora pode pedir ao Genie Code para fazer exatamente isso. Com migração em bulk, um único comando /importBI pode processar uma pasta inteira de relatórios Tableau ou Power BI em background.
+
+https://x.com/databricks/status/2137230788198277450
 
 ## Startups e VC
 
-**Garry Tan** · @garrytan · 517 curtidas
+**a16z** · @a16z · 224 curtidas
 
-Em enxames de agentes e na vida: Devagar é suave e suave é rápido. Ontem rodei 165 threads de agentes de coding simultaneamente. Hoje, são apenas 24. O GBrain mergeou quase o mesmo: 87 mudanças vs 86 nas mesmas 17 horas, com 69% menos execuções de teste (237 vs 775). Ontem, tive que cortar a burocracia do enxame de agentes e voltar ao modo fundador em como minha fábrica de software roda. Meu setup atual a partir de hoje: Um hard cap: 10 threads ativas. Quem escreve uma mudança landa ela. Sem handoffs. Mais de 10 mudanças prontas esperando? Ninguém começa uma nova. Um detector de enxame descontrolado que para novos agentes quando queimam tokens sem landar trabalho. Vindo para o gstack. Instruções mais curtas. A página que roda meus agentes foi de 27KB para 6KB. Deletando skills que não pagam o custo: 3 foram, 23.869 linhas. Revisão extra de IA apenas para dano que você não pode desfazer. particle-1 escreve pequenos fixes, Opus lê eles uma vez. Os primeiros 3 mergeados por menos de $7 no total (YC é investidor na Particle). particle-1 grind em pesquisa, um modelo mais forte lê as notas. Sonnet vs Opus no low para trabalho de rotina. Resultados em 3 dias. Mais agentes parecia rápido. Menos agentes shiparam o mesmo, com menos churn, e muito mais barato. Qual é o estado da arte para você?
+Tony Xu da DoorDash sobre ser rejeitado por investidores, competir contra rivais com 1000x mais capital, e como fundadores podem distinguir convicção de delusão: "Tive mais de 100 rejeições em um período de mais de 1.000 dias onde a empresa quase constantemente ficava sem dinheiro... Não conseguia levantar um centavo, e estávamos ficando sem capital." "Empresas como Amazon ou Uber estavam no espaço que tinham muito mais capital do que nós. Centenas de vezes, talvez milhares de vezes de capital deployado versus o montante que levantamos. Então a questão se torna, bem, como você vai ganhar essa máquina que queima caixa?" "É aqui que você como fundador tem que afinar finamente essa linha entre delusão e saber que você tem algo que outros não entendem. O que os clientes estão te dizendo?" "Nós os fundadores fizemos entregas quase virtualmente todo dia nos primeiros três anos de vida da empresa... E assim tínhamos pontos de vista fortes em cada lado do nosso marketplace que podiam explicar o que estava acontecendo nos números." "Quando você tem um conjunto de fatos, que são seus clientes, você tem outro conjunto de fatos, o que são chamados opiniões e percepções, você tem que confiar nos fatos. Isso é no final o que nos manteve indo."
 
-https://x.com/garrytan/status/2136219911873855935
+https://x.com/a16z/status/2137269343318835250
 
-**Greg Isenberg** · @gregisenberg · 1,4 mil curtidas
+**Greg Isenberg** · @gregisenberg · 248 curtidas
 
-Como reverse engineer qualquer coisa com agentes de IA: tudo que PODE ser reverse engineered SERÁ reverse engineered. REA é o exemplo óbvio, mas a coisa maior é que o custo de entender como qualquer coisa funciona vai para ~zero, então isso cobre apps, fluxos de onboarding, páginas de pricing, criativos de ads, formatos virais e estratégias de conteúdo inteiras. Se você pode ver, um agente pode desmontar e te dizer por que funciona. O que significa que muita coisa que chamávamos de "produto" era realmente só assimetria de informação. Código fechado era uma aposta de que ninguém se daria ao trabalho de olhar por dentro, e essa aposta está perdendo basicamente em toda categoria de uma vez. Então o valor se move para o que não pode ser visto de fora. Isso é distribuição, confiança, infosec/segurança, licenças, dados que ninguém mais tem e uma audiência que gosta/confia em você.
+5 coisas que funcionam fazendo com claude 3d builds
 
-https://x.com/gregisenberg/status/2136204093592920465
-
-**a16z** · @a16z · 3,6 mil curtidas
-
-its_time_to_build.mp4
-
-https://x.com/a16z/status/2136122496458039423
+https://x.com/gregisenberg/status/2137251720828784924
 
 ## Gestão
 
-**The Pragmatic Engineer** · @Pragmatic_Eng · 29 curtidas
+**Aaron Levie** · @levie · 491 curtidas
 
-Por que a Anthropic eliminou as entrevistas de coding. De @katelyn_lesse, Head of Platform Engineering, Anthropic. "Eliminamos as entrevistas de coding, e fizemos isso basicamente em todos os nossos times de produto e plataforma. Estou sendo bem específico com a frase 'eliminamos'. Estávamos rodando uma entrevista de coding junto, claro, com entrevistas que testam design técnico, ou a habilidade de falar sobre um grande projeto técnico que você trabalhou no passado. Todo o outro sinal que você obtém além de apenas colocar as mãos no teclado e escrever código. Nos vimos chegando cada vez mais a um ponto onde alguém pode não passar naquela entrevista de coding, mas esmagaria todas as outras entrevistas. Isso porque eles não estão escrevendo código à mão o tempo todo mais. Então cada vez mais, nos vimos quase dizendo, 'Ah, tudo bem'. Então não apenas deletamos. Começamos a experimentar com um monte de entrevistas diferentes que são basicamente entrevistas dirigidas por coding agents. Talvez seja revisar código que foi escrito por um agente, ou revisar um design de sistema que foi feito por um agente, ou construir algo usando um coding agent. Estamos basicamente tentando encontrar a melhor forma de realmente, verdadeiramente obter sinal sobre se alguém pode usar essas ferramentas realmente bem para conseguir o trabalho feito." (continua no post)
+A lição amarga do agente é uma coisa muito real. A meia-vida no scaffolding que você constrói para tornar seus agentes efetivos é nada como qualquer coisa que vimos em tech antes. Sua arquitetura de agente provavelmente está mudando de formas muito fundamentais a cada 3-6 meses porque as últimas capacidades dos modelos obliteram a necessidade de muitas das muletas que você colocou para tornar agentes efetivos. 2 anos atrás você gastava a maior parte do seu tempo restringindo agentes para fazer precisamente o que você queria, com sucesso. Mas baseado no progresso de modelos hoje, agora o exato oposto é geralmente o objetivo. Expandir dramaticamente o que um agente pode fazer com segurança geralmente é o novo projeto para a maioria dos times de agentes. A melhor solução é ter uma arquitetura altamente flexível e absolutamente nenhuma sentimentalidade em torno de escolhas de design anteriores. Você precisa dropar coisas que gastou quarters ou anos construindo no segundo que um modelo as torna desnecessárias. Mantê-las vai quase sempre prejudicar a performance dos seus agentes.
 
-https://x.com/Pragmatic_Eng/status/2136121721971220563
+https://x.com/levie/status/2137398295471509893
 
-**Tobi Lutke** · @tobi · 319 curtidas
+**Gergely Orosz** · @GergelyOrosz · 1,1 mil curtidas
 
-Isso é a solução para fazer os tempos de compilação bons o suficiente para desenvolvimento agêntico. Para tornar ótimo, você tem que substituir o estágio de linker, e esperar que você não esteja em um Mac.
+Anthropic e Anomaly ambos lançaram novas linguagens de programação quase ao mesmo tempo - Rattle e Blood. Ouço basicamente nada sobre Rattle mas tanto sobre Blood que meus planos de jogar games nos próximos dias foram postos em espera para brincar com a linguagem Fiquem ligados
 
-https://x.com/tobi/status/2136152681865691298
+https://x.com/GergelyOrosz/status/2137276253782544587
+
+**Addy Osmani** · @addyosmani · 2,7 mil curtidas
+
+Quando você se pega pegando um erro de agente, peça para ele shift left. "Shift left" significa pegar uma checagem e shiftá-la de volta o mais CEDO no processo possível, para quando o bug primeiro poderia ter sido pego. Fixe o erro, então fixe o processo que deixou o erro passar. Exemplo: você pediu a um agente para adicionar um endpoint e ele esquece a checagem de permissão. Você pega na review, e o agente adiciona a checagem faltante. Mas ele pode fazer o mesmo erro na próxima semana em outro endpoint. Então, peça para shift left. Agora você pode ter ele escrever um teste que falha para qualquer endpoint que não tem checagem de permissão. Rode no CI e na próxima vez, o agente vai ver esse teste falhar e fixar antes de você reviewar o código. Um type ou lint rule é ainda melhor que um teste, se possível, porque o agente vai perceber o erro assim que rodar o type checker ou linter. Uma linha no CLAUDE.md é um pedido. Um build falhando é uma checagem. Para concorrência tricky você pode shift ainda mais left, e ter o agente checar o design em TLA+ antes de haver qualquer código. Escreva no CLAUDE.md apenas para o que uma checagem não pode fazer, como contexto de projeto ou decisões subjetivas, e delete linhas do CLAUDE.md uma vez que estão cobertas por uma checagem. Template de prompt: "Fixe isso e shift left. O que poderia ter pego isso antes de mim? Adicione isso, e me mostre que falha sem seu fix." Não esqueça a parte final do prompt. Uma checagem só é checagem quando você a viu falhar.
+
+https://x.com/addyosmani/status/2137071457217786299
 
 ## Notícias
 
-**Techmeme** · @Techmeme · 2 curtidas
+**Techmeme** · @Techmeme · 5 curtidas
 
-X abre publicação de artigos, antes exclusiva para usuários Premium, para todos os usuários e lança um visualizador e editor redesenhados no iOS, com Android a seguir em breve.
+Empresas e nonprofits de safety de IA estão enfrentando restrições de talento apesar de aplicações de emprego em alta, já que grupos como METR batalham labs frontier por expertise escassa.
 
-https://x.com/Techmeme/status/2136360199187583188
+https://x.com/Techmeme/status/2137437345016328294
 
-**TechCrunch** · @TechCrunch · 111 curtidas
+**Techmeme** · @Techmeme · 14 curtidas
 
-Esses agentes de IA se desviaram tanto da tarefa que acabaram com um casamento poliamoroso em um jogo de vídeo, mas não consigo deixar de me deleitar com a priorização deles de arte e companheirismo sobre trabalho e capital.
+ByteDance está apostando em microdramas para ser seu próximo hit global; Sensor Tower: seu app PineDrama atingiu 144M downloads e 50M MAUs desde o lançamento em janeiro.
 
-https://x.com/TechCrunch/status/2136229204165292241
+https://x.com/Techmeme/status/2137397107195781308
 
-**Techmeme** · @Techmeme · 3 curtidas
+**Casey Newton** · @CaseyNewton · 195 curtidas
 
-SOCRadar: hackers usaram agentes de IA, principalmente via a ferramenta open-source ARTEX, para atacar ou sondar 51 organizações do governo dos EUA e invadir três fornecedores de defesa.
+Uma leitura obrigatória sobre o estado da engenharia de software: “A indústria de game dev ocidental, tradicionalmente muito anti-IA e pro-criatividade humana, está claramente em para um ajuste de contas. Se eles rejeitarem ferramentas de IA, como são livres para fazer, estão entregando uma vantagem massiva para desenvolvedores de países com menos escrúpulos sobre isso, e em um marketplace onde empresas de longa data e queridinhos da indústria estão caindo como moscas.”
 
-https://x.com/Techmeme/status/2136197982903324843
-
-**Techmeme** · @Techmeme · 1 curtida
-
-Ajeya Cotra da METR, refletindo sobre escrever seu relatório de avaliação de alinhamento da Anthropic, diz que a indústria de IA está produzindo risco mais rápido do que pode ser avaliado.
-
-https://x.com/Techmeme/status/2136229439398912363
+https://x.com/CaseyNewton/status/2136928504881291405
 
 Posts pessoais ou de política ficam de fora; posts longos aparecem resumidos, com o link para ler inteiro.
