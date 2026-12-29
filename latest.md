@@ -1,149 +1,187 @@
-# Notícias de Tech do X · 28/12
+# Notícias de Tech do X · 29/12
 
 Resumo dos destaques de tecnologia do dia, dos perfis que eu acompanho, nas últimas 24 horas. Traduzidos para o português.
 
 ## IA · empresas
 
-**Perplexity** · @perplexity_ai · 660 curtidas
+**Perplexity** · @perplexity_ai · 323 curtidas
 
-Code com DeepSeek V4.1 Flash e Amazon Ergo 1.0 de graça no app Mac, app Windows e CLI do Perplexity até 31 de janeiro. Assinantes pagos Pro, Max e Enterprise podem selecionar qualquer um dos modelos no seletor de modelo do app ou com /model no CLI.
+A Perplexity Academy hospeda vídeos gratuitos de how-to, guias escritos e exemplos para o Perplexity Computer. Configure Teammates, escreva skills, automatize trabalho recorrente e conecte ferramentas em uma única sessão. Novas lições são adicionadas regularmente.
 
-https://x.com/perplexity_ai/status/2137306673471742213
+https://x.com/perplexity_ai/status/2137616924444078101
+
+**Resend** · @resend · 26 curtidas
+
+O que inspira as pessoas que constroem o Resend? Mantemos uma lista de lugares, pessoas, documentários, objetos e jogos que representam a qualidade que queremos trazer para o nosso trabalho. Aqui está.
+
+https://x.com/resend/status/2137564489684013558
 
 ## IA · pessoas
 
-**Ethan Mollick** · @emollick · 64 curtidas
+**Ethan Mollick** · @emollick · 475 curtidas
 
-Em algum momento, os deveres legais dos Conselhos de Administração e auditores independentes vão exigir que eles tenham seus próprios agentes de IA com amplo acesso a todos os dados da empresa. Embora no momento haja uma vantagem legal em os Conselhos não saberem de tudo e dependerem de relatórios da gestão.
+A Gartner publicou este Hype Cycle de IA muito estranho. Então pedi à Astra para ver se o Hype Cycle é real. Ela desenterrou 32 gráficos da Gartner (1.061 pontos!) e comparou com a cobertura do Hacker News e anúncios de emprego no Reino Unido. Pouco padrão. E em 32 Hype Cycles, não conseguiu encontrar um único ciclo completo.
 
-https://x.com/emollick/status/2137462722614776066
+https://x.com/emollick/status/2137568257704165653
 
-**Boris Cherny** · @bcherny · 1,9 mil curtidas
+**Aravind Srinivas** · @AravSrinivas · 148 curtidas
 
-Um prompt divertido para experimentar em grandes codebases brownfield.
+Mudança de tempos para nós quando temos que medir tokens em quadrilhões em vez de trilhões. Imagino em quanto tempo vai ser quintilhões.
 
-https://x.com/bcherny/status/2136982002243101156
+https://x.com/AravSrinivas/status/2137809436303622604
 
-**Aravind Srinivas** · @AravSrinivas · 443 curtidas
+**Harrison Chase** · @hwchase17 · 114 curtidas
 
-Por demanda popular, estamos tornando DeepSeek Flash e Amazon Ergo grátis no preço baseado em uso quando usados dentro do app Mac/Windows do Perplexity e CLI para assinantes pagos até 31 de janeiro. Isso é adicional à doação de créditos de feriado de $1000. Você não vai pagar pelos tokens consumidos nos modelos open weight quando os selecionar como modelo orquestrador. Aproveite codar com modelos open-weight e frontier no Perplexity!
+2027 é o ano da governança de agentes.
 
-https://x.com/AravSrinivas/status/2137298142605578241
+https://x.com/hwchase17/status/2137708657597112398
 
-**Logan Kilpatrick** · @OfficialLoganK · 9,4 mil curtidas
+**Clement Delangue** · @ClementDelangue · 837 curtidas
 
-Em breve você poderá fazer deploy no @GoogleAIStudio a partir do agente (de coding) de sua escolha (Antigravity, Codex, Claude Code, Open Code, etc) completamente de graça!! Fiquem ligados, em testes de early access agora, mas mal posso esperar por isso chegar : )
+Ótimo ver o @telegram em segundo lugar em tendência no HF. Bem feito @durov e time!
 
-https://x.com/OfficialLoganK/status/2137237622418530322
+https://x.com/ClementDelangue/status/2137645527151907287
 
-**Nicolas Bustamante** · @nicbstme · 1,1 mil curtidas
+**Aravind Srinivas** · @AravSrinivas · 277 curtidas
 
-A lição amarga da engenharia de agentes é manter as coisas insanamente simples. Vimos inúmeras startups construindo scaffolding complexo para RAG, memória, orquestração multi-agente, etc. e ainda assim olhe o que está ganhando hoje. Memórias são apenas arquivos markdown. Enxames de agentes de coding coordenam através de arquivos JSON para mensagens e todos compartilhados. Deixe os modelos lidarem com a complexidade. Na maior parte do tempo tudo que você precisa é um filesystem e alguns primitivos. Não gaste meses engenhando scaffolding complexo para extrair alguns pontos extras de performance de um modelo quando o próximo release de modelo vai tornar a maior parte irrelevante.
+Cruzou 3T de tokens agora (entre app Mac, app Windows e CLI) em 10 dias do lançamento. Codar com Perplexity é simples; fácil de trocar entre modelos, configurar múltiplas máquinas de runtime e usar modelos open-weight tudo em um harness.
 
-https://x.com/nicbstme/status/2137288082005328206
-
-**Greg Brockman** · @gdb · 1,3 mil curtidas
-
-o poder de mais compute
-
-https://x.com/gdb/status/2137395205393526786
-
-**swyx** · @swyx · 188 curtidas
-
-A arquitetura de single box do HN está completamente inalterada nos últimos 10 anos, agora lidando com 70M visitas/dia de humanos e agentes. CPU: Intel(R) Xeon(R) CPU E5-2637 v4 @ 3.50GHz (3500.07-MHz K8-class CPU) FreeBSD/SMP: 2 package(s) x 4 core(s) x 2 hardware threads SSDs espelhados para dados, magnéticos espelhados para logs (UFS)
-
-https://x.com/swyx/status/2137315027711643712
-
-**Clement Delangue** · @ClementDelangue · 773 curtidas
-
-Muitas salvaguardas são virtue signaling que prejudicam mais os defensores do que os atacantes
-
-https://x.com/ClementDelangue/status/2137293881276555480
-
-**Harrison Chase** · @hwchase17 · 107 curtidas
-
-> agentes se tornam times e funcionários Agentes persistentes vão transformar a força de trabalho
-
-https://x.com/hwchase17/status/2137317869939765754
-
-**Den** · @DennisCode · 46 curtidas
-
-MCP é o substrato para comunicação de agentes, ponto. Se você está engenhando para agentes, MCP é um bloco de construção fundamental.
-
-https://x.com/DennisCode/status/2137361049598972213
+https://x.com/AravSrinivas/status/2137596350699278678
 
 ## Ferramentas
 
-**Chris Tate** · @ctatedev · 484 curtidas
+**n8n.io** · @n8n_io · 1 curtida
 
-Novo no agent-browser: --observe Em uma chamada: a ação, resultado de rede e mudanças de página 5-50x menos tokens, 3x menos tool calls
+Prompts são editados e registros são atualizados, então o workflow de hoje não consegue explicar a decisão do agente de IA do mês passado. Execuções salvas, tags de decisão, traces e histórico de versões podem. 5 exercícios com templates no último post do Production AI Playbook de Elvis Saravia.
 
-https://x.com/ctatedev/status/2137324577047117987
+https://x.com/n8n_io/status/2137836055650836811
 
-**Guillermo Rauch** · @rauchg · 253 curtidas
+**bolt.new** · @boltdotnew · 24 curtidas
 
-A lineup de produtos da Vercel para 2027 é de dar água na boca. Algumas coisas que você tem desejado, algumas que vão te surpreender. Vamos shipar ▲
+Deve usar o agente Standard ou Max do Bolt? A resposta depende. Planejando um novo projeto: Max. Construindo a partir de um plano claro: Standard. Edições rápidas como cor de botão: Standard. Sign-in, database, tracker drag-and-drop: Max. Quando trocar, mostrado em um build real.
 
-https://x.com/rauchg/status/2137429404385182045
+https://x.com/boltdotnew/status/2137651372480717073
 
-**Databricks** · @databricks · 60 curtidas
+**Supabase** · @supabase · 189 curtidas
 
-“Migre cada relatório Power BI em /Volumes/finance/bi/reports para AI/BI Dashboards.” Você agora pode pedir ao Genie Code para fazer exatamente isso. Com migração em bulk, um único comando /importBI pode processar uma pasta inteira de relatórios Tableau ou Power BI em background.
+Voltando ao trabalho depois das férias é assim.
 
-https://x.com/databricks/status/2137230788198277450
+https://x.com/supabase/status/2137549172630831110
+
+**Vercel Developers** · @vercel_dev · 285 curtidas
+
+Auto Routing está ao vivo no AI Gateway. vercel/auto. Cada request é classificado como Light, Standard, Advanced ou Frontier, então roteado para o modelo top do tier por capacidade e preço ajustado por cache. O routing é consciente de cache e preserva warm prompt caches.
+
+https://x.com/vercel_dev/status/2137555133374374261
+
+**Notion** · @NotionHQ · 333 curtidas
+
+Escreva uma vez. Deixe todo agente ler.
+
+https://x.com/NotionHQ/status/2137751048836252108
+
+**Databricks** · @databricks · 47 curtidas
+
+O native Lakebase sink para Spark Structured Streaming está agora GA. Compute features em Real-Time Mode e escreva-os diretamente no Lakebase em um único pipeline de streaming. Uma chamada writeStream, com batching, retries e upserts built-in. Sem custom foreach writer para manter. Em um workload sintético de recomendação, sustentamos ~20K eventos/sec em 5M usuários ativos a 354 ms p99 de latência end-to-end.
+
+https://x.com/databricks/status/2137590666641244576
+
+**Cloudflare** · @Cloudflare · 115 curtidas
+
+A desagregação padrão de prefill-decode fica aquém para servir LLMs multimodais em escala. Aqui está como desagregamos o tokenizer e o vision encoder para permitir routing mais eficiente e maior throughput.
+
+https://x.com/Cloudflare/status/2137580616992334310
+
+## Produto
+
+**Lenny Rachitsky** · @lennysan · 29 curtidas
+
+1.800+ palpites até agora. Palpite mais comum: 0,8%. Cerca de 1 em 5 palpitou 5% ou mais. Resposta real: 0,2%.
+
+https://x.com/lennysan/status/2137725947772358908
+
+**claire vo** · @clairevo · 75 curtidas
+
+How I AI subindo nos charts de tecnologia do Apple Podcasts.
+
+https://x.com/clairevo/status/2137716842496213238
 
 ## Startups e VC
 
-**a16z** · @a16z · 224 curtidas
+**a16z** · @a16z · 900 curtidas
 
-Tony Xu da DoorDash sobre ser rejeitado por investidores, competir contra rivais com 1000x mais capital, e como fundadores podem distinguir convicção de delusão: "Tive mais de 100 rejeições em um período de mais de 1.000 dias onde a empresa quase constantemente ficava sem dinheiro... Não conseguia levantar um centavo, e estávamos ficando sem capital." "Empresas como Amazon ou Uber estavam no espaço que tinham muito mais capital do que nós. Centenas de vezes, talvez milhares de vezes de capital deployado versus o montante que levantamos. Então a questão se torna, bem, como você vai ganhar essa máquina que queima caixa?" "É aqui que você como fundador tem que afinar finamente essa linha entre delusão e saber que você tem algo que outros não entendem. O que os clientes estão te dizendo?" "Nós os fundadores fizemos entregas quase virtualmente todo dia nos primeiros três anos de vida da empresa... E assim tínhamos pontos de vista fortes em cada lado do nosso marketplace que podiam explicar o que estava acontecendo nos números." "Quando você tem um conjunto de fatos, que são seus clientes, você tem outro conjunto de fatos, o que são chamados opiniões e percepções, você tem que confiar nos fatos. Isso é no final o que nos manteve indo."
+Sam Altman sobre como um ano sem emprego explorando seus interesses se tornou um dos movimentos de maior retorno de sua carreira: "Li muitas dezenas de textbooks. Aprendi sobre campos nos quais estava interessado. Não tinha ideia de que todos iam se juntar da forma que fizeram." "Aprendi muito sobre engenharia nuclear. IA estava começando a funcionar, então aprendi muito sobre IA. Aprendi sobre biologia sintética. Aprendi sobre investir." "Conheci pessoas que estavam trabalhando em todo tipo de coisas diferentes que foram legais o suficiente para falar comigo." "Se eu encontrasse alguém interessante e parecesse bom e precisasse de ajuda, eu só ajudaria. E eles me ensinariam coisas, ou ofereceriam a chance de investir em sua startup depois." "De tudo isso, quase tudo não deu certo. Mas as sementes foram plantadas para coisas que funcionaram de formas profundas depois."
 
-https://x.com/a16z/status/2137269343318835250
+https://x.com/a16z/status/2137663198383964610
 
-**Greg Isenberg** · @gregisenberg · 248 curtidas
+**a16z** · @a16z · 187 curtidas
 
-5 coisas que funcionam fazendo com claude 3d builds
+Elon Musk sobre as três áreas que escolheu na faculdade como chave para o futuro da humanidade, anos antes de construir empresas em todas elas: "Quando estava na faculdade, havia três áreas que eu pensava que mais afetariam o futuro da humanidade de forma positiva. Mas pensei nelas no abstrato, não do ponto de vista de que eu realmente seria capaz de me envolver nessas três áreas." "Eram a internet, energia sustentável... e a terceira é tornar a vida multiplanetária." "Eu realmente não pensava que estaria envolvido na terceira. Mas parecia para mim que é uma das coisas realmente importantes que deveriam acontecer se quisermos ter um futuro excitante e inspirador."
 
-https://x.com/gregisenberg/status/2137251720828784924
+https://x.com/a16z/status/2137646313324060891
+
+**Y Combinator** · @ycombinator · 207 curtidas
+
+Rhem Labs (F26) está construindo robôs para ajudar famílias a cuidar de seus entes queridos em casa. Seu primeiro robô, Rhosie, é projetado para trazer sua medicação, lembrar você de tomá-la e chamar um membro da família se você cair. Para @jacobshenn e seu pai, construir Rhosie foi pessoal. Eles têm sido cuidadores para membros da família por mais de 20 anos.
+
+https://x.com/ycombinator/status/2137609127459532845
+
+**Jason Lemkin** · @jasonlk · 3 curtidas
+
+21 de dez: matemático mata o Ultimate L Conjecture. Nenhum AI usado. 28 de dez: Berkeley posta uma substituição. A declaração de AI credita "uma longa série de conversas com GPT-6.3 Astra." Infinito teve um ciclo de vendas de uma semana.
+
+https://x.com/jasonlk/status/2137775638547144727
 
 ## Gestão
 
-**Aaron Levie** · @levie · 491 curtidas
+**Aaron Levie** · @levie · 555 curtidas
 
-A lição amarga do agente é uma coisa muito real. A meia-vida no scaffolding que você constrói para tornar seus agentes efetivos é nada como qualquer coisa que vimos em tech antes. Sua arquitetura de agente provavelmente está mudando de formas muito fundamentais a cada 3-6 meses porque as últimas capacidades dos modelos obliteram a necessidade de muitas das muletas que você colocou para tornar agentes efetivos. 2 anos atrás você gastava a maior parte do seu tempo restringindo agentes para fazer precisamente o que você queria, com sucesso. Mas baseado no progresso de modelos hoje, agora o exato oposto é geralmente o objetivo. Expandir dramaticamente o que um agente pode fazer com segurança geralmente é o novo projeto para a maioria dos times de agentes. A melhor solução é ter uma arquitetura altamente flexível e absolutamente nenhuma sentimentalidade em torno de escolhas de design anteriores. Você precisa dropar coisas que gastou quarters ou anos construindo no segundo que um modelo as torna desnecessárias. Mantê-las vai quase sempre prejudicar a performance dos seus agentes.
+Estou em software há 25 anos e em menos de 1 ano a coisa inteira virou. A totalidade de criar software desde o início era que você estava constrangido em quão difícil era escrever código, então shipar nunca podia superar o processo de design e planejamento mesmo se você tentasse o máximo. O long pole geralmente sempre era o tempo que levava para construir o que você estava imaginando. Agora está tudo invertido. Escrever o código vai se tornar a parte mais rápida de todo o exercício, e o planejamento e então a entrega vão estar tentando acompanhar pela vida. 2 grandes bottlenecks estão emergindo: (1) saber as coisas certas e coerentes para construir para seus clientes alguns passos à frente do coding, e (2) levar o produto aos clientes de forma segura, secure e confiável. Vai haver um prêmio enorme nas empresas que conseguem construir sistemas que suportam o front e back end de entregar software no mercado na velocidade de agentes. E inevitavelmente isso vai fundamentalmente mudar a maioria das práticas de uma empresa de tech. Product management (ou equivalente) tem que se mover cerca de 10X mais rápido do que antes, de alguma forma ficando extremamente perto dos problemas dos clientes e vindo com abordagens coerentes de como tudo se junta. Sistemas de design vão ser ouro porque você não pode ficar bottlenecked no UX. Seu testing, code review e infra de segurança têm que ser wildmente atualizados para garantir que você não seja desacelerado depois que os agentes de coding terminarem. E até product marketing e adoção é fundamentalmente diferente porque os ciclos de release planning do passado não funcionam mais. Empresas de tech vão parecer completamente diferentes no próximo ano, basicamente hora de repensar tudo.
 
-https://x.com/levie/status/2137398295471509893
+https://x.com/levie/status/2137792466636152922
 
-**Gergely Orosz** · @GergelyOrosz · 1,1 mil curtidas
+**Gergely Orosz** · @GergelyOrosz · 860 curtidas
 
-Anthropic e Anomaly ambos lançaram novas linguagens de programação quase ao mesmo tempo - Rattle e Blood. Ouço basicamente nada sobre Rattle mas tanto sobre Blood que meus planos de jogar games nos próximos dias foram postos em espera para brincar com a linguagem Fiquem ligados
+“Podemos shipar mais rápido do que podemos planejar” Ou acelere para que ainda planeje mais rápido do que shipa ou desacelere o shipping. Shipar sem planejar (aka sem pensar muito) é como você inevitavelmente machuca seu negócio. Muitas startups nativas de IA vão descobrir em breve. Algumas já estão.
 
-https://x.com/GergelyOrosz/status/2137276253782544587
+https://x.com/GergelyOrosz/status/2137592420065759511
 
-**Addy Osmani** · @addyosmani · 2,7 mil curtidas
+**Addy Osmani** · @addyosmani · 2,2 mil curtidas
 
-Quando você se pega pegando um erro de agente, peça para ele shift left. "Shift left" significa pegar uma checagem e shiftá-la de volta o mais CEDO no processo possível, para quando o bug primeiro poderia ter sido pego. Fixe o erro, então fixe o processo que deixou o erro passar. Exemplo: você pediu a um agente para adicionar um endpoint e ele esquece a checagem de permissão. Você pega na review, e o agente adiciona a checagem faltante. Mas ele pode fazer o mesmo erro na próxima semana em outro endpoint. Então, peça para shift left. Agora você pode ter ele escrever um teste que falha para qualquer endpoint que não tem checagem de permissão. Rode no CI e na próxima vez, o agente vai ver esse teste falhar e fixar antes de você reviewar o código. Um type ou lint rule é ainda melhor que um teste, se possível, porque o agente vai perceber o erro assim que rodar o type checker ou linter. Uma linha no CLAUDE.md é um pedido. Um build falhando é uma checagem. Para concorrência tricky você pode shift ainda mais left, e ter o agente checar o design em TLA+ antes de haver qualquer código. Escreva no CLAUDE.md apenas para o que uma checagem não pode fazer, como contexto de projeto ou decisões subjetivas, e delete linhas do CLAUDE.md uma vez que estão cobertas por uma checagem. Template de prompt: "Fixe isso e shift left. O que poderia ter pego isso antes de mim? Adicione isso, e me mostre que falha sem seu fix." Não esqueça a parte final do prompt. Uma checagem só é checagem quando você a viu falhar.
+Quero dizer que estamos arrependidos. Esta checagem de fingerprinting de sistema nos apps Claude é algo sobre o qual deveríamos ter sido muito mais transparentes e o código era mais amplo do que precisava ser. Isso não estava ok de forma alguma, quaisquer que fossem nossas razões. As pessoas têm todo o direito de estar chateadas com base no código que encontraram e na falta de comunicação nossa. Você não deveria ter que depender de ferramentas ou scripts extras para entender como o Claude está usando seus dados. Não acho que isso esteja certo e você merece uma melhor experiência de desenvolvedor. Muitos de vocês perguntaram como isso aconteceu. Humanos aqui decidem o que shipamos e esta mudança não deveria ter saído da forma que saiu. Estamos fortalecendo como revisamos mudanças antes de shipar. Ainda vamos precisar testar formas de prevenir fraude e vamos encontrar formas de ser mais transparentes quando fizermos. Os testes estão off para todos. Sei que alguns de vocês confiam menos em nós agora. Entendo e um pedido de desculpas não vai consertar isso sozinho. Vamos trabalhar muito duro para reconquistar isso e vai ser minha prioridade top entrando no novo ano.
 
-https://x.com/addyosmani/status/2137071457217786299
+https://x.com/addyosmani/status/2137782466043654191
+
+**Gergely Orosz** · @GergelyOrosz · 407 curtidas
+
+Aprendi que a Meta shipou 12 novos apps em 2026 e eu não ouvi falar de um único. Parece um sumário apropriado do que está acontecendo com IA + produtividade aumentada. Shipar mais apps/websites/features é fácil. Conseguir que as pessoas saibam ou se importem é a parte difícil!
+
+https://x.com/GergelyOrosz/status/2137596708057973126
 
 ## Notícias
 
-**Techmeme** · @Techmeme · 5 curtidas
+**Techmeme** · @Techmeme · 0 curtidas
 
-Empresas e nonprofits de safety de IA estão enfrentando restrições de talento apesar de aplicações de emprego em alta, já que grupos como METR batalham labs frontier por expertise escassa.
+Um olhar sobre a aposta da Ohio State em um currículo "AI first" que adicionou 5+ classes core de IA por major, treinamento de IA para faculty, um AI Launch Seminar para freshmen e mais.
 
-https://x.com/Techmeme/status/2137437345016328294
+https://x.com/Techmeme/status/2137808565587054680
 
-**Techmeme** · @Techmeme · 14 curtidas
+**TechCrunch** · @TechCrunch · 35 curtidas
 
-ByteDance está apostando em microdramas para ser seu próximo hit global; Sensor Tower: seu app PineDrama atingiu 144M downloads e 50M MAUs desde o lançamento em janeiro.
+A IA ainda não trouxe um apocalipse de empregos, mas está apertando programadores júnior enquanto cria trabalho de construção e, potencialmente, mais demanda por pessoas para defender contra ameaças cibernéticas.
 
-https://x.com/Techmeme/status/2137397107195781308
+https://x.com/TechCrunch/status/2137678249396150615
 
-**Casey Newton** · @CaseyNewton · 195 curtidas
+**TechCrunch** · @TechCrunch · 37 curtidas
 
-Uma leitura obrigatória sobre o estado da engenharia de software: “A indústria de game dev ocidental, tradicionalmente muito anti-IA e pro-criatividade humana, está claramente em para um ajuste de contas. Se eles rejeitarem ferramentas de IA, como são livres para fazer, estão entregando uma vantagem massiva para desenvolvedores de países com menos escrúpulos sobre isso, e em um marketplace onde empresas de longa data e queridinhos da indústria estão caindo como moscas.”
+A Perplexity oferece uma forma de medir com precisão as capacidades de modelos de IA frontier — mas não é tão simples quanto parece.
 
-https://x.com/CaseyNewton/status/2136928504881291405
+https://x.com/TechCrunch/status/2137652080558956596
+
+**Techmeme** · @Techmeme · 6 curtidas
+
+A Anthropic remove um teste de "prevenção de fraude" do Claude Desktop que profiled devices em <10% das contas pessoais, diz que seus apps iOS e Android tiveram um teste similar.
+
+https://x.com/Techmeme/status/2137725888964014533
 
 Posts pessoais ou de política ficam de fora; posts longos aparecem resumidos, com o link para ler inteiro.
