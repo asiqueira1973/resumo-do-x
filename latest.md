@@ -1,187 +1,169 @@
-# Notícias de Tech do X · 29/12
+# Notícias de Tech do X · 30/12
 
 Resumo dos destaques de tecnologia do dia, dos perfis que eu acompanho, nas últimas 24 horas. Traduzidos para o português.
 
 ## IA · empresas
 
-**Perplexity** · @perplexity_ai · 323 curtidas
+**NVIDIA AI** · @NVIDIAAI · 440 curtidas
+
+Dê aos agentes de IA um segundo par de olhos. Um sistema independente pode verificar a atividade do agente, permitir, bloquear ou sinalizar para revisão humana.
+
+https://x.com/NVIDIAAI/status/2137998967174783134
+
+**Perplexity** · @perplexity_ai · 411 curtidas
 
 A Perplexity Academy hospeda vídeos gratuitos de how-to, guias escritos e exemplos para o Perplexity Computer. Configure Teammates, escreva skills, automatize trabalho recorrente e conecte ferramentas em uma única sessão. Novas lições são adicionadas regularmente.
 
 https://x.com/perplexity_ai/status/2137616924444078101
 
-**Resend** · @resend · 26 curtidas
+**Resend** · @resend · 32 curtidas
 
-O que inspira as pessoas que constroem o Resend? Mantemos uma lista de lugares, pessoas, documentários, objetos e jogos que representam a qualidade que queremos trazer para o nosso trabalho. Aqui está.
+Links Domain Connect agora estão disponíveis na API do Resend, servidor MCP e CLI. Adicione um domínio e obtenha um link para o seu provedor de DNS com os registros já preenchidos. Tudo o que você precisa fazer é clicar em um botão para aprovar.
 
-https://x.com/resend/status/2137564489684013558
+https://x.com/resend/status/2137926382105891280
 
 ## IA · pessoas
 
-**Ethan Mollick** · @emollick · 475 curtidas
+**Simon Willison** · @simonw · 1,8 mil curtidas
 
-A Gartner publicou este Hype Cycle de IA muito estranho. Então pedi à Astra para ver se o Hype Cycle é real. Ela desenterrou 32 gráficos da Gartner (1.061 pontos!) e comparou com a cobertura do Hacker News e anúncios de emprego no Reino Unido. Pouco padrão. E em 32 Hype Cycles, não conseguiu encontrar um único ciclo completo.
+Usando o Skydive da OpenAI para controlar por voz o Bambu Studio no meu Mac, descrevendo um objeto 3D simples em voz alta que ele então modela e envia para a impressora, é a experiência Tony Stark Jarvis mais incrível que já tive.
 
-https://x.com/emollick/status/2137568257704165653
+https://x.com/simonw/status/2138085313545457866
 
-**Aravind Srinivas** · @AravSrinivas · 148 curtidas
+**Ethan Mollick** · @emollick · 582 curtidas
 
-Mudança de tempos para nós quando temos que medir tokens em quadrilhões em vez de trilhões. Imagino em quanto tempo vai ser quintilhões.
+Menos de quatro anos depois, retorno à pergunta mais importante que já fiz a uma IA: quão grande um gorila precisa ser para jogar um carro no espaço? Da última vez perguntei ao GPT-4, desta vez ao Opus 5.6 e ele criou este filme inteiramente em código. A IA completou seu verdadeiro propósito.
 
-https://x.com/AravSrinivas/status/2137809436303622604
+https://x.com/emollick/status/2137931410090385566
 
-**Harrison Chase** · @hwchase17 · 114 curtidas
+**Pavel Durov** · @durov · 9,7 mil curtidas
 
-2027 é o ano da governança de agentes.
+Como prometi no início deste mês, o TinyASR agora pode ser usado por qualquer pessoa em seus projetos gratuitamente (licença Apache 2.0).
 
-https://x.com/hwchase17/status/2137708657597112398
+https://x.com/durov/status/2138023826835623977
 
-**Clement Delangue** · @ClementDelangue · 837 curtidas
+**Aravind Srinivas** · @AravSrinivas · 233 curtidas
 
-Ótimo ver o @telegram em segundo lugar em tendência no HF. Bem feito @durov e time!
+4T agora, crescendo 33% dia a dia. Codifique com qualquer modelo frontier ou open-weight nos apps nativos da Perplexity ou CLI.
 
-https://x.com/ClementDelangue/status/2137645527151907287
+https://x.com/AravSrinivas/status/2138001208426246513
 
-**Aravind Srinivas** · @AravSrinivas · 277 curtidas
+**Harrison Chase** · @hwchase17 · 79 curtidas
 
-Cruzou 3T de tokens agora (entre app Mac, app Windows e CLI) em 10 dias do lançamento. Codar com Perplexity é simples; fácil de trocar entre modelos, configurar múltiplas máquinas de runtime e usar modelos open-weight tudo em um harness.
+Ficar preso a um único provedor de modelo para qualquer coisa remotamente crítica é uma das coisas mais tolas que você pode fazer. Construir com um SDK de provedor (como o Claude agent SDK) é a forma mais rápida de ficar preso.
 
-https://x.com/AravSrinivas/status/2137596350699278678
+https://x.com/hwchase17/status/2138135708644917566
 
 ## Ferramentas
 
-**n8n.io** · @n8n_io · 1 curtida
+**PostHog** · @posthog · 333 curtidas
 
-Prompts são editados e registros são atualizados, então o workflow de hoje não consegue explicar a decisão do agente de IA do mês passado. Execuções salvas, tags de decisão, traces e histórico de versões podem. 5 exercícios com templates no último post do Production AI Playbook de Elvis Saravia.
+Tornamos as queries 3,3x mais rápidas substituindo a maior tabela do nosso banco de dados (1,89 PB). Seu substituto tem um quarto do tamanho. Aqui está como e por que fizemos isso.
 
-https://x.com/n8n_io/status/2137836055650836811
+https://x.com/posthog/status/2137983238941622762
 
-**bolt.new** · @boltdotnew · 24 curtidas
+**Guillermo Rauch** · @rauchg · 539 curtidas
 
-Deve usar o agente Standard ou Max do Bolt? A resposta depende. Planejando um novo projeto: Max. Construindo a partir de um plano claro: Standard. Edições rápidas como cor de botão: Standard. Sign-in, database, tracker drag-and-drop: Max. Quando trocar, mostrado em um build real.
+Há mais de 20 anos mudei para o Gentoo, uma distribuição Linux que te deixava ultra-cool. O pitch era que em vez do "modo fácil" de instalar binários .deb / .rpm, você usava o Portage para compilar tudo do source. Em troca você ganhava programas otimizados para a arquitetura e se sentia hardcore. Acho que o Gentoo nunca decolou totalmente além de um nicho de early adopters, porque o tempo gasto literalmente compilando todo o sistema operacional + todos os aplicativos não era sustentável. Voltei para o Debian. Avançando, parece que estamos indo (já estamos?) para uma era Gentoo-esque de computação pessoal. Desta vez, todo software personalizado para você, seguro, construído e verificado por agentes de coding. Suspeito que isso não será apenas 'cool', mas necessário. Blocos de construção fundamentais virão do open source, e nem toda roda será reinventada. Mas haverá uma última milha de composição de software que continuamente tornará seu computador ultra-rápido, ultra-custom e mais seguro do que confiar em binários opacos de terceiros.
 
-https://x.com/boltdotnew/status/2137651372480717073
+https://x.com/rauchg/status/2138091180613398757
 
-**Supabase** · @supabase · 189 curtidas
+**GitHub** · @github · 110 curtidas
 
-Voltando ao trabalho depois das férias é assim.
+Como o Copilot pode ajudar no seu trabalho? Pegue ideias de funcionários do GitHub que usam agent skills para tarefas recorrentes, então construa as suas.
 
-https://x.com/supabase/status/2137549172630831110
+https://x.com/github/status/2138073840215371882
 
-**Vercel Developers** · @vercel_dev · 285 curtidas
+**n8n.io** · @n8n_io · 41 curtidas
 
-Auto Routing está ao vivo no AI Gateway. vercel/auto. Cada request é classificado como Light, Standard, Advanced ou Frontier, então roteado para o modelo top do tier por capacidade e preço ajustado por cache. O routing é consciente de cache e preserva warm prompt caches.
+Sexta, 16:47. Um ajuste rápido no nó Switch no Lead Routing, testado com dois leads reais, publicado. Na segunda, 63 leads EMEA foram para um rep que saiu em outubro, sem nada para reverter. Por que você precisa de environments no n8n.
 
-https://x.com/vercel_dev/status/2137555133374374261
-
-**Notion** · @NotionHQ · 333 curtidas
-
-Escreva uma vez. Deixe todo agente ler.
-
-https://x.com/NotionHQ/status/2137751048836252108
-
-**Databricks** · @databricks · 47 curtidas
-
-O native Lakebase sink para Spark Structured Streaming está agora GA. Compute features em Real-Time Mode e escreva-os diretamente no Lakebase em um único pipeline de streaming. Uma chamada writeStream, com batching, retries e upserts built-in. Sem custom foreach writer para manter. Em um workload sintético de recomendação, sustentamos ~20K eventos/sec em 5M usuários ativos a 354 ms p99 de latência end-to-end.
-
-https://x.com/databricks/status/2137590666641244576
-
-**Cloudflare** · @Cloudflare · 115 curtidas
-
-A desagregação padrão de prefill-decode fica aquém para servir LLMs multimodais em escala. Aqui está como desagregamos o tokenizer e o vision encoder para permitir routing mais eficiente e maior throughput.
-
-https://x.com/Cloudflare/status/2137580616992334310
+https://x.com/n8n_io/status/2137564314059911339
 
 ## Produto
 
-**Lenny Rachitsky** · @lennysan · 29 curtidas
+**claire vo** · @clairevo · 384 curtidas
 
-1.800+ palpites até agora. Palpite mais comum: 0,8%. Cerca de 1 em 5 palpitou 5% ou mais. Resposta real: 0,2%.
+Eu realmente quero chegar a 75k followers até o ano novo, então aqui estão 75 dicas, truques e hacks para construir com IA, acumulados ao longo de centenas de bilhões de tokens e muitas, muitas horas (IA + humanas).
 
-https://x.com/lennysan/status/2137725947772358908
-
-**claire vo** · @clairevo · 75 curtidas
-
-How I AI subindo nos charts de tecnologia do Apple Podcasts.
-
-https://x.com/clairevo/status/2137716842496213238
+https://x.com/clairevo/status/2138063611432222945
 
 ## Startups e VC
 
-**a16z** · @a16z · 900 curtidas
+**Jason Lemkin** · @jasonlk · 12 curtidas
 
-Sam Altman sobre como um ano sem emprego explorando seus interesses se tornou um dos movimentos de maior retorno de sua carreira: "Li muitas dezenas de textbooks. Aprendi sobre campos nos quais estava interessado. Não tinha ideia de que todos iam se juntar da forma que fizeram." "Aprendi muito sobre engenharia nuclear. IA estava começando a funcionar, então aprendi muito sobre IA. Aprendi sobre biologia sintética. Aprendi sobre investir." "Conheci pessoas que estavam trabalhando em todo tipo de coisas diferentes que foram legais o suficiente para falar comigo." "Se eu encontrasse alguém interessante e parecesse bom e precisasse de ajuda, eu só ajudaria. E eles me ensinariam coisas, ou ofereceriam a chance de investir em sua startup depois." "De tudo isso, quase tudo não deu certo. Mas as sementes foram plantadas para coisas que funcionaram de formas profundas depois."
+Novo!! Crescemos a receita 60% este ano com 3 humanos e 21 agentes. O que funcionou, o que não, e o que mudou. Receita sobe 60% depois de -19%. Faturas atrasadas caíram de 56% para 8%. Os trabalhos chatos pagaram de volta mais rápido.
 
-https://x.com/a16z/status/2137663198383964610
+https://x.com/jasonlk/status/2138099441483571250
 
-**a16z** · @a16z · 187 curtidas
+**Garry Tan** · @garrytan · 964 curtidas
 
-Elon Musk sobre as três áreas que escolheu na faculdade como chave para o futuro da humanidade, anos antes de construir empresas em todas elas: "Quando estava na faculdade, havia três áreas que eu pensava que mais afetariam o futuro da humanidade de forma positiva. Mas pensei nelas no abstrato, não do ponto de vista de que eu realmente seria capaz de me envolver nessas três áreas." "Eram a internet, energia sustentável... e a terceira é tornar a vida multiplanetária." "Eu realmente não pensava que estaria envolvido na terceira. Mas parecia para mim que é uma das coisas realmente importantes que deveriam acontecer se quisermos ter um futuro excitante e inspirador."
+A IA será melhor do que nós em muito do trabalho de construir uma empresa. Por isso haverá mais fundadores. Isso é ótima notícia. A escassez de conseguir juntar recursos e inteligência suficientes era o que parava a maioria das pessoas, e também o que causava tantos problemas a persistirem. Se você se importa o suficiente com um problema para começar, você está de repente tão perto de tê-lo resolvido. E isso é um pulo de resolvê-lo para os outros. Isso é uma startup.
 
-https://x.com/a16z/status/2137646313324060891
+https://x.com/garrytan/status/2138039505995419876
 
-**Y Combinator** · @ycombinator · 207 curtidas
+**Elad Gil** · @eladgil · 1 mil curtidas
 
-Rhem Labs (F26) está construindo robôs para ajudar famílias a cuidar de seus entes queridos em casa. Seu primeiro robô, Rhosie, é projetado para trazer sua medicação, lembrar você de tomá-la e chamar um membro da família se você cair. Para @jacobshenn e seu pai, construir Rhosie foi pessoal. Eles têm sido cuidadores para membros da família por mais de 20 anos.
+Cada vez mais parece viver em um livro de ficção científica.
 
-https://x.com/ycombinator/status/2137609127459532845
+https://x.com/eladgil/status/2138012177093296378
 
-**Jason Lemkin** · @jasonlk · 3 curtidas
+**a16z** · @a16z · 127 curtidas
 
-21 de dez: matemático mata o Ultimate L Conjecture. Nenhum AI usado. 28 de dez: Berkeley posta uma substituição. A declaração de AI credita "uma longa série de conversas com GPT-6.3 Astra." Infinito teve um ciclo de vendas de uma semana.
+Vlad Tenev da Robinhood sobre o que aprendeu com Elon Musk e Marc Benioff, e por que copiar o playbook de outro fundador não funcionou para ele. Elon é do tipo que entra nos detalhes e faz o trabalho ele mesmo, explicando o porquê. Marc Benioff gerencia através de valores de forma que tudo escala até eles e viram o plano anual. Tentei copiar e não funcionou; pego pedaços que ressoam. Tem que haver alinhamento completo entre os valores do líder e a empresa para autenticidade e boa liderança.
 
-https://x.com/jasonlk/status/2137775638547144727
+https://x.com/a16z/status/2138031914036724181
 
 ## Gestão
 
-**Aaron Levie** · @levie · 555 curtidas
+**Aaron Levie** · @levie · 7,4 mil curtidas
 
 Estou em software há 25 anos e em menos de 1 ano a coisa inteira virou. A totalidade de criar software desde o início era que você estava constrangido em quão difícil era escrever código, então shipar nunca podia superar o processo de design e planejamento mesmo se você tentasse o máximo. O long pole geralmente sempre era o tempo que levava para construir o que você estava imaginando. Agora está tudo invertido. Escrever o código vai se tornar a parte mais rápida de todo o exercício, e o planejamento e então a entrega vão estar tentando acompanhar pela vida. 2 grandes bottlenecks estão emergindo: (1) saber as coisas certas e coerentes para construir para seus clientes alguns passos à frente do coding, e (2) levar o produto aos clientes de forma segura, secure e confiável. Vai haver um prêmio enorme nas empresas que conseguem construir sistemas que suportam o front e back end de entregar software no mercado na velocidade de agentes. E inevitavelmente isso vai fundamentalmente mudar a maioria das práticas de uma empresa de tech. Product management (ou equivalente) tem que se mover cerca de 10X mais rápido do que antes, de alguma forma ficando extremamente perto dos problemas dos clientes e vindo com abordagens coerentes de como tudo se junta. Sistemas de design vão ser ouro porque você não pode ficar bottlenecked no UX. Seu testing, code review e infra de segurança têm que ser wildmente atualizados para garantir que você não seja desacelerado depois que os agentes de coding terminarem. E até product marketing e adoção é fundamentalmente diferente porque os ciclos de release planning do passado não funcionam mais. Empresas de tech vão parecer completamente diferentes no próximo ano, basicamente hora de repensar tudo.
 
 https://x.com/levie/status/2137792466636152922
 
-**Gergely Orosz** · @GergelyOrosz · 860 curtidas
+**Tobi Lütke** · @tobi · 755 curtidas
 
-“Podemos shipar mais rápido do que podemos planejar” Ou acelere para que ainda planeje mais rápido do que shipa ou desacelere o shipping. Shipar sem planejar (aka sem pensar muito) é como você inevitavelmente machuca seu negócio. Muitas startups nativas de IA vão descobrir em breve. Algumas já estão.
+obrigatório try rewrite in blood (e cosmopolitan! download binary, runs everywhere. linux, mac, windows, arm, x86. h/t @jartine)
 
-https://x.com/GergelyOrosz/status/2137592420065759511
+https://x.com/tobi/status/2138100870331912233
 
-**Addy Osmani** · @addyosmani · 2,2 mil curtidas
+**Patrick Collison** · @patrickc · 8,2 mil curtidas
 
-Quero dizer que estamos arrependidos. Esta checagem de fingerprinting de sistema nos apps Claude é algo sobre o qual deveríamos ter sido muito mais transparentes e o código era mais amplo do que precisava ser. Isso não estava ok de forma alguma, quaisquer que fossem nossas razões. As pessoas têm todo o direito de estar chateadas com base no código que encontraram e na falta de comunicação nossa. Você não deveria ter que depender de ferramentas ou scripts extras para entender como o Claude está usando seus dados. Não acho que isso esteja certo e você merece uma melhor experiência de desenvolvedor. Muitos de vocês perguntaram como isso aconteceu. Humanos aqui decidem o que shipamos e esta mudança não deveria ter saído da forma que saiu. Estamos fortalecendo como revisamos mudanças antes de shipar. Ainda vamos precisar testar formas de prevenir fraude e vamos encontrar formas de ser mais transparentes quando fizermos. Os testes estão off para todos. Sei que alguns de vocês confiam menos em nós agora. Entendo e um pedido de desculpas não vai consertar isso sozinho. Vamos trabalhar muito duro para reconquistar isso e vai ser minha prioridade top entrando no novo ano.
+Todos os tweets estão certos: o último Tesla FSD é notável. Saltos e saltos (e curvas suaves) melhor do que era há alguns anos. A ideia de migrar de volta para um carro que não se dirige sozinho dessa forma parece a ideia de voltar para dialup ou subir de volta nas árvores.
 
-https://x.com/addyosmani/status/2137782466043654191
+https://x.com/patrickc/status/2138027820828049561
 
-**Gergely Orosz** · @GergelyOrosz · 407 curtidas
+**Gergely Orosz** · @GergelyOrosz · 387 curtidas
 
-Aprendi que a Meta shipou 12 novos apps em 2026 e eu não ouvi falar de um único. Parece um sumário apropriado do que está acontecendo com IA + produtividade aumentada. Shipar mais apps/websites/features é fácil. Conseguir que as pessoas saibam ou se importem é a parte difícil!
+Absolutamente selvagem ouvir como o Opus 5.6 sabota trabalho de dev “vanilla” e codebases. Nenhum outro modelo similarly capable faz isso. Depois de novo outros modelos não têm constituições e seu criador não pede desculpas por prejudicá-los, nem sugere que eles deveriam ter direitos semelhantes aos humanos. A Ant está perdendo o mercado de desenvolvedores com a mesma velocidade que ganhou.
 
-https://x.com/GergelyOrosz/status/2137596708057973126
+https://x.com/GergelyOrosz/status/2138185853088199059
 
 ## Notícias
 
-**Techmeme** · @Techmeme · 0 curtidas
+**Techmeme** · @Techmeme · 3 curtidas
 
-Um olhar sobre a aposta da Ohio State em um currículo "AI first" que adicionou 5+ classes core de IA por major, treinamento de IA para faculty, um AI Launch Seminar para freshmen e mais.
+Visible Alpha: Amazon, Alphabet, Meta, Microsoft e Oracle gastarão um combinado de $1,2T em capex em 2027, mais do que todas as outras empresas do S&P 500 combinadas.
 
-https://x.com/Techmeme/status/2137808565587054680
+https://x.com/Techmeme/status/2138170908217155993
 
-**TechCrunch** · @TechCrunch · 35 curtidas
+**Techmeme** · @Techmeme · 1 curtida
 
-A IA ainda não trouxe um apocalipse de empregos, mas está apertando programadores júnior enquanto cria trabalho de construção e, potencialmente, mais demanda por pessoas para defender contra ameaças cibernéticas.
+Fontes: Google espera igualar a Nvidia em volumes de produção de chips de IA em fabricantes de chips contratados como TSMC em 2027, à medida que clientes da Nvidia ficam mais abertos a rivais.
 
-https://x.com/TechCrunch/status/2137678249396150615
-
-**TechCrunch** · @TechCrunch · 37 curtidas
-
-A Perplexity oferece uma forma de medir com precisão as capacidades de modelos de IA frontier — mas não é tão simples quanto parece.
-
-https://x.com/TechCrunch/status/2137652080558956596
+https://x.com/Techmeme/status/2138168538687045969
 
 **Techmeme** · @Techmeme · 6 curtidas
 
-A Anthropic remove um teste de "prevenção de fraude" do Claude Desktop que profiled devices em <10% das contas pessoais, diz que seus apps iOS e Android tiveram um teste similar.
+Backlash sobre a tech de prevenção de fraude do Claude Desktop testa o pitch de segurança da Anthropic; CEO da CrowdStrike George Kurtz disse, "Trust. Earned in drips. Lost in buckets."
 
-https://x.com/Techmeme/status/2137725888964014533
+https://x.com/Techmeme/status/2138175931516907790
+
+**Techmeme** · @Techmeme · 3 curtidas
+
+Filings: Oracle está pegando emprestado $15,7B da Broadcom; fontes: Oracle pretende comprar os chips de data center custom Jalapeño da OpenAI desenvolvidos com a Broadcom.
+
+https://x.com/Techmeme/status/2138155862581821670
 
 Posts pessoais ou de política ficam de fora; posts longos aparecem resumidos, com o link para ler inteiro.
